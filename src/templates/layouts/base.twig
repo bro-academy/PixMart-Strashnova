@@ -1,35 +1,22 @@
 <!doctype html>
-<html lang='en'>
-  <head>
-    <meta charset='UTF-8'>
-    <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="{{ footer.site_description }}">
+    <link rel="icon" type="image/svg+xml" href="/src/assets/images/logo.svg">
     <title>
-      {% block title %}{{ common.siteTitle }}{% endblock %}
+        {% block title %}{{ site_title }}{% endblock %}
     </title>
-    <link rel='stylesheet' href='/src/styles/main.scss'>
-  </head>
-  <body>
-    <header>
-      <div class='container'>
-        <h1>
-          {% block header %}<img src='/src/assets/images/logo.svg' alt=''>{% endblock %}
-        </h1>
-      </div>
-    </header>
+    <link rel="stylesheet" href="/src/styles/main.scss">
+</head>
+<body>
+{% include '../partials/layout/header.twig' %}
 
-    <main>
-      <div class='container'>
-        {% block content %}{% endblock %}
-      </div>
-    </main>
+<main>
+    {% block content %}{% endblock %}
+</main>
 
-    <footer>
-      <div class='container'>
-        <p>
-          &copy; {% block year %}2024{% endblock %}
-          {{ common.siteTitle }}. All rights reserved.
-        </p>
-      </div>
-    </footer>
-  </body>
+{% include '../partials/layout/footer.twig' %}
+</body>
 </html>
