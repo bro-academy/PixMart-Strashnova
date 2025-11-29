@@ -1,0 +1,8 @@
+{% macro picture(pictureClasses, imgClasses, source, alt, width, height, loading='lazy', decoding='async') %}
+  {% set base = '/src/assets/images/' %}
+  <picture{% if pictureClasses %} class="{{ pictureClasses }}"{% endif %}>
+    <source srcset="{{ base ~ source }}?format=avif" type="image/avif" width="{{ width }}" height="{{ height }}">
+    <source srcset="{{ base ~ source }}?format=webp" type="image/webp" width="{{ width }}" height="{{ height }}">
+    <img class="{{ imgClasses }}" src="{{ base ~ source }}" alt="{{ alt }}" loading="{{ loading }}" decoding="{{ decoding }}" width="{{ width }}" height="{{ height }}">
+  </picture>
+{% endmacro %}

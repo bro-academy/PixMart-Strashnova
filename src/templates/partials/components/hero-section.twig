@@ -1,0 +1,33 @@
+{% from "../ui/icon.twig" import icon %}
+{% from "../../components/picture.twig" import picture %}
+
+<section class="hero">
+  <div class="hero__container content-wrapper">
+    <div class="hero__content">
+      <h1 class="hero__title">
+        <span class="hero__title-line">{{ index.hero.titleLine1 }}</span>
+        <span class="hero__title-line">{{ index.hero.titleLine2 }}</span>
+        <span class="hero__title-line">
+          {{ index.hero.titleLine3Pre }}
+          <span class="hero__title-highlight">{{ index.hero.titleHighlight }}</span> {{ index.hero.titleLine3Post }}
+        </span>
+      </h1>
+      <p class="hero__description">{{ index.hero.description }}</p>
+      <div class="hero__actions">
+        <button>{{ index.hero.buttonPrimary }}</button>
+        <button>{{ index.hero.buttonSecondary }}</button>
+      </div>
+    </div>
+    <div class="hero__media">
+      {{ picture('hero__picture hero__picture--laptop', 'hero__image hero__image--laptop', 'homepage/hero-laptop.png', 'Digital assets showcase', 1028, 598) }}
+      {{ picture('hero__picture hero__picture--phone', 'hero__image hero__image--phone', 'homepage/hero-phone.png', 'Mobile app showcase', 562, 844) }}
+      {{ picture('hero__picture hero__picture--card', 'hero__image hero__image--card', 'homepage/hero-card.png', 'Product card', 582, 328) }}
+      <div class="hero__badge hero__badge--play">
+        {{ icon("play-circle", "hero__badge-icon") }}
+      </div>
+      <div class="hero__badge hero__badge--heart">
+        {{ icon("heart-circle", "hero__badge-icon") }}
+      </div>
+    </div>
+  </div>
+</section>
