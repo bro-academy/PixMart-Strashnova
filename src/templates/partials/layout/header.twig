@@ -1,0 +1,51 @@
+{% from "../ui/icon.twig" import icon %}
+
+<header class="header">
+  <div class="header__container content-wrapper">
+    <button class="header__burger" aria-label="Menu" aria-expanded="false">
+      <span class="header__burger-line"></span>
+      <span class="header__burger-line"></span>
+      <span class="header__burger-line"></span>
+    </button>
+    <div class="header__logo-menu">
+      <a href="/" class="header__logo">
+        <img
+          src="/src/assets/icons/logo.svg"
+          alt="{{ site_title }}"
+          width="215"
+          height="42"
+        >
+      </a>
+      <nav class="header__nav">
+        {% for item in header.menu %}
+          <a href="{% if item.url %}{{ item.url }}{% else %}#{% endif %}" class="header__nav-item">
+            {%- if item.name %}{{ item.name }}{% else %}{{ item }}{% endif -%}
+          </a>
+        {% endfor %}
+      </nav>
+    </div>
+    <div class="header__actions">
+      <button class="header__search-button" aria-label="Search">
+        {{ icon("search-md", "icon--search") }}
+      </button>
+      <input
+        type="text"
+        class="header__search-input"
+        placeholder="{{ header.searchPlaceholder }}"
+      >
+      <button class="header__cart" aria-label="Shopping cart">
+        {{ icon("shopping-bag", "icon--cart") }}
+      </button>
+    </div>
+  </div>
+
+  <div class="header__mobile-menu">
+    <nav class="header__mobile-nav">
+      {% for item in header.menu %}
+        <a href="{% if item.url %}{{ item.url }}{% else %}#{% endif %}" class="header__mobile-link">
+          {%- if item.name %}{{ item.name }}{% else %}{{ item }}{% endif -%}
+        </a>
+      {% endfor %}
+    </nav>
+  </div>
+</header>
