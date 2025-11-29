@@ -1,0 +1,19 @@
+<section class="products-section">
+  <div class="products-section__container content-wrapper">
+    {% for category in index.products.categories %}
+      <div class="products-section__item">
+        <div class="products-section__icon">
+          <img
+            src="/src/assets/images/categories/{{ category.icon }}.svg"
+            alt="{{ category.name }}"
+            class="products-section__image"
+            width="300"
+            height="300"
+            loading="lazy"
+          >
+        </div>
+        <p class="products-section__title">{{ category.name }}</p>
+      </div>
+    {% endfor %}
+  </div>
+</section>

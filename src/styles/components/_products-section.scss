@@ -1,0 +1,147 @@
+@import "../base/variables";
+@import "../base/mixins";
+
+.products-section {
+  margin-bottom: $spacing-64;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  box-sizing: border-box;
+
+  @include tablet {
+    margin-bottom: $spacing-80;
+  }
+
+  @include desktop {
+    margin-bottom: $spacing-120;
+  }
+
+  &__container {
+
+    display: flex;
+    gap: $spacing-24;
+    align-items: flex-start;
+    height: auto;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    padding-bottom: $spacing-16;
+    scrollbar-width: none;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+
+    @include tablet {
+      flex-wrap: nowrap;
+      gap: $spacing-20;
+      justify-content: center;
+      overflow-x: visible;
+      padding-bottom: 0;
+    }
+
+    @include desktop {
+      flex-wrap: nowrap;
+      gap: $spacing-32;
+      height: 272px;
+      justify-content: center;
+      overflow-x: visible;
+      padding-bottom: 0;
+    }
+  }
+
+  &__item {
+    flex: 0 0 auto;
+    width: auto;
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-12;
+    align-items: center;
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+
+    @include tablet {
+      width: auto;
+      flex-shrink: 0;
+    }
+
+    @include desktop {
+      flex: 1;
+      width: auto;
+      gap: $spacing-20;
+    }
+  }
+
+  &__icon {
+    width: 224px;
+    height: 224px;
+    aspect-ratio: auto;
+    background-color: $color-bg-alternative-2;
+    border-radius: $border-radius-large;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: $spacing-32;
+    gap: 10px;
+    flex-shrink: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+
+    @include tablet {
+      width: 180px;
+      height: 180px;
+      padding: $spacing-20;
+      max-width: 100%;
+    }
+
+    @include desktop {
+      width: 224px;
+      height: 224px;
+      padding: $spacing-32;
+    }
+  }
+
+  &__image {
+    width: 150px;
+    height: 150px;
+    display: block;
+    object-fit: contain;
+    object-position: center;
+    flex-shrink: 0;
+
+    @include tablet {
+      width: 120px;
+      height: 120px;
+    }
+
+    @include desktop {
+      width: 150px;
+      height: 150px;
+    }
+  }
+
+  &__title {
+    font-family: $font-family-primary;
+    font-size: $font-size-body;
+    font-weight: 500;
+    line-height: $line-height-body;
+    color: $color-text-primary;
+    text-align: center;
+    margin: 0;
+    min-width: 0;
+    max-width: 100%;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+
+    @include tablet {
+      font-size: $font-size-body-medium;
+      line-height: $line-height-body-medium;
+    }
+
+    @include desktop {
+      font-size: $font-size-body-large;
+      line-height: $line-height-body-large;
+    }
+  }
+}
