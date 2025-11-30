@@ -1,0 +1,86 @@
+<section class="categories-section">
+  <div class="categories-section__container content-wrapper">
+    <div class="categories-section__grid">
+      <div class="categories-section__column categories-section__column--left">
+        <div class="category-card">
+          <div class="category-card__icon">
+            <img
+              src="/src/assets/images/categories/templates.svg"
+              alt="{{ index.categories.items[0].title }}"
+              class="category-card__image"
+              width="96"
+              height="96"
+              loading="lazy"
+            >
+          </div>
+          <div class="category-card__content">
+            <h3 class="category-card__title">{{ index.categories.items[0].title }}</h3>
+            <p class="category-card__description">{{ index.categories.items[0].description }}</p>
+          </div>
+        </div>
+        <div class="category-card">
+          <div class="category-card__icon">
+            <img
+              src="/src/assets/images/categories/slides.svg"
+              alt="{{ index.categories.items[1].title }}"
+              class="category-card__image"
+              width="96"
+              height="96"
+              loading="lazy"
+            >
+          </div>
+          <div class="category-card__content">
+            <h3 class="category-card__title">{{ index.categories.items[1].title }}</h3>
+            <p class="category-card__description">{{ index.categories.items[1].description }}</p>
+          </div>
+        </div>
+        <div class="categories-section__gradient"></div>
+      </div>
+      <div class="categories-section__column categories-section__column--right">
+        <div class="categories-section__gradient categories-section__gradient--top"></div>
+        <div class="category-card category-card--highlighted">
+          <div class="category-card__icon">
+            <img
+              src="/src/assets/images/categories/app-icons.svg"
+              alt="{{ index.categories.items[2].title }}"
+              class="category-card__image"
+              width="96"
+              height="96"
+              loading="lazy"
+            >
+          </div>
+          <div class="category-card__content">
+            <h3 class="category-card__title">{{ index.categories.items[2].title }}</h3>
+            <p class="category-card__description">{{ index.categories.items[2].description }}</p>
+          </div>
+        </div>
+        <div class="category-card">
+          <div class="category-card__icon">
+            <img
+              src="/src/assets/images/categories/design-tools.svg"
+              alt="{{ index.categories.items[3].title }}"
+              class="category-card__image"
+              width="96"
+              height="96"
+              loading="lazy"
+            >
+          </div>
+          <div class="category-card__content">
+            <h3 class="category-card__title">{{ index.categories.items[3].title }}</h3>
+            <p class="category-card__description">{{ index.categories.items[3].description }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="categories-section__content">
+      <p class="categories-section__label">{{ index.categories.label }}</p>
+      <h2 class="categories-section__title">
+        {{ index.categories.title -}}
+        <br>
+        {{ index.categories.titleSecond }}
+      </h2>
+      <p class="categories-section__description">{{ index.categories.description }}</p>
+      <button> {{ index.categories.button }} </button>
+    </div>
+  </div>
+</section>
