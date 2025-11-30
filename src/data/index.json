@@ -1,14 +1,14 @@
 {
   "index": {
     "hero": {
-      "titleLine1": "Craft Your",
-      "titleLine2": "Success with",
-      "titleLine3Pre": "Our",
-      "titleHighlight": "Digital",
-      "titleLine3Post": "Assets",
+      "title_line_1": "Craft Your",
+      "title_line_2": "Success with",
+      "title_line_3_pre": "Our",
+      "title_highlight": "Digital",
+      "title_line_3_post": "Assets",
       "description": "From our inspiring illustrations to dynamic UI/UX kits, elevate your projects with our premium digital design resources.",
-      "buttonPrimary": "Shop Now",
-      "buttonSecondary": "Watch About Us"
+      "button_primary": "Shop Now",
+      "button_secondary": "Watch About Us"
     },
     "products": {
       "title": "Products Section",
@@ -38,7 +38,7 @@
     "categories": {
       "label": "CATEGORIES",
       "title": "Discover Assets for",
-      "titleSecond": "Every Projects",
+      "title_second": "Every Projects",
       "description": "From fonts and icons to mockups and templates, our comprehensive categories ensure that you find exactly what you need to your projects.",
       "button": "Shop Now",
       "items": [
@@ -193,7 +193,7 @@
           "url": "/contacts.html"
         }
       ],
-      "searchPlaceholder": "Search for Digital Assets"
+      "search_placeholder": "Search for Digital Assets"
     }
   }
 }

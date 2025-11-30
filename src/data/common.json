@@ -24,7 +24,7 @@
         "url": "/contacts.html"
       }
     ],
-    "searchPlaceholder": "Search for Digital Assets"
+    "search_placeholder": "Search for Digital Assets"
   },
   "footer": {
     "site_description": "Your premium digital assets solution with high quality and comprehensive range of products and services.",
@@ -65,7 +65,7 @@
     ],
     "newsletter": {
       "title": "Subscribe to",
-      "titleSecond": "Design Newsletter",
+      "title_second": "Design Newsletter",
       "placeholder": "Enter your email address ...",
       "button": "Subscribe"
     },

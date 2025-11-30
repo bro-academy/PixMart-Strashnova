@@ -1,0 +1,103 @@
+@import "../base/variables";
+@import "../base/mixins";
+
+.faq-item {
+  background-color: $color-bg-base;
+  border-radius: $border-radius-medium;
+  padding: $spacing-16;
+  box-shadow: 0 4px 40px $color-shadow-medium;
+  transition: all $transition-base;
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-16;
+
+  @include tablet {
+    padding: $spacing-24;
+  }
+
+  &__summary {
+    display: flex;
+    gap: $spacing-8;
+    align-items: flex-start;
+    justify-content: space-between;
+    list-style: none;
+    cursor: pointer;
+    width: 100%;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+
+    &::marker {
+      display: none;
+    }
+  }
+
+  &__question {
+    font-family: $font-family-primary;
+    font-size: $font-size-h6;
+    font-weight: 700;
+    line-height: $line-height-h6;
+    color: $color-text-primary;
+    margin: 0;
+    padding-top: 4px;
+    flex: 1;
+
+    @include tablet {
+      font-size: $font-size-h5;
+      line-height: $line-height-h5;
+    }
+
+    @include desktop {
+      font-size: $font-size-h5;
+      line-height: $line-height-h5;
+    }
+  }
+
+  &__toggle {
+    width: 32px;
+    height: 32px;
+    border: 2px solid $color-separator-bold;
+    border-radius: $border-radius-small;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    padding: $spacing-8;
+    transition: all $transition-base;
+    pointer-events: none;
+
+    .icon {
+      width: 16px;
+      height: 16px;
+      fill: $color-text-primary;
+      transition: transform $transition-base;
+    }
+  }
+
+  &__answer {
+    font-family: $font-family-secondary;
+    font-size: $font-size-body-small;
+    font-weight: 400;
+    line-height: $line-height-body-small;
+    color: $color-text-primary;
+
+    @include tablet {
+      font-size: $font-size-body-medium;
+      line-height: $line-height-body-medium;
+    }
+
+    p {
+      margin: 0;
+    }
+  }
+
+  &[open] {
+    border: 2px solid $color-primary;
+    box-shadow: none;
+
+    .faq-item__toggle .icon {
+      transform: rotate(180deg);
+    }
+  }
+}
