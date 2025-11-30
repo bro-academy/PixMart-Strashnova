@@ -1,0 +1,42 @@
+{% from "../ui/icon.twig" import icon %}
+{% from "../../components/picture.twig" import picture %}
+
+<section class="trending-section">
+  <div class="trending-section__container content-wrapper">
+    <div class="trending-section__header">
+      <div class="trending-section__content">
+        <p class="trending-section__label">{{ index.trending.label }}</p>
+        <h2 class="trending-section__title">{{ index.trending.title }}</h2>
+      </div>
+      <div class="trending-section__controls">
+        <button class="trending-section__arrow trending-section__arrow--prev" aria-label="Previous">
+          {{ icon("chevron-left", "icon--chevron-left") }}
+        </button>
+        <button class="trending-section__arrow trending-section__arrow--next" aria-label="Next">
+          {{ icon("chevron-right", "icon--chevron-right") }}
+        </button>
+      </div>
+    </div>
+    <div class="trending-section__slider">
+      {% for product in index.trending.products %}
+        <div class="product-card">
+          <div class="product-card__image-wrapper">
+            {{ picture('product-card__picture', 'product-card__image', 'products/' ~ product.image ~ '.png', product.title, 610, 544) }}
+            {% if product.badge %}
+              <div class="product-card__badge">
+                {{ icon("trophy", "icon--trophy") }}
+              </div>
+            {% endif %}
+          </div>
+          <div class="product-card__content">
+            <div class="product-card__header">
+              <h3 class="product-card__title">{{ product.title }}</h3>
+              <span class="product-card__price">{{ product.price }}</span>
+            </div>
+            <p class="product-card__category">{{ product.category }}</p>
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

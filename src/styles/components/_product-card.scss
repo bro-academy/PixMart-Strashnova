@@ -1,0 +1,124 @@
+@import "../base/variables";
+@import "../base/mixins";
+
+.product-card {
+  flex: 0 0 260px;
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-16;
+  height: auto;
+  scroll-snap-align: center;
+
+  @include tablet {
+    flex: 0 0 280px;
+    height: 340px;
+    scroll-snap-align: start;
+  }
+
+  &__image-wrapper {
+    position: relative;
+    flex: 0 0 260px;
+    border-radius: $border-radius-large;
+    overflow: hidden;
+    height: 260px;
+
+    @include tablet {
+      flex: 1;
+      height: auto;
+    }
+  }
+
+  &__picture {
+    width: 100%;
+    height: 100%;
+  }
+
+  &__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: $border-radius-large;
+  }
+
+  &__badge {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: $color-primary;
+    padding: $spacing-12;
+    border-bottom-left-radius: $border-radius-large;
+    border-top-right-radius: $border-radius-large;
+
+    @include tablet {
+      padding: $spacing-16;
+    }
+
+    .icon {
+      width: 20px;
+      height: 20px;
+      fill: $color-white;
+      stroke: none;
+      color: $color-white;
+
+      @include tablet {
+        width: 24px;
+        height: 24px;
+      }
+    }
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+
+  &__title {
+    font-family: $font-family-primary;
+    font-size: $font-size-h4;
+    font-weight: 700;
+    line-height: $line-height-h4;
+    color: $color-text-primary;
+    margin: 0;
+
+    @include tablet {
+      font-size: 22px;
+      line-height: 28px;
+    }
+  }
+
+  &__price {
+    font-family: $font-family-secondary;
+    font-size: $font-size-body-medium;
+    font-weight: 500;
+    line-height: $line-height-body-medium;
+    color: $color-primary;
+    height: auto;
+    display: flex;
+    align-items: center;
+
+    @include tablet {
+      height: 40px;
+    }
+  }
+
+  &__category {
+    font-family: $font-family-secondary;
+    font-size: $font-size-body-small;
+    font-weight: 400;
+    line-height: $line-height-body-small;
+    color: $color-text-secondary-2;
+    margin: 0;
+
+    @include tablet {
+      font-size: $font-size-body-medium;
+      line-height: $line-height-body-medium;
+    }
+  }
+}
