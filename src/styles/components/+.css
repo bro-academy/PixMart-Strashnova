@@ -1,6 +1,8 @@
 @import "./_categories-section.scss";
 @import "./_category-card.scss";
 @import "./_hero-section.scss";
+@import "./_pricing-card.scss";
+@import "./_pricing-section.scss";
 @import "./_product-card.scss";
 @import "./_products-section.scss";
 @import "./_trending-section.scss";

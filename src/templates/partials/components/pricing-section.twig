@@ -1,0 +1,62 @@
+{% from "../ui/icon.twig" import icon %}
+
+<section class="pricing-section">
+  <div class="pricing-section__container content-wrapper">
+    <div class="pricing-section__header">
+      <p class="pricing-section__label">{{ index.pricing.label }}</p>
+      <h2 class="pricing-section__title">{{ index.pricing.title }}</h2>
+    </div>
+    <div class="pricing-section__plans">
+      {% for plan in index.pricing.plans %}
+        {% if plan.highlighted %}
+          <div class="pricing-card__wrapper">
+            <div class="pricing-card pricing-card--highlighted">
+              {% if plan.tag %}
+                <div class="pricing-card__tag">{{ plan.tag }}</div>
+              {% endif %}
+              <div class="pricing-card__header">
+                <h3 class="pricing-card__title">{{ plan.name }}</h3>
+                <div class="pricing-card__price-wrapper">
+                  <span class="pricing-card__price">{{ plan.price }}</span>
+                  <span class="pricing-card__period">{{ plan.period }}</span>
+                </div>
+              </div>
+              <div class="pricing-card__content">
+                <ul class="pricing-card__features">
+                  {% for feature in plan.features %}
+                    <li class="pricing-card__feature">
+                      {{ icon("check", "icon--check") }}
+                      <span>{{ feature }}</span>
+                    </li>
+                  {% endfor %}
+                </ul>
+                <button> {{ plan.button }} </button>
+              </div>
+            </div>
+          </div>
+        {% else %}
+          <div class="pricing-card">
+            <div class="pricing-card__header">
+              <h3 class="pricing-card__title">{{ plan.name }}</h3>
+              <div class="pricing-card__price-wrapper">
+                <span class="pricing-card__price">{{ plan.price }}</span>
+                <span class="pricing-card__period">{{ plan.period }}</span>
+              </div>
+            </div>
+            <div class="pricing-card__content">
+              <ul class="pricing-card__features">
+                {% for feature in plan.features %}
+                  <li class="pricing-card__feature">
+                    {{ icon("check", "icon--check") }}
+                    <span>{{ feature }}</span>
+                  </li>
+                {% endfor %}
+              </ul>
+              <button> {{ plan.button }} </button>
+            </div>
+          </div>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
