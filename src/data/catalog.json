@@ -2,8 +2,8 @@
   "catalog": {
     "heading": {
       "title": "Explore Top",
-      "titleHighlight": "UI Kits",
-      "titlePost": "Design Assets"
+      "title_highlight": "UI Kits",
+      "title_post": "Design Assets"
     },
     "filters": {
       "categories": [
@@ -33,7 +33,7 @@
           "name": "Others"
         }
       ],
-      "formatTypes": [
+      "format_types": [
         {
           "name": "Figma",
           "checked": true
@@ -88,7 +88,7 @@
       "showing": 12,
       "total": 120
     },
-    "activeFilters": ["UI Kit"],
+    "active_filters": ["UI Kit"],
     "products": [
       {
         "title": "Lens Chronicles",
@@ -96,8 +96,8 @@
         "price": "€00.00",
         "image": "lens-chronicles",
         "badge": "SOLD OUT",
-        "badgeType": "sold-out",
-        "soldOut": true
+        "badge_type": "sold-out",
+        "sold_out": true
       },
       {
         "title": "Career Success",
@@ -105,7 +105,7 @@
         "price": "€20.99",
         "image": "career-success",
         "badge": "NEW",
-        "badgeType": "new"
+        "badge_type": "new"
       },
       {
         "title": "Dream Homes",
@@ -113,7 +113,7 @@
         "price": "€45.99",
         "image": "dream-homes",
         "badge": "POPULAR",
-        "badgeType": "popular"
+        "badge_type": "popular"
       },
       {
         "title": "Foodish Catering",
@@ -121,7 +121,7 @@
         "price": "€15.99",
         "image": "foodish-catering",
         "badge": "POPULAR",
-        "badgeType": "popular"
+        "badge_type": "popular"
       },
       {
         "title": "Caring Hearts",
@@ -129,7 +129,7 @@
         "price": "€19.99",
         "image": "caring-hearts",
         "badge": "NEW",
-        "badgeType": "new"
+        "badge_type": "new"
       },
       {
         "title": "Gaming Rise",
@@ -137,8 +137,8 @@
         "price": "€00.00",
         "image": "gaming-rise",
         "badge": "SOLD OUT",
-        "badgeType": "sold-out",
-        "soldOut": true
+        "badge_type": "sold-out",
+        "sold_out": true
       },
       {
         "title": "Edit Pro",
@@ -146,8 +146,8 @@
         "price": "€00.00",
         "image": "edit-pro",
         "badge": "SOLD OUT",
-        "badgeType": "sold-out",
-        "soldOut": true
+        "badge_type": "sold-out",
+        "sold_out": true
       },
       {
         "title": "Banking Redefined",
@@ -155,7 +155,7 @@
         "price": "€25.99",
         "image": "banking-redefined",
         "badge": "NEW",
-        "badgeType": "new"
+        "badge_type": "new"
       },
       {
         "title": "Exploring Fun",
@@ -163,7 +163,7 @@
         "price": "€41.99",
         "image": "exploring-fun",
         "badge": "POPULAR",
-        "badgeType": "popular"
+        "badge_type": "popular"
       },
       {
         "title": "Admin Dashboard",
@@ -171,7 +171,7 @@
         "price": "€15.99",
         "image": "admin-dashboard",
         "badge": "POPULAR",
-        "badgeType": "popular"
+        "badge_type": "popular"
       },
       {
         "title": "Analytical Dashboard",
@@ -179,7 +179,7 @@
         "price": "€10.99",
         "image": "analytical-dashboard",
         "badge": "NEW",
-        "badgeType": "new"
+        "badge_type": "new"
       },
       {
         "title": "Kindergarten",
@@ -187,8 +187,8 @@
         "price": "€00.00",
         "image": "kindergarten",
         "badge": "SOLD OUT",
-        "badgeType": "sold-out",
-        "soldOut": true
+        "badge_type": "sold-out",
+        "sold_out": true
       }
     ]
   }

@@ -18,7 +18,7 @@
       <div class="catalog-filters__section">
         <h2 class="catalog-filters__title">Format Type</h2>
         <div class="catalog-filters__list">
-          {% for format in catalog.filters.formatTypes %}
+          {% for format in catalog.filters.format_types %}
             <label> {{ format.name }}
               <input type="radio" name="format-type" value="{{ format.value }}">
             </label>
@@ -69,9 +69,9 @@
         </div>
       </div>
 
-      {% if catalog.activeFilters|length > 0 %}
+      {% if catalog.active_filters|length > 0 %}
         <div class="catalog-tags">
-          {% for filter in catalog.activeFilters %}
+          {% for filter in catalog.active_filters %}
             <button>filter</button>
           {% endfor %}
         </div>
@@ -79,11 +79,11 @@
 
       <div class="catalog__grid">
         {% for product in catalog.products %}
-          <article class="catalog-card {% if product.soldOut %}catalog-product-card--sold-out{% endif %}">
+          <article class="catalog-card {% if product.sold_out %}catalog-product-card--sold-out{% endif %}">
             <div class="catalog-card__image-wrapper">
               {{ picture('catalog-card__picture', 'catalog-product-card__image', 'products/' ~ product.image ~ '.png', product.title, 650, 520) }}
               {% if product.badge %}
-                <div class="catalog-card__badge catalog-product-card__badge--{{ product.badgeType }}">
+                <div class="catalog-card__badge catalog-product-card__badge--{{ product.badge_type }}">
                   {{ product.badge }}
                 </div>
               {% endif %}
