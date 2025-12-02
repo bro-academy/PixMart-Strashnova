@@ -1,0 +1,32 @@
+@use "sass:color";
+@import "../base/variables";
+@import "../base/mixins";
+
+.catalog {
+  &__load {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: $spacing-24;
+  }
+
+  &__-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: $spacing-24;
+
+    @include tablet {
+      grid-template-columns: repeat(
+      3,
+                      1fr
+    );
+      gap: $spacing-32;
+    }
+
+    @include desktop {
+      grid-template-columns: repeat(3, 1fr);
+      gap: $spacing-32;
+    }
+  }
+}
+

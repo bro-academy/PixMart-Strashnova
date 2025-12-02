@@ -1,0 +1,147 @@
+@use "sass:color";
+@import "../base/variables";
+@import "../base/mixins";
+
+.catalog-sorting {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-24;
+
+  @include tablet {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  &__left {
+    display: flex;
+    gap: $spacing-8;
+    flex: 1;
+    min-width: 0;
+  }
+
+  &__right {
+    display: flex;
+    gap: $spacing-8;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    @include tablet {
+      gap: $spacing-24;
+      justify-content: flex-end;
+      flex-wrap: nowrap;
+    }
+  }
+
+  &__filter-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: $spacing-12;
+    height: 40px;
+    width: 40px;
+    border: none;
+    border-radius: $border-radius-small;
+    background-color: $color-primary;
+    cursor: pointer;
+    transition: all $transition-base;
+
+    span {
+      display: none;
+    }
+
+    .icon {
+      width: 24px;
+      height: 24px;
+      fill: none;
+      stroke: $color-white;
+      stroke-width: 2;
+    }
+
+    &:hover {
+      background-color: color.adjust($color-primary, $lightness: -5%);
+    }
+
+    @include desktop {
+      display: none;
+    }
+  }
+
+  &__dropdown {
+    flex: 1;
+    min-width: 0;
+
+    @include tablet {
+      flex: none;
+    }
+
+    .dropdown__button {
+      height: 40px;
+      padding: $spacing-8 $spacing-20;
+    }
+
+    .dropdown__button-text {
+      @include desktop {
+        text-align: center;
+      }
+    }
+  }
+
+  &__results {
+    font-family: $font-family-secondary;
+    font-size: $font-size-p2;
+    font-weight: 400;
+    line-height: $line-height-p2;
+    color: $color-text-primary;
+    margin: 0;
+    text-align: left;
+    flex: 1;
+    min-width: 0;
+
+    @include tablet {
+      text-align: right;
+      flex: none;
+    }
+  }
+
+  &__view {
+    display: flex;
+    gap: $spacing-8;
+  }
+
+  &__view-btn {
+    width: 40px;
+    height: 40px;
+    padding: $spacing-8;
+    border: 1px solid $color-separator-bold;
+    border-radius: $border-radius-small;
+    background-color: $color-bg-base;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all $transition-base;
+
+    .icon {
+      width: 28px;
+      height: 28px;
+      fill: none;
+      stroke: $color-text-primary;
+      stroke-width: 2;
+    }
+
+    &--active {
+      background-color: $color-primary;
+      border-color: $color-primary;
+
+      .icon {
+        stroke: $color-white;
+      }
+    }
+
+    &:hover:not(&--active) {
+      background-color: $color-bg-alternative-2;
+    }
+  }
+}

@@ -1,0 +1,57 @@
+@import "../base/variables";
+@import "../base/mixins";
+
+.catalog-heading {
+  position: relative;
+  padding-top: $spacing-64;
+  padding-bottom: $spacing-64;
+  min-height: 288px;
+  display: flex;
+  align-items: center;
+  background-image: url("/src/assets/images/catalog/catalog-heading-bg.png");
+  background-size: cover;
+  background-position: center bottom;
+  background-repeat: no-repeat;
+
+  @include tablet {
+    padding-top: $spacing-80;
+    padding-bottom: $spacing-80;
+    height: auto;
+    min-height: 288px;
+  }
+
+  @include desktop {
+    padding-top: $spacing-120;
+    padding-bottom: $spacing-120;
+    height: 288px;
+  }
+
+  &__container {
+    position: relative;
+    width: 100%;
+  }
+
+  &__title {
+    font-family: $font-family-primary;
+    font-size: $font-size-h2;
+    font-weight: 700;
+    line-height: $line-height-h2;
+    letter-spacing: $letter-spacing-tight;
+    color: $color-text-primary;
+    margin: 0;
+
+    @include tablet {
+      font-size: $font-size-h1;
+      line-height: $line-height-h1;
+    }
+
+    @include desktop {
+      font-size: $font-size-h1;
+      line-height: $line-height-h1;
+    }
+  }
+
+  &__title-highlight {
+    color: $color-primary;
+  }
+}

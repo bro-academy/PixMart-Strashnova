@@ -1,0 +1,195 @@
+{
+  "catalog": {
+    "heading": {
+      "title": "Explore Top",
+      "titleHighlight": "UI Kits",
+      "titlePost": "Design Assets"
+    },
+    "filters": {
+      "categories": [
+        {
+          "name": "All Categories",
+          "checked": true
+        },
+        {
+          "name": "Technology"
+        },
+        {
+          "name": "Travel & Tourism"
+        },
+        {
+          "name": "Health & Fitness"
+        },
+        {
+          "name": "E-Commerce"
+        },
+        {
+          "name": "Education"
+        },
+        {
+          "name": "Entertainment"
+        },
+        {
+          "name": "Others"
+        }
+      ],
+      "formatTypes": [
+        {
+          "name": "Figma",
+          "checked": true
+        },
+        {
+          "name": "Sketch"
+        },
+        {
+          "name": "Adobe XD"
+        },
+        {
+          "name": "Adobe Photoshop"
+        },
+        {
+          "name": "Adobe Illustration"
+        }
+      ],
+      "styles": [
+        {
+          "name": "Minimalist",
+          "active": true
+        },
+        {
+          "name": "Modern",
+          "active": true
+        },
+        {
+          "name": "Playful",
+          "active": true
+        },
+        {
+          "name": "Dark Mode",
+          "active": true
+        },
+        {
+          "name": "Photocentric",
+          "active": true
+        }
+      ]
+    },
+    "sorting": {
+      "selected": "Best Seller",
+      "options": [
+        "Best Seller",
+        "Price: Low to High",
+        "Price: High to Low",
+        "Newest",
+        "Most Popular"
+      ]
+    },
+    "results": {
+      "showing": 12,
+      "total": 120
+    },
+    "activeFilters": ["UI Kit"],
+    "products": [
+      {
+        "title": "Lens Chronicles",
+        "category": "Photography · Creative",
+        "price": "€00.00",
+        "image": "lens-chronicles",
+        "badge": "SOLD OUT",
+        "badgeType": "sold-out",
+        "soldOut": true
+      },
+      {
+        "title": "Career Success",
+        "category": "Guidance · Jobs",
+        "price": "€20.99",
+        "image": "career-success",
+        "badge": "NEW",
+        "badgeType": "new"
+      },
+      {
+        "title": "Dream Homes",
+        "category": "Real Estate · Modern",
+        "price": "€45.99",
+        "image": "dream-homes",
+        "badge": "POPULAR",
+        "badgeType": "popular"
+      },
+      {
+        "title": "Foodish Catering",
+        "category": "Food · Events",
+        "price": "€15.99",
+        "image": "foodish-catering",
+        "badge": "POPULAR",
+        "badgeType": "popular"
+      },
+      {
+        "title": "Caring Hearts",
+        "category": "Healthcare · Support",
+        "price": "€19.99",
+        "image": "caring-hearts",
+        "badge": "NEW",
+        "badgeType": "new"
+      },
+      {
+        "title": "Gaming Rise",
+        "category": "eSports · Trends",
+        "price": "€00.00",
+        "image": "gaming-rise",
+        "badge": "SOLD OUT",
+        "badgeType": "sold-out",
+        "soldOut": true
+      },
+      {
+        "title": "Edit Pro",
+        "category": "Design · Tools",
+        "price": "€00.00",
+        "image": "edit-pro",
+        "badge": "SOLD OUT",
+        "badgeType": "sold-out",
+        "soldOut": true
+      },
+      {
+        "title": "Banking Redefined",
+        "category": "Finance · Secure",
+        "price": "€25.99",
+        "image": "banking-redefined",
+        "badge": "NEW",
+        "badgeType": "new"
+      },
+      {
+        "title": "Exploring Fun",
+        "category": "Travel · Adventure",
+        "price": "€41.99",
+        "image": "exploring-fun",
+        "badge": "POPULAR",
+        "badgeType": "popular"
+      },
+      {
+        "title": "Admin Dashboard",
+        "category": "Data · Tools",
+        "price": "€15.99",
+        "image": "admin-dashboard",
+        "badge": "POPULAR",
+        "badgeType": "popular"
+      },
+      {
+        "title": "Analytical Dashboard",
+        "category": "Data · Tools",
+        "price": "€10.99",
+        "image": "analytical-dashboard",
+        "badge": "NEW",
+        "badgeType": "new"
+      },
+      {
+        "title": "Kindergarten",
+        "category": "Education · Kids",
+        "price": "€00.00",
+        "image": "kindergarten",
+        "badge": "SOLD OUT",
+        "badgeType": "sold-out",
+        "soldOut": true
+      }
+    ]
+  }
+}

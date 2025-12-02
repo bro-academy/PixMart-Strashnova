@@ -1,3 +1,10 @@
+@import "./_catalog-card.scss";
+@import "./_catalog-content.scss";
+@import "./_catalog-filters.scss";
+@import "./_catalog-heading.scss";
+@import "./_catalog-sorting.scss";
+@import "./_catalog-tags.scss";
+@import "./_catalog.scss";
 @import "./_categories-section.scss";
 @import "./_category-card.scss";
 @import "./_faq-item.scss";

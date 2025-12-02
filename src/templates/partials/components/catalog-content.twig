@@ -1,0 +1,118 @@
+{% from "../ui/icon.twig" import icon %}
+{% from "../../components/picture.twig" import picture %}
+
+<section class="catalog-content">
+  <div class="catalog-content__container content-wrapper">
+    <aside class="catalog-filters">
+      <div class="catalog-filters__section">
+        <h2 class="catalog-filters__title">Categories</h2>
+        <div class="catalog-filters__list">
+          {% for category in catalog.filters.categories %}
+            <label> {{ category.name }}
+              <input type="checkbox">
+            </label>
+          {% endfor %}
+        </div>
+      </div>
+
+      <div class="catalog-filters__section">
+        <h2 class="catalog-filters__title">Format Type</h2>
+        <div class="catalog-filters__list">
+          {% for format in catalog.filters.formatTypes %}
+            <label> {{ format.name }}
+              <input type="radio" name="format-type" value="{{ format.value }}">
+            </label>
+          {% endfor %}
+        </div>
+      </div>
+
+      <div class="catalog-filters__section">
+        <h2 class="catalog-filters__title">Style</h2>
+        <div class="catalog-filters__list">
+          {% for style in catalog.filters.styles %}
+            <label> {{ style.name }}
+              <input type="checkbox" name="style">
+            </label>
+          {% endfor %}
+        </div>
+      </div>
+      <button class="catalog-filters__clear" type="reset">X</button>
+    </aside>
+
+    <div class="catalog__main">
+      <div class="catalog-sorting">
+        <div class="catalog-sorting__left">
+          <label>
+            <select>
+              {% for option in catalog.sorting.options %}
+                <option value="{{ optionValue }}">{{ option }}</option>
+              {% endfor %}
+            </select>
+          </label>
+          <button class="catalog-sorting__filter-btn" aria-label="Filter">
+            <span>Filter</span>
+            {{ icon("filter-lines", "icon--filter") }}
+          </button>
+        </div>
+        <div class="catalog-sorting__right">
+          <p class="catalog-sorting__results">
+            Showing {{ catalog.results.showing }} out of {{ catalog.results.total }} results.
+          </p>
+          <div class="catalog-sorting__view">
+            <button class="catalog-sorting__view-btn catalog-sorting__view-btn--active" aria-label="Grid view">
+              {{ icon("grid", "icon--grid") }}
+            </button>
+            <button class="catalog-sorting__view-btn" aria-label="List view">
+              {{ icon("list", "icon--list") }}
+            </button>
+          </div>
+        </div>
+      </div>
+
+      {% if catalog.activeFilters|length > 0 %}
+        <div class="catalog-tags">
+          {% for filter in catalog.activeFilters %}
+            <button>filter</button>
+          {% endfor %}
+        </div>
+      {% endif %}
+
+      <div class="catalog__grid">
+        {% for product in catalog.products %}
+          <article class="catalog-card {% if product.soldOut %}catalog-product-card--sold-out{% endif %}">
+            <div class="catalog-card__image-wrapper">
+              {{ picture('catalog-card__picture', 'catalog-product-card__image', 'products/' ~ product.image ~ '.png', product.title, 650, 520) }}
+              {% if product.badge %}
+                <div class="catalog-card__badge catalog-product-card__badge--{{ product.badgeType }}">
+                  {{ product.badge }}
+                </div>
+              {% endif %}
+            </div>
+            <div class="catalog-card__content">
+              <h3 class="catalog-card__title">{{ product.title }}</h3>
+              <p class="catalog-card__category">{{ product.category }}</p>
+              <div class="catalog-card__footer">
+                <span class="catalog-card__price">{{ product.price }}</span>
+                <div class="catalog-card__actions">
+                  <button class="catalog-card__action" aria-label="Add to wishlist">
+                    {{ icon("heart", "icon--heart") }}
+                  </button>
+                  <button
+                          class="catalog-card__action catalog-product-card__action--primary"
+                          aria-label="Add to cart"
+                  >
+                    {{ icon("shopping-bag", "icon--cart") }}
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+        {% endfor %}
+      </div>
+
+      <div class="catalog__load">
+        <button>Load More</button>
+      </div>
+    </div>
+  </div>
+</section>
