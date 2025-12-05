@@ -1,0 +1,65 @@
+{
+  "contacts": {
+    "tag": "CONTACT",
+    "title": {
+      "line1": "Get in Touch",
+      "line2": "with Us"
+    },
+    "description": "We are here to help you navigate your creative journey. Reach out for any questions, support, or feedback.",
+    "button": {
+      "text": "Shop Now",
+      "link": "/catalog"
+    },
+    "phone": "+1 (555) 123-4567",
+    "email": "support@pixmart.com",
+    "hours": "Monday to Friday : 9 AM - 5 PM EST",
+    "map": {
+      "image": "catalog/catalog-heading-bg.png",
+      "alt": "PixMart HQ location map",
+      "title": "PixMart HQ",
+      "address": "123 Creative Ave, Design City, 45678"
+    },
+    "form": {
+      "fields": {
+        "name": {
+          "label": "Full Name",
+          "placeholder": "Amelia Robert Johnson"
+        },
+        "email": {
+          "label": "Email Address",
+          "placeholder": "amelia.robertjohnson@pixmart.com"
+        },
+        "subject": {
+          "label": "Subject",
+          "options": [
+            {
+              "value": "general",
+              "label": "General Inquiry"
+            },
+            {
+              "value": "support",
+              "label": "Support Request"
+            },
+            {
+              "value": "sales",
+              "label": "Sales Inquiry"
+            },
+            {
+              "value": "feedback",
+              "label": "Feedback"
+            }
+          ]
+        },
+        "message": {
+          "label": "Message",
+          "placeholder": "Enter your message ..."
+        }
+      },
+      "checkboxes": {
+        "newsletter": "Subscribe me to Newsletter",
+        "policy": "I have read the User & Privacy Policy"
+      },
+      "button": "Send Message"
+    }
+  }
+}

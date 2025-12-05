@@ -1,0 +1,58 @@
+@import "../base/variables";
+@import "../base/mixins";
+
+.contact-content {
+  position: relative;
+  z-index: 1;
+  padding-top: $spacing-64;
+  padding-bottom: $spacing-64;
+
+  @include tablet {
+    padding-top: $spacing-64;
+    padding-bottom: $spacing-120;
+  }
+
+  @include desktop {
+    padding-top: $spacing-64;
+    padding-bottom: $spacing-120;
+  }
+
+  &__container {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-40;
+
+    @include tablet {
+      flex-direction: row;
+      gap: $spacing-40;
+      align-items: flex-end;
+    }
+
+    @include desktop {
+      gap: $spacing-40;
+    }
+  }
+
+  &__left {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-48;
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+
+    @include tablet {
+      flex: 1;
+      min-width: 0;
+    }
+  }
+
+  &__right {
+    width: 100%;
+
+    @include tablet {
+      flex: 1;
+      min-width: 0;
+    }
+  }
+}
