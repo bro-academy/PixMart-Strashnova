@@ -1,3 +1,5 @@
+{% from "../../components/button.twig" import button %}
+
 <section class="categories-section">
   <div class="categories-section__container content-wrapper">
     <div class="categories-section__grid">
@@ -80,7 +82,12 @@
         {{ index.categories.title_second }}
       </h2>
       <p class="categories-section__description">{{ index.categories.description }}</p>
-      <button> {{ index.categories.button }} </button>
+      {{ button({
+        text: index.categories.button,
+        type: 'accent',
+        size: 'extra-large',
+        href: '#'
+      }) }}
     </div>
   </div>
 </section>

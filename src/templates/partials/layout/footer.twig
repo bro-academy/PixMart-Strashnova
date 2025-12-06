@@ -1,4 +1,5 @@
 {% from "../ui/icon.twig" import icon %}
+{% from "../../components/button.twig" import button %}
 {% from "../../components/link.twig" import link %}
 
 <footer class="footer">
@@ -67,7 +68,15 @@
                       placeholder="{{ footer.newsletter.placeholder }}"
               >
             </label>
-            <button type="submit" class="footer__form-button">footer.newsletter.button</button>
+            {{ button({
+              text: footer.newsletter.button,
+              type: 'blue',
+              size: 'medium',
+              buttonType: 'submit',
+              attributes: {
+                class: 'footer__form-button'
+              }
+            }) }}
           </form>
         </div>
       </div>

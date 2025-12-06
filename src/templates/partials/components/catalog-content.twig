@@ -1,4 +1,6 @@
 {% from "../ui/icon.twig" import icon %}
+{% from "../../components/button.twig" import button %}
+{% from "../../components/checkbox.twig" import checkbox %}
 {% from "../../components/picture.twig" import picture %}
 
 <section class="catalog-content">
@@ -8,9 +10,15 @@
         <h2 class="catalog-filters__title">Categories</h2>
         <div class="catalog-filters__list">
           {% for category in catalog.filters.categories %}
-            <label> {{ category.name }}
-              <input type="checkbox">
-            </label>
+            {{ checkbox({
+              id: 'category-' ~ loop.index,
+              name: 'category',
+              label: category.name,
+              checked: category.checked|default(false),
+              attributes: {
+                class: 'catalog-filters__checkbox'
+              }
+            }) }}
           {% endfor %}
         </div>
       </div>
@@ -36,7 +44,15 @@
           {% endfor %}
         </div>
       </div>
-      <button class="catalog-filters__clear" type="reset">X</button>
+      {{ button({
+        text: 'Clear all filters',
+        type: 'secondary-white',
+        size: 'medium',
+        iconLeft: 'x-close',
+        attributes: {
+          class: 'catalog-filters__clear'
+        }
+      }) }}
     </aside>
 
     <div class="catalog__main">
@@ -72,7 +88,15 @@
       {% if catalog.active_filters|length > 0 %}
         <div class="catalog-tags">
           {% for filter in catalog.active_filters %}
-            <button>filter</button>
+            {{ button({
+              text: filter,
+              type: 'secondary-white',
+              size: 'medium',
+              iconRight: 'x-close',
+              attributes: {
+                class: 'catalog-tags__tag'
+              }
+            }) }}
           {% endfor %}
         </div>
       {% endif %}
@@ -111,7 +135,11 @@
       </div>
 
       <div class="catalog__load">
-        <button>Load More</button>
+        {{ button({
+          text: 'Load more',
+          type: 'secondary-white',
+          size: 'medium'
+        }) }}
       </div>
     </div>
   </div>

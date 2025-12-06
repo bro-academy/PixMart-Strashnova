@@ -1,0 +1,9 @@
+@import "../base/variables";
+@import "../base/mixins";
+
+.icon {
+  display: block;
+  width: 24px;
+  height: 24px;
+  fill: currentColor;
+}

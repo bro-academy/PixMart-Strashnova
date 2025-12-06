@@ -1,3 +1,5 @@
+{% from "../../components/button.twig" import button %}
+
 <div class="contact-heading">
   <div class="contact-heading__tag">
     {{ contacts.tag }}
@@ -9,5 +11,10 @@
   <p class="contact-heading__description">
     {{ contacts.description }}
   </p>
-  <button> {{ contacts.button.text }} </button>
+  {{ button({
+    text: contacts.button.text,
+    type: 'blue',
+    size: 'extra-large',
+    href: contacts.button.link
+  }) }}
 </div>

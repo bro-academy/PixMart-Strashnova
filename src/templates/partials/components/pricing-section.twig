@@ -1,4 +1,5 @@
 {% from "../ui/icon.twig" import icon %}
+{% from "../../components/button.twig" import button %}
 
 <section class="pricing-section">
   <div class="pricing-section__container content-wrapper">
@@ -30,7 +31,15 @@
                     </li>
                   {% endfor %}
                 </ul>
-                <button> {{ plan.button }} </button>
+                {{ button({
+                  text: plan.button,
+                  type: 'blue',
+                  size: 'extra-large',
+                  href: '#',
+                  attributes: {
+                    class: 'pricing-card__button'
+                  }
+                }) }}
               </div>
             </div>
           </div>

@@ -1,6 +1,7 @@
 @import "./_blog-content.scss";
 @import "./_blog-heading.scss";
 @import "./_blog-sidebar.scss";
+@import "./_button.scss";
 @import "./_catalog-card.scss";
 @import "./_catalog-content.scss";
 @import "./_catalog-filters.scss";
@@ -10,6 +11,7 @@
 @import "./_catalog.scss";
 @import "./_categories-section.scss";
 @import "./_category-card.scss";
+@import "./_checkbox.scss";
 @import "./_contact-content.scss";
 @import "./_contact-heading.scss";
 @import "./_contact-info.scss";
@@ -17,6 +19,7 @@
 @import "./_faq-item.scss";
 @import "./_faq-section.scss";
 @import "./_hero-section.scss";
+@import "./_icon.scss";
 @import "./_link.scss";
 @import "./_pricing-card.scss";
 @import "./_pricing-section.scss";

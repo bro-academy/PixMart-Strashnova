@@ -1,0 +1,61 @@
+{% from "../partials/ui/icon.twig" import icon %}
+
+{% macro button(params) %}
+  {% set type = params.type|default('accent') %}
+  {% set size = params.size|default('extra-large') %}
+  {% set structure = params.structure|default('icon-text') %}
+  {% set disabled = params.disabled|default(false) %}
+  {% set href = params.href|default(null) %}
+  {% set buttonType = params.buttonType|default('button') %}
+  {% set text = params.text|default('') %}
+  {% set iconLeft = params.iconLeft|default(null) %}
+  {% set iconRight = params.iconRight|default(null) %}
+  {% set attributes = params.attributes|default({}) %}
+  
+  {% set tag = href ? 'a' : 'button' %}
+  {% set baseClass = 'btn' %}
+  {% set typeClass = 'btn--' ~ type %}
+  {% set sizeClass = 'btn--' ~ size %}
+  {% set structureClass = structure == 'icon' ? 'btn--icon-only' : '' %}
+  {% set disabledClass = disabled ? 'btn--disabled' : '' %}
+  {% set customClass = attributes.class|default('') %}
+  {% set classesArray = [] %}
+  {% if baseClass %}{% set classesArray = classesArray|merge([baseClass]) %}{% endif %}
+  {% if typeClass %}{% set classesArray = classesArray|merge([typeClass]) %}{% endif %}
+  {% if sizeClass %}{% set classesArray = classesArray|merge([sizeClass]) %}{% endif %}
+  {% if structureClass %}{% set classesArray = classesArray|merge([structureClass]) %}{% endif %}
+  {% if disabledClass %}{% set classesArray = classesArray|merge([disabledClass]) %}{% endif %}
+  {% if customClass %}{% set classesArray = classesArray|merge([customClass]) %}{% endif %}
+  {% set classes = classesArray|join(' ') %}
+
+  <{{ tag }}
+    {% if href %}href="{{ href }}"{% else %}type="{{ buttonType }}"{% endif %}
+    class="{{ classes }}"
+    {% if disabled %}disabled{% endif %}
+    {% for key, value in attributes %}
+      {% if key != 'class' %}{{ key }}="{{ value }}"{% endif %}
+    {% endfor %}
+  >
+    {% if iconLeft and structure != 'icon' %}
+      <span class="btn__icon btn__icon--left">
+        {{ icon(iconLeft, 'btn__icon-svg') }}
+      </span>
+    {% endif %}
+
+    {% if structure == 'icon' and iconLeft %}
+      <span class="btn__icon">
+        {{ icon(iconLeft, 'btn__icon-svg') }}
+      </span>
+    {% endif %}
+
+    {% if text and structure != 'icon' %}
+      <span class="btn__text">{{ text }}</span>
+    {% endif %}
+
+    {% if iconRight and structure != 'icon' %}
+      <span class="btn__icon btn__icon--right">
+        {{ icon(iconRight, 'btn__icon-svg') }}
+      </span>
+    {% endif %}
+  </{{ tag }}>
+{% endmacro %}

@@ -1,4 +1,5 @@
 {% from "../ui/icon.twig" import icon %}
+{% from "../../components/button.twig" import button %}
 {% from "../../components/picture.twig" import picture %}
 
 <section class="hero">
@@ -14,8 +15,19 @@
       </h1>
       <p class="hero__description">{{ index.hero.description }}</p>
       <div class="hero__actions">
-        <button>{{ index.hero.button_primary }}</button>
-        <button>{{ index.hero.button_secondary }}</button>
+        {{ button({
+          text: index.hero.button_primary,
+          type: 'accent',
+          size: 'extra-large',
+          href: '#'
+        }) }}
+        {{ button({
+          text: index.hero.buttonSecondary,
+          type: 'secondary-neutral',
+          size: 'extra-large',
+          iconLeft: 'play-button',
+          href: '#'
+        }) }}
       </div>
     </div>
     <div class="hero__media">
