@@ -1,0 +1,76 @@
+@import "../base/variables";
+@import "../base/mixins";
+
+.contact-map {
+  position: relative;
+  height: 314px;
+  border-radius: $border-radius-large;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  padding: $spacing-16;
+
+  &__image-wrapper {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    border-radius: $border-radius-large;
+  }
+
+  &__image {
+    position: absolute;
+    width: 115.8%;
+    height: 149.65%;
+    left: -15.8%;
+    top: -35.35%;
+    object-fit: cover;
+    max-width: none;
+  }
+
+  &__card {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    gap: $spacing-16;
+    align-items: center;
+    background-color: $color-bg-base;
+    padding: $spacing-12 $spacing-16;
+    border-radius: $border-radius-medium;
+    box-shadow: 0 4px 40px $color-shadow-medium;
+  }
+
+  &__icon {
+    flex-shrink: 0;
+    width: 24px;
+    height: 24px;
+    fill: $color-primary;
+    stroke: $color-primary;
+  }
+
+  &__text {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    line-height: $line-height-p2;
+  }
+
+  &__title {
+    font-family: $font-family-secondary;
+    font-size: $font-size-p2;
+    font-weight: $font-weight-bold;
+    line-height: $line-height-p2;
+    color: $color-text-primary;
+    margin: 0;
+  }
+
+  &__address {
+    font-family: $font-family-secondary;
+    font-size: $font-size-p2;
+    font-weight: $font-weight-regular;
+    line-height: $line-height-p2;
+    color: $color-text-secondary;
+    margin: 0;
+  }
+}
