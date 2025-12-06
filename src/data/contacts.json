@@ -2,8 +2,8 @@
   "contacts": {
     "tag": "CONTACT",
     "title": {
-      "line1": "Get in Touch",
-      "line2": "with Us"
+      "line_1": "Get in Touch",
+      "line_2": "with Us"
     },
     "description": "We are here to help you navigate your creative journey. Reach out for any questions, support, or feedback.",
     "button": {

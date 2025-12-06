@@ -1,0 +1,52 @@
+{% from "../partials/ui/icon.twig" import icon %}
+
+{% macro link(params) %}
+  {% set text = params.text|default('') %}
+  {% set href = params.href|default('#') %}
+  {% set size = params.size|default('small') %}
+  {% set color = params.color|default('primary') %}
+  {% set underline = params.underline|default('off') %}
+  {% set disabled = params.disabled|default(false) %}
+  {% set iconLeft = params.iconLeft|default(null) %}
+  {% set iconRight = params.iconRight|default(null) %}
+  {% set attributes = params.attributes|default({}) %}
+  
+  {% set baseClass = 'link' %}
+  {% set sizeClass = 'link--' ~ size %}
+  {% set colorClass = 'link--' ~ color %}
+  {% set underlineClass = underline == 'dashed' ? 'link--underline-dashed' : '' %}
+  {% set disabledClass = disabled ? 'link--disabled' : '' %}
+  {% set customClass = attributes.class|default('') %}
+  {% set classesArray = [] %}
+  {% if baseClass %}{% set classesArray = classesArray|merge([baseClass]) %}{% endif %}
+  {% if sizeClass %}{% set classesArray = classesArray|merge([sizeClass]) %}{% endif %}
+  {% if colorClass %}{% set classesArray = classesArray|merge([colorClass]) %}{% endif %}
+  {% if underlineClass %}{% set classesArray = classesArray|merge([underlineClass]) %}{% endif %}
+  {% if disabledClass %}{% set classesArray = classesArray|merge([disabledClass]) %}{% endif %}
+  {% if customClass %}{% set classesArray = classesArray|merge([customClass]) %}{% endif %}
+  {% set classes = classesArray|join(' ') %}
+
+  <a
+    href="{{ disabled ? '#' : href }}"
+    class="{{ classes }}"
+    {% if disabled %}aria-disabled="true" tabindex="-1"{% endif %}
+    {% for key, value in attributes %}
+      {% if key != "class" %}{{ key }}="{{ value }}"{% endif %}
+    {% endfor %}
+  >
+    {% if iconLeft and size == 'large-icon' %}
+      <span class="link__icon link__icon--left">
+        {{ icon(iconLeft, 'link__icon-svg') }}
+      </span>
+    {% endif %}
+
+    <span class="link__text">{{ text }}</span>
+
+    {% if iconRight and size == 'large-icon' %}
+      <span class="link__icon link__icon--right">
+        {{ icon(iconRight, 'link__icon-svg') }}
+      </span>
+    {% endif %}
+  </a>
+{% endmacro %}
+

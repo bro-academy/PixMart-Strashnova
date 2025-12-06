@@ -1,3 +1,4 @@
+{% from "../../components/link.twig" import link %}
 {% from "../../components/picture.twig" import picture %}
 
 <section class="blog-content">
@@ -26,7 +27,16 @@
                   <p class="blog-content__caption-text">
                     {{ section.image.caption }}
                   </p>
-                  <a href="{{ section.image.link }}" class="blog-content__caption-link">Get this asset</a>
+                  {{ link({
+                    text: 'Get this asset',
+                    href: section.image.link,
+                    size: 'small',
+                    color: 'primary',
+                    underline: 'off',
+                    attributes: {
+                      class: 'blog-content__caption-link'
+                    }
+                  }) }}
                 </div>
               </div>
             {% endif %}

@@ -1,4 +1,5 @@
 {% from "../ui/icon.twig" import icon %}
+{% from "../../components/link.twig" import link %}
 
 <footer class="footer">
   <div class="footer__container content-wrapper">
@@ -23,7 +24,16 @@
               <ul class="footer__menu-list">
                 {% for linkItem in menu.links %}
                   <li class="footer__menu-item">
-                    <a href="#">{{ linkItem }}</a>
+                    {{ link({
+                      text: linkItem,
+                      href: '#',
+                      size: 'small',
+                      color: 'secondary',
+                      underline: 'off',
+                      attributes: {
+                        class: 'footer__menu-link'
+                      }
+                    }) }}
                   </li>
                 {% endfor %}
               </ul>
