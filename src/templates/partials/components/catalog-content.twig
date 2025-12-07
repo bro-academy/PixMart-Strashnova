@@ -2,6 +2,8 @@
 {% from "../../components/button.twig" import button %}
 {% from "../../components/checkbox.twig" import checkbox %}
 {% from "../../components/radiobutton.twig" import radiobutton %}
+{% from "../../components/switcher.twig" import switcher %}
+{% from "../../components/dropdown.twig" import dropdown %}
 {% from "../../components/picture.twig" import picture %}
 
 <section class="catalog-content">
@@ -28,9 +30,16 @@
         <h2 class="catalog-filters__title">Format Type</h2>
         <div class="catalog-filters__list">
           {% for format in catalog.filters.format_types %}
-            <label> {{ format.name }}
-              <input type="radio" name="format-type" value="{{ format.value }}">
-            </label>
+            {{ radiobutton({
+              id: 'format-' ~ loop.index,
+              name: 'format-type',
+              value: format.value|default(format.name),
+              label: format.name,
+              checked: format.checked|default(false),
+              attributes: {
+                class: 'catalog-filters__radio'
+              }
+            }) }}
           {% endfor %}
         </div>
       </div>
@@ -39,9 +48,15 @@
         <h2 class="catalog-filters__title">Style</h2>
         <div class="catalog-filters__list">
           {% for style in catalog.filters.styles %}
-            <label> {{ style.name }}
-              <input type="checkbox" name="style">
-            </label>
+            {{ switcher({
+              id: 'style-' ~ loop.index,
+              name: 'style',
+              label: style.name,
+              checked: style.active|default(false),
+              attributes: {
+                class: 'catalog-filters__switcher'
+              }
+            }) }}
           {% endfor %}
         </div>
       </div>
@@ -59,13 +74,24 @@
     <div class="catalog__main">
       <div class="catalog-sorting">
         <div class="catalog-sorting__left">
-          <label>
-            <select>
-              {% for option in catalog.sorting.options %}
-                <option value="{{ optionValue }}">{{ option }}</option>
-              {% endfor %}
-            </select>
-          </label>
+          {% set sortingOptions = [] %}
+          {% for option in catalog.sorting.options %}
+            {% set optionValue = option|lower|replace(' ', '-')|replace(':', '')|replace('price-', 'price') %}
+            {% set sortingOptions = sortingOptions|merge([{
+              value: optionValue,
+              label: option
+            }]) %}
+          {% endfor %}
+          {% set selectedValue = catalog.sorting.selected|lower|replace(' ', '-')|replace(':', '')|replace('price-', 'price') %}
+          {{ dropdown({
+            id: 'catalog-sorting',
+            name: 'sorting',
+            options: sortingOptions,
+            selected: selectedValue,
+            attributes: {
+              class: 'catalog-sorting__dropdown'
+            }
+          }) }}
           <button class="catalog-sorting__filter-btn" aria-label="Filter">
             <span>Filter</span>
             {{ icon("filter-lines", "icon--filter") }}
