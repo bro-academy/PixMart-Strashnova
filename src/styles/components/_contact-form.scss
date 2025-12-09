@@ -1,0 +1,86 @@
+@import "../base/variables";
+@import "../base/mixins";
+
+.contact-form {
+  background-color: $color-bg-base;
+  border-radius: $border-radius-large;
+  box-shadow: 0 4px 40px $color-shadow-medium;
+  padding: $spacing-32;
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-24;
+
+  &__field {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-4;
+  }
+
+  &__label {
+    font-family: $font-family-secondary;
+    font-size: $font-size-p3;
+    font-weight: $font-weight-regular;
+    line-height: $line-height-p3;
+    color: $color-text-primary;
+    padding: 2px 0;
+  }
+
+  &__text-field,
+  &__textarea-field {
+    width: 100%;
+  }
+
+  &__dropdown {
+    .dropdown__button {
+      height: auto;
+      min-height: auto;
+      padding: $spacing-20;
+      padding-right: 48px;
+      font-size: $font-size-p2;
+      line-height: $line-height-p2;
+    }
+
+    .dropdown__button-icon {
+      width: 24px;
+      height: 24px;
+    }
+
+    .dropdown__icon {
+      width: 24px;
+      height: 24px;
+    }
+  }
+
+  &__footer {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-32;
+    align-items: flex-start;
+
+    @include desktop {
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+    }
+  }
+
+  &__checkboxes {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    width: 100%;
+
+    @include desktop {
+      flex: 1;
+      min-width: 300px;
+    }
+  }
+
+  &__checkbox-item {
+    width: 100%;
+  }
+
+  &__checkbox {
+    width: 100%;
+  }
+}

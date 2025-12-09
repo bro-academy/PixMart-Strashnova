@@ -1,0 +1,94 @@
+{% from "../partials/ui/icon.twig" import icon %}
+
+{% macro textField(params) %}
+  {% set id = params.id %}
+  {% set name = params.name %}
+  {% set label = params.label %}
+  {% set placeholder = params.placeholder|default('') %}
+  {% set value = params.value|default('') %}
+  {% set type = params.type|default('text') %}
+  {% set size = params.size|default('small') %}
+  {% set state = params.state|default('default') %}
+  {% set required = params.required|default(false) %}
+  {% set disabled = params.disabled|default(false) %}
+  {% set errorMessage = params.errorMessage|default('') %}
+  {% set helpMessage = params.helpMessage|default('') %}
+  {% set validatedMessage = params.validatedMessage|default('') %}
+  {% set labelIcon = params.labelIcon|default(null) %}
+  {% set labelSize = params.labelSize|default('medium') %}
+  {% set attributes = params.attributes|default({}) %}
+
+  {% set baseClass = 'text-field' %}
+  {% set sizeClass = 'text-field--' ~ size %}
+  {% set stateClass = state != 'default' ? 'text-field--' ~ state : '' %}
+  {% set disabledClass = disabled ? 'text-field--disabled' : '' %}
+  {% set customClass = attributes.class|default('') %}
+  {% set classesArray = [baseClass] %}
+  {% if sizeClass %}{% set classesArray = classesArray|merge([sizeClass]) %}{% endif %}
+  {% if stateClass %}{% set classesArray = classesArray|merge([stateClass]) %}{% endif %}
+  {% if disabledClass %}{% set classesArray = classesArray|merge([disabledClass]) %}{% endif %}
+  {% if customClass %}{% set classesArray = classesArray|merge([customClass]) %}{% endif %}
+  {% set classes = classesArray|join(' ') %}
+
+  {% set labelBaseClass = 'text-field__label' %}
+  {% set labelSizeClass = 'text-field__label--' ~ labelSize %}
+  {% set labelDisabledClass = disabled ? 'text-field__label--disabled' : '' %}
+  {% set labelClassesArray = [labelBaseClass, labelSizeClass] %}
+  {% if labelDisabledClass %}{% set labelClassesArray = labelClassesArray|merge([labelDisabledClass]) %}{% endif %}
+  {% set labelClasses = labelClassesArray|join(' ') %}
+
+  <div class="{{ classes }}">
+    <div class="text-field__label-container">
+      <label class="{{ labelClasses }}" for="{{ id }}">
+        {% if labelIcon %}
+          <span class="text-field__label-icon">
+            {{ icon(labelIcon, 'text-field__label-icon-svg') }}
+          </span>
+        {% endif %}
+        <span class="text-field__label-text">{{ label }}</span>
+        {% if required %}
+          <span class="text-field__label-required" aria-label="Обязательное поле">*</span>
+        {% endif %}
+      </label>
+    </div>
+    
+    <div class="text-field__input-wrapper">
+      <input
+        type="{{ type }}"
+        id="{{ id }}"
+        name="{{ name }}"
+        {% if placeholder %}placeholder="{{ placeholder }}"{% endif %}
+        {% if value %}value="{{ value }}"{% endif %}
+        class="text-field__input"
+        {% if required %}required{% endif %}
+        {% if disabled %}disabled{% endif %}
+        {% if state == 'invalid' %}aria-invalid="true"{% endif %}
+        {% if errorMessage %}aria-describedby="{{ id }}-error"{% endif %}
+        {% if helpMessage %}aria-describedby="{{ id }}-help"{% endif %}
+        {% if validatedMessage %}aria-describedby="{{ id }}-validated"{% endif %}
+        {% for key, value in attributes %}
+          {% if key != 'class' %}{{ key }}="{{ value }}"{% endif %}
+        {% endfor %}
+      >
+    </div>
+
+    {% if state == 'invalid' and errorMessage %}
+      <div class="text-field__message text-field__message--error" id="{{ id }}-error" role="alert">
+        {{ errorMessage }}
+      </div>
+    {% endif %}
+
+    {% if state == 'validated' and validatedMessage %}
+      <div class="text-field__message text-field__message--validated" id="{{ id }}-validated">
+        {{ validatedMessage }}
+      </div>
+    {% endif %}
+
+    {% if state == 'help' and helpMessage %}
+      <div class="text-field__message text-field__message--help" id="{{ id }}-help">
+        {{ helpMessage }}
+      </div>
+    {% endif %}
+  </div>
+{% endmacro %}
+

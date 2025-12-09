@@ -1,0 +1,90 @@
+{% from "../partials/ui/icon.twig" import icon %}
+
+{% macro textarea(params) %}
+  {% set id = params.id %}
+  {% set name = params.name %}
+  {% set label = params.label %}
+  {% set placeholder = params.placeholder|default('') %}
+  {% set value = params.value|default('') %}
+  {% set rows = params.rows|default(6) %}
+  {% set state = params.state|default('default') %}
+  {% set required = params.required|default(false) %}
+  {% set disabled = params.disabled|default(false) %}
+  {% set errorMessage = params.errorMessage|default('') %}
+  {% set helpMessage = params.helpMessage|default('') %}
+  {% set validatedMessage = params.validatedMessage|default('') %}
+  {% set labelIcon = params.labelIcon|default(null) %}
+  {% set labelSize = params.labelSize|default('medium') %}
+  {% set attributes = params.attributes|default({}) %}
+
+  {% set baseClass = 'textarea' %}
+  {% set stateClass = state != 'default' ? 'textarea--' ~ state : '' %}
+  {% set disabledClass = disabled ? 'textarea--disabled' : '' %}
+  {% set customClass = attributes.class|default('') %}
+  {% set classesArray = [baseClass] %}
+  {% if stateClass %}{% set classesArray = classesArray|merge([stateClass]) %}{% endif %}
+  {% if disabledClass %}{% set classesArray = classesArray|merge([disabledClass]) %}{% endif %}
+  {% if customClass %}{% set classesArray = classesArray|merge([customClass]) %}{% endif %}
+  {% set classes = classesArray|join(' ') %}
+
+  {% set labelBaseClass = 'textarea__label' %}
+  {% set labelSizeClass = 'textarea__label--' ~ labelSize %}
+  {% set labelDisabledClass = disabled ? 'textarea__label--disabled' : '' %}
+  {% set labelClassesArray = [labelBaseClass, labelSizeClass] %}
+  {% if labelDisabledClass %}{% set labelClassesArray = labelClassesArray|merge([labelDisabledClass]) %}{% endif %}
+  {% set labelClasses = labelClassesArray|join(' ') %}
+
+  <div class="{{ classes }}">
+    <div class="textarea__label-container">
+      <label class="{{ labelClasses }}" for="{{ id }}">
+        {% if labelIcon %}
+          <span class="textarea__label-icon">
+            {{ icon(labelIcon, 'textarea__label-icon-svg') }}
+          </span>
+        {% endif %}
+        <span class="textarea__label-text">{{ label }}</span>
+        {% if required %}
+          <span class="textarea__label-required" aria-label="Обязательное поле">*</span>
+        {% endif %}
+      </label>
+    </div>
+    
+    <div class="textarea__textarea-wrapper">
+      <textarea
+        id="{{ id }}"
+        name="{{ name }}"
+        rows="{{ rows }}"
+        {% if placeholder %}placeholder="{{ placeholder }}"{% endif %}
+        class="textarea__textarea"
+        {% if required %}required{% endif %}
+        {% if disabled %}disabled{% endif %}
+        {% if state == 'invalid' %}aria-invalid="true"{% endif %}
+        {% if errorMessage %}aria-describedby="{{ id }}-error"{% endif %}
+        {% if helpMessage %}aria-describedby="{{ id }}-help"{% endif %}
+        {% if validatedMessage %}aria-describedby="{{ id }}-validated"{% endif %}
+        {% for key, value in attributes %}
+          {% if key != 'class' %}{{ key }}="{{ value }}"{% endif %}
+        {% endfor %}
+      >{{ value }}</textarea>
+    </div>
+
+    {% if state == 'invalid' and errorMessage %}
+      <div class="textarea__message textarea__message--error" id="{{ id }}-error" role="alert">
+        {{ errorMessage }}
+      </div>
+    {% endif %}
+
+    {% if state == 'validated' and validatedMessage %}
+      <div class="textarea__message textarea__message--validated" id="{{ id }}-validated">
+        {{ validatedMessage }}
+      </div>
+    {% endif %}
+
+    {% if state == 'help' and helpMessage %}
+      <div class="textarea__message textarea__message--help" id="{{ id }}-help">
+        {{ helpMessage }}
+      </div>
+    {% endif %}
+  </div>
+{% endmacro %}
+
