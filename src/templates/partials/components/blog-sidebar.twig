@@ -39,7 +39,7 @@
   <div class="blog-sidebar__latest">
     <h3 class="blog-sidebar__title">Latest Articles</h3>
     <ul class="blog-sidebar__articles">
-      {% for article in blog.latestArticles %}
+      {% for article in blog.latest_articles %}
         <li class="blog-sidebar__article-item">
           {{ link({
             text: article.title,

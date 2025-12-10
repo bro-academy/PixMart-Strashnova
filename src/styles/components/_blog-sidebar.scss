@@ -146,9 +146,13 @@
   &__article-link {
     display: flex;
     flex-direction: column;
+    align-items: flex-start;
     gap: $spacing-8;
     text-decoration: none;
-    width: 100%;
+    font-family: $font-family-primary;
+    font-size: $font-size-s5;
+    line-height: $line-height-p2;
+    padding: 0 0 $spacing-12 0;
   }
 
   &__article-title {
@@ -158,7 +162,6 @@
     line-height: $line-height-h5;
     color: $color-text-primary;
     margin: 0;
-    width: 100%;
     height: 26px;
   }
 

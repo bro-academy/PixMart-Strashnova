@@ -1,22 +1,15 @@
 @import "../base/variables";
 
 .footer {
-  &__container {
-  }
 
   &__main {
-    padding: $spacing-64 $spacing-24 $spacing-32;
+    padding: 0 0 $spacing-80;
     display: flex;
     flex-direction: column;
     gap: $spacing-72;
 
     @include tablet {
-      padding: $spacing-64 $spacing-32 $spacing-32;
       gap: $spacing-80;
-    }
-
-    @include desktop {
-      padding: $spacing-64 $container-padding $spacing-32;
     }
   }
 

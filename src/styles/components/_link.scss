@@ -70,10 +70,6 @@
       outline: none;
     }
 
-    &:visited:not(.link--disabled) {
-      color: $color-marina-900;
-    }
-
     &.link--disabled {
       color: $color-text-disabled;
       cursor: not-allowed;
