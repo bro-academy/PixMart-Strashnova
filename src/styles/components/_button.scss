@@ -40,17 +40,16 @@
   }
 
   &--large {
-    height: 40px;
-    font-size: $font-size-l2;
-    line-height: $line-height-l2;
+    font-size: $font-size-l1;
+    line-height: $line-height-l1;
 
     &.btn--icon-only {
       width: 40px;
-      padding: $spacing-12;
+      padding: $spacing-18 $spacing-32;
     }
 
     &:not(.btn--icon-only) {
-      padding: $spacing-8 $spacing-20;
+      padding: $spacing-18 $spacing-32;
     }
 
     .btn__icon {
@@ -122,9 +121,9 @@
   }
 
   &--secondary-neutral {
-    background-color: transparent;
+    background-color: $color-white;
     color: $color-text-primary;
-    border-color: $color-separator-bold;
+    border-color: $color-white;
 
     &:hover:not(:disabled):not(.btn--disabled) {
       background-color: $color-separator;
@@ -152,8 +151,8 @@
     }
 
     .btn__icon {
-      fill: $color-text-primary;
-      color: $color-text-primary;
+      fill: $color-primary;
+      color: $color-primary;
     }
 
     &.btn--disabled .btn__icon,
@@ -231,9 +230,8 @@
     }
 
     &-svg {
-      width: 100%;
-      height: 100%;
-      fill: currentColor;
+      width: 20px;
+      height: 20px;
     }
   }
 
