@@ -33,8 +33,8 @@
                 </ul>
                 {{ button({
                   text: plan.button,
-                  type: 'blue',
-                  size: 'extra-large',
+                  type: 'accent',
+                  size: 'large',
                   href: '#',
                   attributes: {
                     class: 'pricing-card__button'
@@ -61,7 +61,15 @@
                   </li>
                 {% endfor %}
               </ul>
-              <button> {{ plan.button }} </button>
+              {{ button({
+                text: plan.button,
+                type: 'secondary-neutral',
+                size: 'large',
+                href: '#',
+                attributes: {
+                  class: 'pricing-card__button btn--outline'
+                }
+              }) }}
             </div>
           </div>
         {% endif %}

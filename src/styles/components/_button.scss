@@ -164,6 +164,8 @@
 
   &--outline {
     @extend .btn--secondary-neutral;
+    border-color: $color-separator-bold;
+    background-color: transparent;
   }
 
   &--primary {
