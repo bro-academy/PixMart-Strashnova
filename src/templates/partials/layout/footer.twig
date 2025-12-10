@@ -29,7 +29,7 @@
                       text: linkItem,
                       href: '#',
                       size: 'small',
-                      color: 'secondary',
+                      color: 'pimary',
                       underline: 'off',
                       attributes: {
                         class: 'footer__menu-link'
@@ -70,8 +70,8 @@
             </label>
             {{ button({
               text: footer.newsletter.button,
-              type: 'blue',
-              size: 'medium',
+              type: 'accent',
+              size: 'extra-large-wide',
               buttonType: 'submit',
               attributes: {
                 class: 'footer__form-button'
@@ -86,7 +86,16 @@
     <div class="footer__copyright-container content-wrapper">
       <div class="footer__copyright-links">
         {% for linkItem in footer.links %}
-          <a href="#">{{ linkItem }}</a>
+          {{ link({
+            text: linkItem,
+            href: '#',
+            size: 'small',
+            color: 'secondary',
+            underline: 'off',
+            attributes: {
+              class: 'footer__copyright-link'
+            }
+          }) }}
           {% if not loop.last %}
             <span class="footer__copyright-separator">|</span>
           {% endif %}
