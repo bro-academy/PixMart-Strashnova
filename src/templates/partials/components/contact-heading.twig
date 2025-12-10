@@ -11,10 +11,12 @@
   <p class="contact-heading__description">
     {{ contacts.description }}
   </p>
-  {{ button({
-    text: contacts.button.text,
-    type: 'blue',
-    size: 'extra-large',
-    href: contacts.button.link
-  }) }}
+  <div class="contact-heading__button">
+    {{ button({
+      text: contacts.button.text,
+      type: 'accent',
+      size: 'extra-large',
+      href: contacts.button.link
+    }) }}
+  </div>
 </div>

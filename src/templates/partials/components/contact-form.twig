@@ -81,6 +81,7 @@
           name: 'policy',
           label: contacts.form.checkboxes.policy,
           required: true,
+          checked: true,
           attributes: {
             class: 'contact-form__checkbox'
           }
@@ -90,8 +91,8 @@
     {% from "../../components/button.twig" import button %}
     {{ button({
       text: contacts.form.button,
-      type: 'blue',
-      size: 'extra-large',
+      type: 'accent',
+      size: 'extra-large-wide',
       buttonType: 'submit',
       attributes: {
         class: 'contact-form__submit'

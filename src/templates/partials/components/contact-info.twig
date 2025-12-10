@@ -1,24 +1,19 @@
+{% from "../ui/icon.twig" import icon %}
 <div class="contact-info">
   <div class="contact-info__item">
-    <svg class="icon contact-info__icon" width="24" height="24" aria-hidden="true">
-      <use href="/src/assets/sprite.svg#icon-phone"></use>
-    </svg>
+    {{ icon("phone", "contact-info__icon") }}
     <p class="contact-info__text">
       {{ contacts.phone }}
     </p>
   </div>
   <div class="contact-info__item">
-    <svg class="icon contact-info__icon" width="24" height="24" aria-hidden="true">
-      <use href="/src/assets/sprite.svg#icon-mail"></use>
-    </svg>
+    {{ icon("mail", "contact-info__icon") }}
     <a href="mailto:{{ contacts.email }}" class="contact-info__link">
       {{ contacts.email }}
     </a>
   </div>
   <div class="contact-info__item">
-    <svg class="icon contact-info__icon" width="24" height="24" aria-hidden="true">
-      <use href="/src/assets/sprite.svg#icon-clock"></use>
-    </svg>
+    {{ icon("clock", "contact-info__icon") }}
     <p class="contact-info__text">
       {{ contacts.hours }}
     </p>

@@ -60,15 +60,33 @@
   }
 
   &--extra-large {
-    font-size: $font-size-l1;
-    line-height: $line-height-l1;
+    font-size: $font-size-l2;
+    line-height: $line-height-l2;
 
     &.btn--icon-only {
       padding: $spacing-20;
     }
 
     &:not(.btn--icon-only) {
-      padding: 18px $spacing-32;
+      padding: $spacing-20;
+    }
+
+    .btn__icon {
+      width: 24px;
+      height: 24px;
+    }
+  }
+
+  &--extra-large-wide {
+    font-size: $font-size-l2;
+    line-height: $line-height-l2;
+
+    &.btn--icon-only {
+      padding: $spacing-20 $spacing-40;
+    }
+
+    &:not(.btn--icon-only) {
+      padding: $spacing-20 $spacing-40;
     }
 
     .btn__icon {
