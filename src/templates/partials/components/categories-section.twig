@@ -7,12 +7,12 @@
         <div class="category-card">
           <div class="category-card__icon">
             <img
-              src="/src/assets/images/categories/templates.svg"
-              alt="{{ index.categories.items[0].title }}"
-              class="category-card__image"
-              width="96"
-              height="96"
-              loading="lazy"
+                    src="/src/assets/images/categories/ui-kits.svg"
+                    alt="{{ index.categories.items[0].title }}"
+                    class="category-card__image"
+                    width="96"
+                    height="96"
+                    loading="lazy"
             >
           </div>
           <div class="category-card__content">
@@ -23,12 +23,12 @@
         <div class="category-card">
           <div class="category-card__icon">
             <img
-              src="/src/assets/images/categories/slides.svg"
-              alt="{{ index.categories.items[1].title }}"
-              class="category-card__image"
-              width="96"
-              height="96"
-              loading="lazy"
+                    src="/src/assets/images/categories/presentation.svg"
+                    alt="{{ index.categories.items[1].title }}"
+                    class="category-card__image"
+                    width="96"
+                    height="96"
+                    loading="lazy"
             >
           </div>
           <div class="category-card__content">
@@ -59,12 +59,12 @@
         <div class="category-card">
           <div class="category-card__icon">
             <img
-              src="/src/assets/images/categories/design-tools.svg"
-              alt="{{ index.categories.items[3].title }}"
-              class="category-card__image"
-              width="96"
-              height="96"
-              loading="lazy"
+                    src="/src/assets/images/categories/illustrations.svg"
+                    alt="{{ index.categories.items[3].title }}"
+                    class="category-card__image"
+                    width="96"
+                    height="96"
+                    loading="lazy"
             >
           </div>
           <div class="category-card__content">
@@ -85,8 +85,11 @@
       {{ button({
         text: index.categories.button,
         type: 'accent',
-        size: 'extra-large',
-        href: '#'
+        size: 'large',
+        href: '#',
+        attributes: {
+          class: 'categories-section__button'
+        }
       }) }}
     </div>
   </div>
