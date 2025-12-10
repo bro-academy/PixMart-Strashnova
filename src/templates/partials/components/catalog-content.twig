@@ -6,8 +6,8 @@
 {% from "../../components/dropdown.twig" import dropdown %}
 {% from "../../components/picture.twig" import picture %}
 
-<section class="catalog-content">
-  <div class="catalog-content__container content-wrapper">
+<section class="catalog">
+  <div class="catalog__container content-wrapper">
     <aside class="catalog-filters">
       <div class="catalog-filters__section">
         <h2 class="catalog-filters__title">Categories</h2>
@@ -62,11 +62,11 @@
       </div>
       {{ button({
         text: 'Clear all filters',
-        type: 'secondary-white',
+        type: 'secondary-neutral',
         size: 'medium',
         iconLeft: 'x-close',
         attributes: {
-          class: 'catalog-filters__clear'
+          class: 'catalog-filters__clear btn--outline'
         }
       }) }}
     </aside>
@@ -93,7 +93,6 @@
             }
           }) }}
           <button class="catalog-sorting__filter-btn" aria-label="Filter">
-            <span>Filter</span>
             {{ icon("filter-lines", "icon--filter") }}
           </button>
         </div>
@@ -121,7 +120,7 @@
               size: 'medium',
               iconRight: 'x-close',
               attributes: {
-                class: 'catalog-tags__tag'
+                class: 'catalog-tags__tag btn--outline'
               }
             }) }}
           {% endfor %}
@@ -130,11 +129,11 @@
 
       <div class="catalog__grid">
         {% for product in catalog.products %}
-          <article class="catalog-card {% if product.sold_out %}catalog-product-card--sold-out{% endif %}">
+          <article class="catalog-card {% if product.sold_out %}catalog-card--sold-out{% endif %}">
             <div class="catalog-card__image-wrapper">
-              {{ picture('catalog-card__picture', 'catalog-product-card__image', 'products/' ~ product.image ~ '.png', product.title, 650, 520) }}
+              {{ picture('catalog-card__picture', 'catalog-card__image', 'products/' ~ product.image ~ '.png', product.title, 650, 520) }}
               {% if product.badge %}
-                <div class="catalog-card__badge catalog-product-card__badge--{{ product.badge_type }}">
+                <div class="catalog-card__badge catalog-card__badge--{{ product.badge_type }}">
                   {{ product.badge }}
                 </div>
               {% endif %}
@@ -149,7 +148,7 @@
                     {{ icon("heart", "icon--heart") }}
                   </button>
                   <button
-                          class="catalog-card__action catalog-product-card__action--primary"
+                          class="catalog-card__action catalog-card__action--primary"
                           aria-label="Add to cart"
                   >
                     {{ icon("shopping-bag", "icon--cart") }}
@@ -165,9 +164,13 @@
         {{ button({
           text: 'Load more',
           type: 'secondary-white',
-          size: 'medium'
+          size: 'large',
+          attributes: {
+            class: 'btn--outline'
+          }
         }) }}
       </div>
     </div>
   </div>
 </section>
+

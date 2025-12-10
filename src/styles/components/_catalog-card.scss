@@ -120,9 +120,7 @@
     .icon {
       width: 28px;
       height: 28px;
-      fill: none;
-      stroke: $color-text-primary;
-      stroke-width: 1.5;
+      fill: $color-text-primary;
     }
 
     &--primary {
@@ -130,7 +128,7 @@
       border-color: $color-primary;
 
       .icon {
-        stroke: $color-white;
+        fill: $color-white;
       }
     }
 
