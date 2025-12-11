@@ -3,22 +3,57 @@
 @import "../base/mixins";
 
 .catalog {
-  &__load {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding-top: $spacing-24;
+  padding-bottom: $spacing-64;
+
+  @include tablet {
+    padding-bottom: $spacing-80;
   }
 
-  &__-grid {
+  @include desktop {
+    padding-bottom: $spacing-120;
+  }
+
+  &__container {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-24;
+
+    @include tablet {
+      flex-direction: row;
+      gap: $spacing-24;
+      align-items: flex-start;
+    }
+
+    @include desktop {
+      gap: $spacing-24;
+    }
+  }
+
+  &__main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-24;
+    min-width: 0;
+    width: 100%;
+
+    @include tablet {
+      gap: $spacing-24;
+    }
+
+    @include desktop {
+      gap: $spacing-48;
+    }
+  }
+
+  &__grid {
     display: grid;
     grid-template-columns: 1fr;
     gap: $spacing-24;
 
     @include tablet {
       grid-template-columns: repeat(
-      3,
-                      1fr
+      3, 1fr
     );
       gap: $spacing-32;
     }
@@ -28,5 +63,153 @@
       gap: $spacing-32;
     }
   }
-}
 
+  &__card {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-20;
+    position: relative;
+
+    &--sold-out {
+      opacity: 0.5;
+    }
+
+    &__image-wrapper {
+      position: relative;
+      width: 100%;
+      height: 260px;
+      border-radius: $border-radius-large;
+      overflow: hidden;
+      background-color: $color-bg-alternative-2;
+    }
+
+    &__image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    &__badge {
+      position: absolute;
+      top: $spacing-16;
+      left: $spacing-16;
+      padding: 0 $spacing-16;
+      height: 40px;
+      border-radius: 100px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: $font-family-secondary;
+      font-size: $font-size-p2;
+      font-weight: 500;
+      line-height: $line-height-p2;
+      color: $color-white;
+      white-space: nowrap;
+
+      &--popular {
+        background-color: $color-primary;
+      }
+
+      &--new {
+        background-color: rgb(0, 119, 114); // Emerald 800
+      }
+
+      &--sold-out {
+        background-color: $color-bg-base;
+        color: $color-text-primary;
+      }
+    }
+
+    &__content {
+      display: flex;
+      flex-direction: column;
+      gap: $spacing-12;
+    }
+
+    &__title {
+      font-family: $font-family-primary;
+      font-size: $font-size-h5;
+      font-weight: 700;
+      line-height: $line-height-h5;
+      color: $color-text-primary;
+      margin: 0;
+      height: 26px;
+    }
+
+    &__category {
+      font-family: $font-family-secondary;
+      font-size: $font-size-p2;
+      font-weight: 400;
+      line-height: $line-height-p2;
+      color: $color-text-secondary;
+      margin: 0;
+    }
+
+    &__footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    &__price {
+      font-family: $font-family-primary;
+      font-size: $font-size-h5;
+      font-weight: 700;
+      line-height: $line-height-h5;
+      color: $color-text-primary;
+    }
+
+    &__actions {
+      display: flex;
+      gap: $spacing-8;
+      align-items: center;
+    }
+
+    &__action {
+      width: 40px;
+      height: 40px;
+      padding: $spacing-8;
+      border: 2px solid $color-text-base-icon;
+      border-radius: $border-radius-small;
+      background-color: $color-bg-base;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all $transition-base;
+
+      .icon {
+        width: 28px;
+        height: 28px;
+        fill: none;
+        stroke: $color-text-primary;
+        stroke-width: 1.5;
+      }
+
+      &--primary {
+        background-color: $color-primary;
+        border-color: $color-primary;
+
+        .icon {
+          stroke: $color-white;
+        }
+      }
+
+      &:hover {
+        background-color: $color-bg-alternative-2;
+      }
+
+      &--primary:hover {
+        background-color: color.adjust($color-primary, $lightness: -5%);
+      }
+    }
+  }
+
+  &__load {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: $spacing-24;
+  }
+}
