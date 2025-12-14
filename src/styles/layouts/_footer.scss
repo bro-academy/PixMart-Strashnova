@@ -1,9 +1,9 @@
 @import "../base/variables";
+@import "../base/mixins";
 
 .footer {
-
   &__main {
-    padding: 0 0 $spacing-80;
+    padding: $spacing-32 0 $spacing-64 0;
     display: flex;
     flex-direction: column;
     gap: $spacing-72;
@@ -17,7 +17,7 @@
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
-    gap: 80px;
+    gap: 32px;
     flex-wrap: wrap;
 
     @include tablet {
@@ -27,8 +27,11 @@
   }
 
   &__logo-section {
-    max-width: 320px;
     min-width: 320px;
+
+    @include tablet {
+      max-width: 320px;
+    }
   }
 
   &__logo {
@@ -165,7 +168,7 @@
   &__newsletter-form {
     display: flex;
     flex-direction: column;
-    gap: $spacing-24;
+    gap: 24px;
     width: 100%;
 
     @include tablet {
@@ -199,14 +202,18 @@
   &__form {
     display: flex;
     flex-direction: row;
-    gap: $spacing-8;
+    gap: 8px;
     width: 100%;
     align-items: center;
   }
 
-  &__form-input {
+  &__form-label {
     flex: 1;
-    width: auto;
+    width: 100%;
+  }
+
+  &__form-input {
+    width: 100%;
     padding: $spacing-20;
     border: 1px solid $color-separator-bold;
     border-radius: $border-radius-small;
