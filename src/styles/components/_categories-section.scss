@@ -15,7 +15,7 @@
   &__container {
     display: flex;
     flex-direction: column-reverse;
-    gap: $spacing-32;
+    gap: 64px;
     align-items: center;
 
     @include tablet {
@@ -36,7 +36,7 @@
     width: 100%;
     display: flex;
     flex-direction: row;
-    gap: $spacing-12;
+    gap: 20px;
     min-width: 0;
 
     @include tablet {
@@ -55,7 +55,7 @@
     flex: 1;
     display: flex;
     flex-direction: column;
-    gap: $spacing-12;
+    gap: 20px;
     min-width: 0;
 
     @include tablet {
@@ -81,10 +81,7 @@
         rgb(240, 246, 253) 0%,
         rgb(255 255 255 / 0) 100%
       );
-      border-bottom-left-radius: $border-radius-large;
-      border-bottom-right-radius: $border-radius-large;
-      border-top-left-radius: 0;
-      border-top-right-radius: 0;
+      border-radius: 0 0 $border-radius-large $border-radius-large;
       transform: none;
     }
   }
@@ -111,6 +108,7 @@
   }
 
   &__label {
+    text-align: left;
     font-family: $font-family-secondary;
     font-size: $font-size-body-medium;
     font-weight: 400;
@@ -121,10 +119,11 @@
   }
 
   &__title {
+    text-align: left;
     font-family: $font-family-primary;
-    font-size: $font-size-h3;
+    font-size: $font-size-h2;
     font-weight: 700;
-    line-height: $line-height-h3;
+    line-height: $line-height-h2;
     color: #222222;
     letter-spacing: -0.5px;
     margin: 0;
@@ -138,21 +137,10 @@
       font-size: $font-size-h2;
       line-height: $line-height-h2;
     }
-
-    br {
-      display: none;
-
-      @include tablet {
-        display: inline;
-      }
-
-      @include desktop {
-        display: inline;
-      }
-    }
   }
 
   &__description {
+    text-align: left;
     font-family: $font-family-secondary;
     font-size: $font-size-body;
     font-weight: 400;
