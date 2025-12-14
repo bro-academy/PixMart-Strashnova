@@ -15,18 +15,14 @@
   &__container {
     display: flex;
     flex-direction: column;
-    gap: $spacing-32;
+    gap: 48px;
     align-items: center;
-
-    @include desktop {
-      gap: $spacing-48;
-    }
   }
 
   &__header {
     display: flex;
     flex-direction: column;
-    gap: $spacing-24;
+    gap: 16px;
     align-items: center;
     text-align: center;
 
@@ -47,22 +43,12 @@
 
   &__title {
     font-family: $font-family-primary;
-    font-size: $font-size-h3;
+    font-size: $font-size-h2;
     font-weight: 700;
-    line-height: $line-height-h3;
+    line-height: $line-height-h2;
     color: rgb(34, 34, 34);
     letter-spacing: -0.5px;
     margin: 0;
-
-    @include tablet {
-      font-size: $font-size-h2;
-      line-height: $line-height-h2;
-    }
-
-    @include desktop {
-      font-size: $font-size-h2;
-      line-height: $line-height-h2;
-    }
   }
 
   &__plans {

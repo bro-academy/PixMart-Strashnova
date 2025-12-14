@@ -13,7 +13,9 @@
           <div class="pricing-card__wrapper">
             <div class="pricing-card pricing-card--highlighted">
               {% if plan.tag %}
-                <div class="pricing-card__tag">{{ plan.tag }}</div>
+                <div class="pricing-card__tag">
+                    <span class="pricing-card__tag-text">{{ plan.tag }}</span>
+                </div>
               {% endif %}
               <div class="pricing-card__header">
                 <h3 class="pricing-card__title">{{ plan.name }}</h3>
