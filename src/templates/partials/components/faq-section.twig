@@ -20,10 +20,10 @@
     <div class="faq-section__items">
       {% for item in index.faq.items %}
         <details
-          class="faq-item"
-          {% if item.expanded %}
-            open
-          {% endif %}
+                class="faq-item"
+                {% if item.expanded %}
+                  open
+                {% endif %}
         >
           <summary class="faq-item__summary">
             <h3 class="faq-item__question">{{ item.question }}</h3>
@@ -33,7 +33,7 @@
           </summary>
           {% if item.answer %}
             <div class="faq-item__answer">
-              <p>{{ item.answer }}</p>
+              {{ item.answer }}
             </div>
           {% endif %}
         </details>

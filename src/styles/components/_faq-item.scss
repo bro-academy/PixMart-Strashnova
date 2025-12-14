@@ -4,12 +4,11 @@
 .faq-item {
   background-color: $color-bg-base;
   border-radius: $border-radius-medium;
-  padding: $spacing-16;
+  padding: $spacing-27 $spacing-24;
   box-shadow: 0 4px 40px $color-shadow-medium;
   transition: all $transition-base;
   display: flex;
   flex-direction: column;
-  gap: $spacing-16;
 
   @include tablet {
     padding: $spacing-24;
@@ -17,8 +16,8 @@
 
   &__summary {
     display: flex;
-    gap: $spacing-8;
-    align-items: flex-start;
+    gap: 8px;
+    align-items: center;
     justify-content: space-between;
     list-style: none;
     cursor: pointer;
@@ -35,23 +34,12 @@
 
   &__question {
     font-family: $font-family-primary;
-    font-size: $font-size-h6;
+    font-size: $font-size-h5;
     font-weight: 700;
-    line-height: $line-height-h6;
+    line-height: $line-height-h5;
     color: $color-text-primary;
     margin: 0;
-    padding-top: 4px;
     flex: 1;
-
-    @include tablet {
-      font-size: $font-size-h5;
-      line-height: $line-height-h5;
-    }
-
-    @include desktop {
-      font-size: $font-size-h5;
-      line-height: $line-height-h5;
-    }
   }
 
   &__toggle {
@@ -77,19 +65,11 @@
 
   &__answer {
     font-family: $font-family-secondary;
-    font-size: $font-size-body-small;
+    font-size: $font-size-body-medium;
     font-weight: 400;
-    line-height: $line-height-body-small;
+    line-height: $line-height-body-medium;
     color: $color-text-primary;
-
-    @include tablet {
-      font-size: $font-size-body-medium;
-      line-height: $line-height-body-medium;
-    }
-
-    p {
-      margin: 0;
-    }
+    padding-top: $spacing-16;
   }
 
   &[open] {
