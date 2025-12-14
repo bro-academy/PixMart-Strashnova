@@ -18,13 +18,12 @@
 
   &__container {
     display: flex;
-    gap: $spacing-24;
+    gap: 16px;
     align-items: flex-start;
     height: auto;
     flex-wrap: nowrap;
     justify-content: flex-start;
     overflow-x: auto;
-    padding-bottom: $spacing-16;
     scrollbar-width: none;
 
     &::-webkit-scrollbar {
@@ -54,7 +53,7 @@
     width: auto;
     display: flex;
     flex-direction: column;
-    gap: $spacing-12;
+    gap: 20px;
     align-items: center;
     min-width: 0;
     max-width: 100%;
@@ -122,7 +121,7 @@
 
   &__title {
     font-family: $font-family-primary;
-    font-size: $font-size-body;
+    font-size: $font-size-s5;
     font-weight: 500;
     line-height: $line-height-body;
     color: $color-text-primary;
