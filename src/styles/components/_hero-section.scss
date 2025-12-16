@@ -2,12 +2,6 @@
 @import "../base/mixins";
 
 .hero {
-  //background-color: rgb(240, 246, 253);
-  //background-image: linear-gradient(
-  //                to bottom,
-  //                rgb(240, 246, 253) 44%,
-  //                rgb(255, 255, 255) 100%
-  //);
   background: linear-gradient(90deg, #F0F6FD 44%, #FFFFFF 100%) no-repeat;
   background-size: 100% 100%;
   padding-top: $spacing-32;
@@ -24,8 +18,9 @@
                     rgb(255, 255, 255) 100%
     );
 
-    padding: $spacing-80 $spacing-0;
-    margin-bottom: $spacing-80;
+    padding-top: $spacing-120;
+    padding-bottom: $spacing-110;
+    margin-bottom: $spacing-68;
   }
 
   @include desktop {
@@ -48,8 +43,8 @@
 
     @include tablet {
       flex-direction: row;
-      gap: $spacing-32;
-      align-items: flex-start;
+      gap: 102px;
+      align-items: center;
     }
 
     @include desktop {
@@ -67,10 +62,6 @@
 
     @include tablet {
       flex: 0 1 50%;
-      min-width: 0;
-      max-width: 100%;
-      gap: $spacing-24;
-      margin: 0;
     }
 
     @include desktop {
@@ -92,15 +83,6 @@
     display: flex;
     flex-direction: column;
 
-    @include tablet {
-      font-size: $font-size-h1;
-      line-height: $line-height-h1;
-    }
-
-    @include desktop {
-      font-size: $font-size-h1;
-      line-height: $line-height-h1;
-    }
   }
 
   &__title-line {
@@ -119,16 +101,6 @@
     line-height: $line-height-body;
     color: $color-text-secondary;
     margin: 0;
-
-    @include tablet {
-      font-size: $font-size-body-large;
-      line-height: $line-height-body-large;
-    }
-
-    @include desktop {
-      font-size: $font-size-body-large;
-      line-height: $line-height-body-large;
-    }
   }
 
   &__actions {
@@ -167,11 +139,11 @@
     overflow: hidden;
 
     @include tablet {
+      min-height: 387px;
       position: relative;
       flex: 0 1 50%;
       width: 100%;
       height: auto;
-      aspect-ratio: 624 / 544;
       transform: none;
       margin-top: 0;
       min-width: 0;
@@ -330,25 +302,30 @@
     align-items: center;
     justify-content: center;
     z-index: 4;
-    transform: scale(0.8);
 
     @include tablet {
-      transform: scale(0.95);
-    }
-
-    @include desktop {
-      transform: scale(1);
+      width: 56px;
+      height: 56px;
     }
 
     &--down {
       left: 18px;
       top: 235px;
+
+      @include tablet {
+        left: 30px;
+        top: 289px;
+      }
     }
 
     &--up {
       left: 306px;
       top: 6px;
-      border-radius: 5px;
+
+      @include tablet {
+        left: 314px;
+        top: 9px;
+      }
     }
   }
 
@@ -357,5 +334,10 @@
     height: 20px;
     fill: $color-primary-dark;
     color: $color-primary-dark;
+
+    @include tablet {
+      width: 32px;
+      height: 32px;
+    }
   }
 }
