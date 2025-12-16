@@ -10,10 +10,10 @@
     <div class="header__logo-menu">
       <a href="/" class="header__logo">
         <img
-          src="/src/assets/icons/logo.svg"
-          alt="{{ site_title }}"
-          width="215"
-          height="42"
+                src="/src/assets/icons/logo.svg"
+                alt="{{ site_title }}"
+                width="215"
+                height="42"
         >
       </a>
       <nav class="header__nav">
@@ -28,11 +28,13 @@
       <button class="header__search-button" aria-label="Search">
         {{ icon("search-md", "icon--search") }}
       </button>
-      <input
-        type="text"
-        class="header__search-input"
-        placeholder="{{ header.search_placeholder }}"
-      >
+      <label>
+        <input
+                type="text"
+                class="header__search-input"
+                placeholder="{{ header.search_placeholder }}"
+        >
+      </label>
       <button class="header__cart" aria-label="Shopping cart">
         {{ icon("shopping-bag", "icon--cart") }}
       </button>

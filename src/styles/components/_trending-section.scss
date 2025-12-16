@@ -124,18 +124,18 @@
     padding-right: $spacing-16;
     padding-bottom: $spacing-16;
 
-    @include tablet {
-      flex-wrap: nowrap;
-      gap: $spacing-20;
-      justify-content: center;
-      overflow-x: visible;
-      margin-left: -$spacing-32;
-      margin-right: -$spacing-32;
-      padding-left: $spacing-32;
-      padding-right: $spacing-32;
-      width: calc(100% + #{$spacing-32} * 2);
-      padding-bottom: 0;
-    }
+    //@include tablet {
+    //  flex-wrap: nowrap;
+    //  gap: $spacing-20;
+    //  justify-content: center;
+    //  overflow-x: visible;
+    //  margin-left: -$spacing-32;
+    //  margin-right: -$spacing-32;
+    //  padding-left: $spacing-32;
+    //  padding-right: $spacing-32;
+    //  width: calc(100% + #{$spacing-32} * 2);
+    //  padding-bottom: 0;
+    //}
 
     @include desktop {
       flex-wrap: nowrap;

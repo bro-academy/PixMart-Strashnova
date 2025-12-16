@@ -62,10 +62,6 @@
     flex: 1;
     justify-content: flex-start;
     min-width: 0;
-
-    @include tablet {
-      gap: $spacing-40;
-    }
   }
 
   &__logo {
@@ -185,7 +181,6 @@
 
     @include tablet {
       display: block;
-      width: 280px;
     }
   }
 
