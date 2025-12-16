@@ -13,6 +13,14 @@
     flex-direction: column;
     gap: 48px;
     align-items: center;
+
+    @include tablet {
+      gap: 104px;
+    }
+
+    @include desktop {
+      gap: 80px
+    }
   }
 
   &__header {
@@ -21,10 +29,6 @@
     gap: 16px;
     align-items: center;
     text-align: center;
-
-    @include desktop {
-      gap: $spacing-32;
-    }
   }
 
   &__label {

@@ -16,6 +16,10 @@
     min-width: 304px;
   }
 
+  @include desktop {
+    min-width: 416px;
+  }
+
   &__wrapper {
     display: flex;
     flex-direction: column;
