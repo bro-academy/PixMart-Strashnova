@@ -5,10 +5,6 @@
   margin-bottom: $spacing-64;
 
   @include tablet {
-    margin-bottom: $spacing-80;
-  }
-
-  @include desktop {
     margin-bottom: $spacing-120;
   }
 
@@ -21,7 +17,6 @@
     @include tablet {
       flex-direction: row;
       flex-wrap: nowrap;
-      gap: $spacing-32;
       align-items: flex-start;
     }
 
