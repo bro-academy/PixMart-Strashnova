@@ -6,10 +6,10 @@
     padding: $spacing-32 0 $spacing-64 0;
     display: flex;
     flex-direction: column;
-    gap: $spacing-72;
+    gap: 72px;
 
     @include tablet {
-      gap: $spacing-80;
+      padding-top: $spacing-64;
       padding-bottom: $spacing-87;
     }
   }
