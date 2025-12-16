@@ -2,20 +2,15 @@
 @import "../base/mixins";
 
 .faq-section {
-  margin-bottom: $spacing-64;
   position: relative;
   overflow: hidden;
-
-  @include tablet {
-    margin-bottom: $spacing-120;
-  }
 
   &__gradient {
     display: none;
     position: absolute;
-    height: 498px;
     width: 689px;
-    left: 412px;
+    height: 498px;
+    right: -77px;
     top: 164px;
     opacity: 0.1;
     background: $color-primary-dark no-repeat center;
@@ -35,8 +30,10 @@
     gap: $spacing-32;
     position: relative;
     z-index: 1;
+    margin-bottom: $spacing-64;
 
     @include tablet {
+      margin-bottom: $spacing-120;
       flex-direction: row;
       flex-wrap: nowrap;
       gap: $spacing-40;

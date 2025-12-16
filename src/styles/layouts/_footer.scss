@@ -10,6 +10,7 @@
 
     @include tablet {
       gap: $spacing-80;
+      padding-bottom: $spacing-87;
     }
   }
 
@@ -264,6 +265,10 @@
     align-items: center;
     gap: $spacing-32;
     flex-wrap: wrap;
+
+    @include tablet {
+      padding-inline: $spacing-80;
+    }
   }
 
   &__copyright-links {
