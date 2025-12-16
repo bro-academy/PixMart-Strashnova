@@ -22,6 +22,14 @@
     overflow-x: auto;
     scrollbar-width: none;
 
+    @include tablet {
+      justify-content: center;
+    }
+
+    @include desktop {
+      gap: 32px;
+    }
+
     &::-webkit-scrollbar {
       display: none;
     }
@@ -63,7 +71,7 @@
     @include desktop {
       width: 224px;
       height: 224px;
-      padding: $spacing-32;
+      padding: $spacing-37;
     }
   }
 
