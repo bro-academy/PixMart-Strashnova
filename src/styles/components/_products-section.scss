@@ -9,10 +9,6 @@
   box-sizing: border-box;
 
   @include tablet {
-    margin-bottom: $spacing-80;
-  }
-
-  @include desktop {
     margin-bottom: $spacing-120;
   }
 
@@ -29,23 +25,6 @@
     &::-webkit-scrollbar {
       display: none;
     }
-
-    @include tablet {
-      flex-wrap: nowrap;
-      gap: $spacing-20;
-      justify-content: center;
-      overflow-x: visible;
-      padding-bottom: 0;
-    }
-
-    @include desktop {
-      flex-wrap: nowrap;
-      gap: $spacing-32;
-      height: 272px;
-      justify-content: center;
-      overflow-x: visible;
-      padding-bottom: 0;
-    }
   }
 
   &__item {
@@ -58,17 +37,6 @@
     min-width: 0;
     max-width: 100%;
     box-sizing: border-box;
-
-    @include tablet {
-      width: auto;
-      flex-shrink: 0;
-    }
-
-    @include desktop {
-      flex: 1;
-      width: auto;
-      gap: $spacing-20;
-    }
   }
 
   &__icon {
@@ -87,10 +55,9 @@
     box-sizing: border-box;
 
     @include tablet {
-      width: 180px;
-      height: 180px;
-      padding: $spacing-20;
-      max-width: 100%;
+      width: 176px;
+      height: 224px;
+      padding: $spacing-37 $spacing-13;
     }
 
     @include desktop {
@@ -107,16 +74,6 @@
     object-fit: contain;
     object-position: center;
     flex-shrink: 0;
-
-    @include tablet {
-      width: 120px;
-      height: 120px;
-    }
-
-    @include desktop {
-      width: 150px;
-      height: 150px;
-    }
   }
 
   &__title {
@@ -131,15 +88,5 @@
     max-width: 100%;
     word-wrap: break-word;
     overflow-wrap: break-word;
-
-    @include tablet {
-      font-size: $font-size-body-medium;
-      line-height: $line-height-body-medium;
-    }
-
-    @include desktop {
-      font-size: $font-size-body-large;
-      line-height: $line-height-body-large;
-    }
   }
 }
