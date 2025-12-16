@@ -36,13 +36,13 @@
 
     @include tablet {
       flex: 0 1 50%;
-      gap: $spacing-16;
+      gap: 16px;
       min-width: 0;
     }
 
     @include desktop {
       flex: 1;
-      gap: $spacing-24;
+      gap: 20px;
     }
   }
 
