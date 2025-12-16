@@ -30,7 +30,8 @@
                     rgb(255, 255, 255) 100%
     );
 
-    padding: $spacing-120 $container-padding;
+    padding-top: $spacing-47;
+    padding-bottom: $spacing-47;
     margin-bottom: $spacing-120;
   }
 
@@ -48,8 +49,8 @@
     }
 
     @include desktop {
-      flex-direction: row;
-      gap: 36px;
+      gap: 176px;
+      padding-right: $spacing-40;
     }
   }
 
@@ -151,16 +152,7 @@
     }
 
     @include desktop {
-      position: absolute;
-      left: 53.89%;
-      right: 2.78%;
-      top: 50%;
-      transform: translateY(-50%);
-      width: 624px;
-      height: 544px;
-      aspect-ratio: auto;
-      margin-top: 0;
-      overflow: hidden;
+      min-height: 544px;
     }
   }
 
@@ -316,6 +308,10 @@
         left: 30px;
         top: 289px;
       }
+
+      @include desktop {
+        top: 446px
+      }
     }
 
     &--up {
@@ -325,6 +321,10 @@
       @include tablet {
         left: 314px;
         top: 9px;
+      }
+
+      @include desktop {
+        left: 494px;
       }
     }
   }
