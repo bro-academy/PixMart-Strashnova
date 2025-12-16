@@ -92,11 +92,6 @@
     line-height: $line-height-h3;
     color: $color-text-primary;
     margin: 0;
-
-    @include tablet {
-      font-size: 22px;
-      line-height: 28px;
-    }
   }
 
   &__price {
@@ -114,10 +109,5 @@
     line-height: $line-height-body-medium;
     color: $color-text-secondary-2;
     margin: 0;
-
-    @include tablet {
-      font-size: $font-size-body-medium;
-      line-height: $line-height-body-medium;
-    }
   }
 }
