@@ -44,11 +44,11 @@
 
     &.btn--icon-only {
       width: 40px;
-      padding: $spacing-18 $spacing-32;
+      padding: $spacing-14 $spacing-28;
     }
 
     &:not(.btn--icon-only) {
-      padding: $spacing-18 $spacing-32;
+      padding: $spacing-14 $spacing-28;
     }
 
     .btn__icon {
@@ -163,8 +163,8 @@
 
   &--outline {
     @extend .btn--secondary-neutral;
-    border-color: $color-separator-bold;
     background-color: transparent;
+    border: 2px solid $color-separator-bold;
   }
 
   &--primary {
