@@ -88,7 +88,10 @@
       "showing": 12,
       "total": 120
     },
-    "active_filters": ["UI Kit"],
+    "active_filters": [
+      "UI Kit",
+      "UI Kit"
+    ],
     "products": [
       {
         "title": "Lens Chronicles",

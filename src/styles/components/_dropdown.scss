@@ -56,6 +56,10 @@
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
+    font-family: $font-family-secondary;
+    font-weight: $font-weight-semibold;
+    font-size: $font-size-p2;
+    line-height: $line-height-p2;
   }
 
   &__button-icon {

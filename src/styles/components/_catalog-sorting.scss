@@ -38,7 +38,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: $spacing-12;
+    padding: $spacing-8;
     height: 40px;
     width: 40px;
     border: none;
@@ -50,9 +50,7 @@
     .icon {
       width: 24px;
       height: 24px;
-      fill: none;
-      stroke: $color-white;
-      stroke-width: 2;
+      fill: $color-white;
     }
 
     &:hover {
@@ -66,9 +64,9 @@
 
   &__dropdown {
     flex: 1;
-    max-width: 156px;
 
     @include tablet {
+      max-width: 156px;
       flex: none;
     }
 

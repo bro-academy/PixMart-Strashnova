@@ -9,15 +9,14 @@
 
   &__item {
     height: 32px;
-    padding: 6px $spacing-12;
     justify-content: center;
 
     .icon {
       width: 16px;
       height: 16px;
-      fill: none;
+      fill: $color-text-primary;
       stroke: $color-text-primary;
-      stroke-width: 2;
+      stroke-width: 1;
     }
   }
 }
