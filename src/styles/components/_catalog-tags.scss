@@ -1,6 +1,6 @@
 @use "sass:color";
-@import "../base/variables";
-@import "../base/mixins";
+@use "../base/variables" as *;
+@use "../base/mixins" as *;
 
 .catalog-tags {
   display: flex;

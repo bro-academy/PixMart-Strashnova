@@ -1,3 +1,6 @@
+@use "variables" as *;
+@use "mixins" as *;
+
 .content-wrapper {
   width: 100%;
   margin-inline: auto;

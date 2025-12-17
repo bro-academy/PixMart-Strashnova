@@ -1,54 +1,51 @@
 // Base
-@import "normalize.css/normalize.css";
-@import "base/variables";
-@import "base/mixins";
-@import "base/common";
-@import "base/reset";
+@use "normalize.css/normalize.css";
+@use "base/variables";
+@use "base/mixins";
+@use "base/common";
+@use "base/reset";
 
-@import "components/link";
-@import "components/icon";
-@import "components/checkbox";
-@import "components/button";
-@import "components/radiobutton";
-@import "components/switcher";
-@import "components/dropdown";
-@import "components/textarea";
-@import "components/text-field";
+@use "components/link";
+@use "components/icon";
+@use "components/checkbox";
+@use "components/button";
+@use "components/radiobutton";
+@use "components/switcher";
+@use "components/dropdown";
+@use "components/textarea";
+@use "components/text-field";
 
 // Layouts
-@import "layouts/header";
-@import "layouts/footer";
+@use "layouts/header";
+@use "layouts/footer";
 
 // Components
-@import "components/hero-section";
-@import "components/products-section";
-@import "components/categories-section";
-@import "components/category-card";
-@import "components/trending-section";
-@import "components/product-card";
-@import "components/products-section";
-@import "components/pricing-section";
-@import "components/pricing-card";
-@import "components/faq-section";
-@import "components/faq-item";
+@use "components/hero-section";
+@use "components/products-section";
+@use "components/categories-section";
+@use "components/category-card";
+@use "components/trending-section";
+@use "components/product-card";
+@use "components/pricing-section";
+@use "components/pricing-card";
+@use "components/faq-section";
+@use "components/faq-item";
 
-@import "components/catalog-heading";
-@import "components/catalog-filters";
-@import "components/catalog-sorting";
-@import "components/catalog-card";
-@import "components/catalog";
-@import "components/catalog-tags";
+@use "components/catalog-heading";
+@use "components/catalog-filters";
+@use "components/catalog-sorting";
+@use "components/catalog-card";
+@use "components/catalog";
+@use "components/catalog-tags";
 
-@import "components/blog-heading";
-@import "components/blog-content";
-@import "components/blog-section";
-@import "components/blog-sidebar";
+@use "components/blog-heading";
+@use "components/blog-content";
+@use "components/blog-section";
+@use "components/blog-sidebar";
 
-@import "components/contacts-section";
-@import "components/contact-content";
-@import "components/contact-heading";
-@import "components/contact-info";
-@import "components/contact-form";
-@import "components/contact-map";
-
-
+@use "components/contacts-section";
+@use "components/contact-content";
+@use "components/contact-heading";
+@use "components/contact-info";
+@use "components/contact-form";
+@use "components/contact-map";

@@ -1,5 +1,5 @@
 @use "sass:color";
-@import "../base/variables";
+@use "../base/variables" as *;
 
 .btn {
   display: inline-flex;
