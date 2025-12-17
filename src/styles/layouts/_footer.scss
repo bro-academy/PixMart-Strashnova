@@ -67,6 +67,7 @@
       gap: $spacing-48;
       width: auto;
       min-width: 300px;
+      flex-wrap: wrap;
     }
   }
 
@@ -267,6 +268,7 @@
     display: flex;
     gap: $spacing-8;
     align-items: center;
+    flex-wrap: wrap;
   }
 
   &__copyright-link {

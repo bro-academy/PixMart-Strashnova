@@ -26,6 +26,7 @@
       flex-direction: row;
       gap: $spacing-40;
       align-items: flex-end;
+      flex-wrap: wrap;
     }
 
     @include desktop {
