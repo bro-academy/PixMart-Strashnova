@@ -1,5 +1,8 @@
 {
   "site_title": "Pixmart",
+  "buttons": {
+    "go_to_product": "Go to product"
+  },
   "header": {
     "logo": "Pixmart",
     "menu": [

@@ -1,5 +1,6 @@
 {% from "../ui/icon.twig" import icon %}
 {% from "../../components/picture.twig" import picture %}
+{% from "../../components/button.twig" import button %}
 
 <section class="trending-section">
   <div class="trending-section__container content-wrapper">
@@ -27,6 +28,16 @@
                 {{ icon("trophy", "icon--trophy") }}
               </div>
             {% endif %}
+            <div class="product-card__overlay">
+              {{ button({
+                text: buttons.go_to_product,
+                type: 'accent',
+                size: 'large',
+                attributes: {
+                  class: 'product-card__go-to-btn'
+                }
+              }) }}
+            </div>
           </div>
           <div class="product-card__content">
             <div class="product-card__header">

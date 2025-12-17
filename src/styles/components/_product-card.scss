@@ -30,6 +30,17 @@
       height: 272px;
       flex: 0 0 auto;
     }
+
+    &:hover {
+      .product-card__overlay {
+        opacity: 1;
+        visibility: visible;
+      }
+
+      .product-card__image {
+        transform: scale(1.05);
+      }
+    }
   }
 
   &__picture {
@@ -42,6 +53,28 @@
     height: 100%;
     object-fit: cover;
     border-radius: $border-radius-large;
+    transition: transform $transition-base;
+  }
+
+  &__overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: $color-overlay;
+    border-radius: $spacing-16;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity $transition-base, visibility $transition-base;
+    z-index: 10;
+  }
+
+  &__go-to-btn {
+    z-index: 11;
   }
 
   &__badge {
@@ -52,6 +85,7 @@
     padding: $spacing-12;
     border-bottom-left-radius: $border-radius-large;
     border-top-right-radius: $border-radius-large;
+    z-index: 20;
 
     @include tablet {
       padding: $spacing-16;
