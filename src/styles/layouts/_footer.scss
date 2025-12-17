@@ -282,7 +282,7 @@
     font-size: $font-size-body-medium;
     font-weight: 400;
     line-height: $line-height-body-medium;
-    color: rgb(231 238 247 / 0.66);
+    color: $color-text-secondary-2-invert;
     text-decoration: none;
     transition: color $transition-base;
 
@@ -292,7 +292,7 @@
   }
 
   &__copyright-separator {
-    color: rgb(231 238 247 / 0.66);
+    color: $color-text-secondary-2-invert;
   }
 
   &__copyright-text {
@@ -300,7 +300,7 @@
     font-size: $font-size-body-medium;
     font-weight: 400;
     line-height: $line-height-body-medium;
-    color: rgb(231 238 247 / 0.66);
+    color: $color-text-secondary-2-invert;
     margin: 0;
   }
 }

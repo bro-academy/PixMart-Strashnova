@@ -2,7 +2,7 @@
 @import "../base/mixins";
 
 .hero {
-  background: linear-gradient(90deg, #F0F6FD 44%, #FFFFFF 100%) no-repeat;
+  background: linear-gradient(90deg, $color-gradient-start 44%, $color-white 100%) no-repeat;
   background-size: 100% 100%;
   padding-top: $spacing-32;
   padding-bottom: $spacing-64;
@@ -14,8 +14,8 @@
   @include tablet {
     background-image: linear-gradient(
                     to right,
-                    rgb(240, 246, 253) 44%,
-                    rgb(255, 255, 255) 100%
+                    $color-gradient-start 44%,
+                    $color-white 100%
     );
 
     padding-top: $spacing-120;
@@ -26,8 +26,8 @@
   @include desktop {
     background-image: linear-gradient(
                     to right,
-                    rgb(240, 246, 253) 44%,
-                    rgb(255, 255, 255) 100%
+                    $color-gradient-start 44%,
+                    $color-white 100%
     );
 
     padding-top: $spacing-47;

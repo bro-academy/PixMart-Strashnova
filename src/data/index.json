@@ -8,7 +8,10 @@
       "title_line_3_post": "Assets",
       "description": "From our inspiring illustrations to dynamic UI/UX kits, elevate your projects with our premium digital design resources.",
       "button_primary": "Shop Now",
-      "button_secondary": "Watch About Us"
+      "button_secondary": "Watch About Us",
+      "alt_laptop": "Digital assets showcase on laptop",
+      "alt_phone": "Mobile app showcase on phone",
+      "alt_card": "Product card preview"
     },
     "products": {
       "title": "Products Section",

@@ -21,7 +21,7 @@
   {% if customClass %}{% set classesArray = classesArray|merge([customClass]) %}{% endif %}
   {% set classes = classesArray|join(' ') %}
 
-  <div class="{{ classes }}">
+  <label class="{{ classes }}">
     <input
       type="checkbox"
       id="{{ id }}"
@@ -35,9 +35,8 @@
         {% if key != "class" %}{{ key }}="{{ value }}"{% endif %}
       {% endfor %}
     >
-    <label class="checkbox__label" for="{{ id }}">
+    <span class="checkbox__label">
       {{ label }}
-    </label>
-  </div>
+    </span>
+  </label>
 {% endmacro %}
-

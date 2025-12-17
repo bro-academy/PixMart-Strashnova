@@ -21,7 +21,7 @@
     padding: 0;
     cursor: pointer;
     appearance: none;
-    background-color: rgb(204 204 204);
+    background-color: $color-grey-medium;
     border: none;
     border-radius: 12px;
     position: relative;
@@ -50,7 +50,7 @@
     }
 
     &:active:not(:checked):not(:disabled) {
-      background-color: rgb(180 180 180);
+      background-color: $color-grey-dark;
     }
 
     &:active:checked:not(:disabled) {
@@ -58,7 +58,7 @@
     }
 
     &:hover:not(:checked):not(:disabled):not(:active):not(:focus-visible) {
-      background-color: rgb(220 220 220);
+      background-color: $color-grey-light;
     }
 
     &:hover:checked:not(:disabled):not(:active):not(:focus-visible) {

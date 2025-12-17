@@ -45,13 +45,13 @@
         <span class="textarea__label-text">{{ label }}</span>
       </label>
     </div>
-    
-    <div class="textarea__textarea-wrapper">
+
+    <label class="textarea__textarea-wrapper">
       <textarea
-        id="{{ id }}"
-        name="{{ name }}"
-        rows="{{ rows }}"
-        {% if placeholder %}placeholder="{{ placeholder }}"{% endif %}
+              id="{{ id }}"
+              name="{{ name }}"
+              rows="{{ rows }}"
+              {% if placeholder %}placeholder="{{ placeholder }}"{% endif %}
         class="textarea__textarea"
         {% if required %}required{% endif %}
         {% if disabled %}disabled{% endif %}
@@ -59,11 +59,13 @@
         {% if errorMessage %}aria-describedby="{{ id }}-error"{% endif %}
         {% if helpMessage %}aria-describedby="{{ id }}-help"{% endif %}
         {% if validatedMessage %}aria-describedby="{{ id }}-validated"{% endif %}
-        {% for key, value in attributes %}
-          {% if key != 'class' %}{{ key }}="{{ value }}"{% endif %}
-        {% endfor %}
-      >{{ value }}</textarea>
-    </div>
+      {% for key, value in attributes %}
+        {% if key != 'class' %}{{ key }}="{{ value }}"{% endif %}
+      {% endfor %}
+      >
+      {{ value }}
+      </textarea>
+    </label>
 
     {% if state == 'invalid' and errorMessage %}
       <div class="textarea__message textarea__message--error" id="{{ id }}-error" role="alert">

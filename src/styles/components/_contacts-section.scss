@@ -24,8 +24,8 @@
     height: 604px;
     background: linear-gradient(
       180deg,
-      rgb(240, 246, 253) 0.2%,
-      rgb(255 255 255 / 0) 99.8%
+      $color-gradient-start 0.2%,
+      rgba($color-white, 0) 99.8%
     );
     z-index: 0;
     pointer-events: none;

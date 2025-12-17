@@ -8,7 +8,7 @@
       <span class="header__burger-line"></span>
     </button>
     <div class="header__logo-menu">
-      <a href="/" class="header__logo">
+      <a href="/" class="header__logo" target="_parent">
         <img
                 src="/src/assets/icons/logo.svg"
                 alt="{{ site_title }}"
@@ -18,23 +18,26 @@
       </a>
       <nav class="header__nav">
         {% for item in header.menu %}
-          <a href="{% if item.url %}{{ item.url }}{% else %}#{% endif %}" class="header__nav-item">
+          <a href="{% if item.url %}{{ item.url }}{% else %}#{% endif %}" class="header__nav-item" target="_parent">
             {%- if item.name %}{{ item.name }}{% else %}{{ item }}{% endif -%}
           </a>
         {% endfor %}
       </nav>
     </div>
     <div class="header__actions">
-      <button class="header__search-button" aria-label="Search">
-        {{ icon("search-md", "icon--search") }}
-      </button>
-      <label>
-        <input
-                type="text"
-                class="header__search-input"
-                placeholder="{{ header.search_placeholder }}"
-        >
-      </label>
+      <form class="header__search-form" action="#" role="search">
+        <button type="submit" class="header__search-button" aria-label="Search">
+          {{ icon("search-md", "icon--search") }}
+        </button>
+        <label class="header__search-label">
+          <input
+                  type="text"
+                  name="site-search"
+                  class="header__search-input"
+                  placeholder="{{ header.search_placeholder }}"
+          >
+        </label>
+      </form>
       <button class="header__cart" aria-label="Shopping cart">
         {{ icon("shopping-bag", "icon--cart") }}
       </button>
@@ -44,7 +47,7 @@
   <div class="header__mobile-menu">
     <nav class="header__mobile-nav">
       {% for item in header.menu %}
-        <a href="{% if item.url %}{{ item.url }}{% else %}#{% endif %}" class="header__mobile-link">
+        <a href="{% if item.url %}{{ item.url }}{% else %}#{% endif %}" class="header__mobile-link" target="_parent">
           {%- if item.name %}{{ item.name }}{% else %}{{ item }}{% endif -%}
         </a>
       {% endfor %}

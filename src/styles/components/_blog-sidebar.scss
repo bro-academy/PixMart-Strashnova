@@ -46,7 +46,7 @@
     font-size: $font-size-p2;
     font-weight: $font-weight-regular;
     line-height: $line-height-p2;
-    color: rgb(34 34 34 / 0.5);
+    color: rgba($color-header, 0.5);
     margin: 0;
     width: 100%;
   }
@@ -139,7 +139,7 @@
 
     &:not(:last-child) {
       padding-bottom: $spacing-24;
-      border-bottom: 1px solid rgb(34 34 34 / 0.15);
+      border-bottom: 1px solid rgba($color-header, 0.15);
     }
   }
 

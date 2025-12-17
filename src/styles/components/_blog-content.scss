@@ -145,7 +145,7 @@
     font-size: $font-size-p2;
     font-weight: $font-weight-regular;
     line-height: $line-height-p2;
-    color: rgb(34 34 34 / 0.7);
+    color: rgba($color-header, 0.7);
     margin: 0;
     white-space: nowrap;
   }

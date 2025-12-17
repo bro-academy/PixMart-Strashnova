@@ -9,6 +9,7 @@
   {% set disabled = params.disabled|default(false) %}
   {% set iconLeft = params.iconLeft|default(null) %}
   {% set iconRight = params.iconRight|default(null) %}
+  {% set target = params.target|default('_parent') %}
   {% set attributes = params.attributes|default({}) %}
   
   {% set baseClass = 'link' %}
@@ -30,6 +31,7 @@
     href="{{ disabled ? '#' : href }}"
     class="{{ classes }}"
     {% if disabled %}aria-disabled="true" tabindex="-1"{% endif %}
+    target="{{ target }}"
     {% for key, value in attributes %}
       {% if key != "class" %}{{ key }}="{{ value }}"{% endif %}
     {% endfor %}
