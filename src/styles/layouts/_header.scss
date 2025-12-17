@@ -8,7 +8,7 @@
   position: sticky;
   top: 0;
   z-index: 300;
-  width: 100%;
+
 
   &__container {
     padding-top: $spacing-16;
@@ -69,7 +69,6 @@
     width: auto;
     flex-shrink: 0;
     display: block;
-    text-decoration: none;
     transition: opacity $transition-base;
 
     @include tablet {
@@ -83,7 +82,6 @@
     img {
       height: 100%;
       width: auto;
-      display: block;
     }
   }
 
@@ -256,7 +254,6 @@
     line-height: $line-height-s5;
     font-weight: 600;
     color: $color-text-primary;
-    text-decoration: none;
     padding: $spacing-18 $spacing-32;
     display: block;
   }

@@ -43,7 +43,6 @@
     img {
       height: 100%;
       width: auto;
-      display: block;
     }
   }
 
@@ -61,7 +60,7 @@
     flex-direction: column;
     gap: $spacing-32;
     min-width: 0;
-    width: 100%;
+
 
     @include tablet {
       flex-direction: row;
@@ -85,7 +84,6 @@
     font-weight: 700;
     line-height: $line-height-h5;
     color: $color-text-primary;
-    margin: 0;
     text-align: left;
   }
 
@@ -94,9 +92,6 @@
     flex-direction: column;
     gap: $spacing-8;
     align-items: flex-start;
-    padding: 0;
-    list-style: none;
-    margin: 0;
   }
 
   &__menu-item {
@@ -109,7 +104,6 @@
     font-weight: 400;
     line-height: $line-height-body-medium;
     color: $color-text-secondary;
-    text-decoration: none;
     transition: color $transition-base;
 
     &:hover {
@@ -121,7 +115,7 @@
     display: flex;
     flex-direction: column;
     gap: $spacing-32;
-    width: 100%;
+
 
     @include tablet {
       flex-direction: row;
@@ -193,7 +187,6 @@
     font-weight: 700;
     line-height: $line-height-h4;
     color: $color-text-primary;
-    margin: 0;
     display: flex;
     flex-direction: column;
     gap: $spacing-0;
@@ -254,7 +247,6 @@
 
   &__copyright {
     background-color: $color-bg-invert;
-    width: 100%;
   }
 
   &__copyright-container {
@@ -283,7 +275,6 @@
     font-weight: 400;
     line-height: $line-height-body-medium;
     color: $color-text-secondary-2-invert;
-    text-decoration: none;
     transition: color $transition-base;
 
     &:hover {
