@@ -6,7 +6,7 @@
   width: auto;
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: $spacing-16;
   align-items: center;
   min-width: 0;
   max-width: 100%;
@@ -74,7 +74,7 @@
   &__content {
     display: flex;
     flex-direction: column;
-    gap: 4px;
+    gap: $spacing-4;
     width: 100%;
   }
 

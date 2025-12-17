@@ -6,7 +6,7 @@
   padding: $spacing-32;
   flex-direction: column;
   align-items: flex-start;
-  gap: 32px;
+  gap: $spacing-32;
   background-color: $color-bg-base;
   border-radius: $border-radius-large;
   box-shadow: 0 4px 40px $color-shadow-medium;
@@ -81,7 +81,7 @@
   &__header {
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    gap: $spacing-16;
     width: 100%;
 
     @include desktop {
@@ -105,7 +105,7 @@
 
   &__price-wrapper {
     display: flex;
-    gap: 4px;
+    gap: $spacing-4;
     align-items: flex-end;
     width: 100%;
   }
@@ -131,7 +131,7 @@
   &__content {
     display: flex;
     flex-direction: column;
-    gap: 40px;
+    gap: $spacing-40;
     padding-top: $spacing-40;
     border-top: 1px solid $color-line;
     width: 100%;
@@ -153,13 +153,13 @@
   &__features {
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    gap: $spacing-16;
     width: 100%;
   }
 
   &__feature {
     display: flex;
-    gap: 16px;
+    gap: $spacing-16;
     align-items: center;
     font-family: $font-family-secondary;
     font-size: $font-size-body-medium;

@@ -67,7 +67,7 @@
   &__checkboxes {
     display: flex;
     flex-direction: column;
-    gap: 6px;
+    gap: $spacing-6;
     width: 100%;
 
     @include desktop {

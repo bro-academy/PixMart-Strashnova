@@ -6,7 +6,7 @@
     padding: $spacing-32 0 $spacing-64 0;
     display: flex;
     flex-direction: column;
-    gap: 72px;
+    gap: $spacing-72;
 
     @include tablet {
       padding-top: $spacing-64;
@@ -18,7 +18,7 @@
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
-    gap: 32px;
+    gap: $spacing-32;
     flex-wrap: wrap;
 
     @include tablet {
@@ -127,7 +127,7 @@
       flex-direction: row;
       justify-content: space-between;
       align-items: flex-end;
-      gap: 80px;
+      gap: $spacing-80;
       width: auto;
     }
 
@@ -135,7 +135,7 @@
       flex-direction: row;
       justify-content: space-between;
       align-items: flex-end;
-      gap: 122px;
+      gap: $spacing-122;
     }
   }
 
@@ -169,7 +169,7 @@
   &__newsletter-form {
     display: flex;
     flex-direction: column;
-    gap: 24px;
+    gap: $spacing-24;
     width: 100%;
 
     @include tablet {
@@ -196,14 +196,14 @@
     margin: 0;
     display: flex;
     flex-direction: column;
-    gap: 0;
+    gap: $spacing-0;
     min-width: 216px;
   }
 
   &__form {
     display: flex;
     flex-direction: row;
-    gap: 8px;
+    gap: $spacing-8;
     width: 100%;
     align-items: center;
   }

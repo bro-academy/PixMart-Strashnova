@@ -33,7 +33,7 @@
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 4px;
+    gap: $spacing-4;
     padding: 0;
     background-color: $color-marina-800;
     border: 1px solid $color-separator-bold;
@@ -247,7 +247,7 @@
     display: flex;
     flex-direction: column;
     padding: $spacing-16;
-    gap: 8px;
+    gap: $spacing-8;
   }
 
   &__mobile-link {

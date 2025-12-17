@@ -54,7 +54,7 @@
     margin: 0;
     display: flex;
     flex-direction: column;
-    gap: 0;
+    gap: $spacing-0;
 
     @include tablet {
       font-size: $font-size-h1;

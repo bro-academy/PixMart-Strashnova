@@ -11,11 +11,11 @@
   &__container {
     display: flex;
     flex-direction: column;
-    gap: 48px;
+    gap: $spacing-48;
     align-items: center;
 
     @include tablet {
-      gap: 104px;
+      gap: $spacing-104;
     }
 
     @include desktop {
@@ -26,7 +26,7 @@
   &__header {
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    gap: $spacing-16;
     align-items: center;
     text-align: center;
   }

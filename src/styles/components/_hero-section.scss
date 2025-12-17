@@ -39,17 +39,17 @@
     display: flex;
     flex-direction: column-reverse;
     align-items: center;
-    gap: 36px;
+    gap: $spacing-36;
     position: relative;
 
     @include tablet {
       flex-direction: row;
-      gap: 102px;
+      gap: $spacing-102;
       align-items: center;
     }
 
     @include desktop {
-      gap: 176px;
+      gap: $spacing-176;
       padding-right: $spacing-40;
     }
   }
@@ -58,7 +58,7 @@
     width: 100%;
     display: flex;
     flex-direction: column;
-    gap: 32px;
+    gap: $spacing-32;
     z-index: 1;
 
     @include tablet {
@@ -107,7 +107,7 @@
   &__actions {
     display: flex;
     flex-direction: row;
-    gap: 24px;
+    gap: $spacing-24;
     align-items: center;
     flex-wrap: nowrap;
     width: 100%;
