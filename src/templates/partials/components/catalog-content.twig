@@ -76,9 +76,16 @@
       <div class="catalog-filters-mobile__panel">
         <div class="catalog-filters-mobile__header">
           <h2 class="catalog-filters-mobile__title">Filters</h2>
-          <button class="catalog-filters-mobile__close" aria-label="Close filters">
-            {{ icon("x-close", "icon--close") }}
-          </button>
+          {{ button({
+            text: '',
+            type: 'secondary-neutral',
+            size: 'medium',
+            iconLeft: 'x-close',
+            attributes: {
+              class: 'catalog-filters-mobile__close btn--outline',
+              'aria-label': 'Close filters'
+            }
+          }) }}
         </div>
         <div class="catalog-filters-mobile__content">
           {{ button({
