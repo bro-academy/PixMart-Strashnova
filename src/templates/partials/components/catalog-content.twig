@@ -71,6 +71,88 @@
       }) }}
     </aside>
 
+    <div class="catalog-filters-mobile" aria-hidden="true">
+      <div class="catalog-filters-mobile__overlay"></div>
+      <div class="catalog-filters-mobile__panel">
+        <div class="catalog-filters-mobile__header">
+          <h2 class="catalog-filters-mobile__title">Filters</h2>
+          <button class="catalog-filters-mobile__close" aria-label="Close filters">
+            {{ icon("x-close", "icon--close") }}
+          </button>
+        </div>
+        <div class="catalog-filters-mobile__content">
+          {{ button({
+            text: 'Clear all filters',
+            type: 'secondary-neutral',
+            size: 'medium',
+            iconLeft: 'x-close',
+            attributes: {
+              class: 'catalog-filters-mobile__clear btn--outline'
+            }
+          }) }}
+          <div class="catalog-filters-mobile__section">
+            <h3 class="catalog-filters-mobile__section-title">Categories</h3>
+            <div class="catalog-filters-mobile__list">
+              {% for category in catalog.filters.categories %}
+                {{ checkbox({
+                  id: 'mobile-category-' ~ loop.index,
+                  name: 'category',
+                  label: category.name,
+                  checked: category.checked|default(false),
+                  attributes: {
+                    class: 'catalog-filters-mobile__checkbox'
+                  }
+                }) }}
+              {% endfor %}
+            </div>
+          </div>
+          <div class="catalog-filters-mobile__section">
+            <h3 class="catalog-filters-mobile__section-title">Format Type</h3>
+            <div class="catalog-filters-mobile__list">
+              {% for format in catalog.filters.format_types %}
+                {{ radiobutton({
+                  id: 'mobile-format-' ~ loop.index,
+                  name: 'format-type',
+                  value: format.value|default(format.name),
+                  label: format.name,
+                  checked: format.checked|default(false),
+                  attributes: {
+                    class: 'catalog-filters-mobile__radio'
+                  }
+                }) }}
+              {% endfor %}
+            </div>
+          </div>
+          <div class="catalog-filters-mobile__section">
+            <h3 class="catalog-filters-mobile__section-title">Style</h3>
+            <div class="catalog-filters-mobile__list">
+              {% for style in catalog.filters.styles %}
+                {{ switcher({
+                  id: 'mobile-style-' ~ loop.index,
+                  name: 'style',
+                  label: style.name,
+                  checked: style.active|default(false),
+                  attributes: {
+                    class: 'catalog-filters-mobile__switcher'
+                  }
+                }) }}
+              {% endfor %}
+            </div>
+          </div>
+        </div>
+        <div class="catalog-filters-mobile__footer">
+          {{ button({
+            text: 'Save',
+            type: 'accent',
+            size: 'large',
+            attributes: {
+              class: 'catalog-filters-mobile__save'
+            }
+          }) }}
+        </div>
+      </div>
+    </div>
+
     <div class="catalog__main">
       <div class="catalog-sorting">
         <div class="catalog-sorting__left">
@@ -92,7 +174,7 @@
               class: 'catalog-sorting__dropdown'
             }
           }) }}
-          <button class="catalog-sorting__filter-btn" aria-label="Filter">
+          <button class="catalog-sorting__filter-btn" aria-label="Filter" aria-expanded="false">
             {{ icon("filter-lines", "icon--filter") }}
           </button>
         </div>
