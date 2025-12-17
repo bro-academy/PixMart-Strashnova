@@ -8,7 +8,7 @@
       <span class="header__burger-line"></span>
     </button>
     <div class="header__logo-menu">
-      <a href="/" class="header__logo" target="_parent">
+      <a href="/" class="header__logo">
         <img
                 src="/src/assets/icons/logo.svg"
                 alt="{{ site_title }}"
@@ -18,7 +18,7 @@
       </a>
       <nav class="header__nav">
         {% for item in header.menu %}
-          <a href="{% if item.url %}{{ item.url }}{% else %}#{% endif %}" class="header__nav-item" target="_parent">
+          <a href="{% if item.url %}{{ item.url }}{% else %}#{% endif %}" class="header__nav-item">
             {%- if item.name %}{{ item.name }}{% else %}{{ item }}{% endif -%}
           </a>
         {% endfor %}
@@ -47,7 +47,7 @@
   <div class="header__mobile-menu">
     <nav class="header__mobile-nav">
       {% for item in header.menu %}
-        <a href="{% if item.url %}{{ item.url }}{% else %}#{% endif %}" class="header__mobile-link" target="_parent">
+        <a href="{% if item.url %}{{ item.url }}{% else %}#{% endif %}" class="header__mobile-link">
           {%- if item.name %}{{ item.name }}{% else %}{{ item }}{% endif -%}
         </a>
       {% endfor %}
