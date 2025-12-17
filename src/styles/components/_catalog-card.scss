@@ -8,10 +8,6 @@
   gap: $spacing-20;
   position: relative;
 
-  &--sold-out {
-    opacity: 0.5;
-  }
-
   &__image-wrapper {
     position: relative;
     width: 100%;
@@ -38,6 +34,10 @@
     object-fit: cover;
     object-position: center;
     transition: transform $transition-base;
+
+    &--sold-out {
+      opacity: 0.5;
+    }
   }
 
   &__overlay {
@@ -89,14 +89,14 @@
 
     &--sold-out {
       background-color: $color-bg-base;
-      color: $color-text-primary;
+      color: $color-text-secondary;
     }
   }
 
   &__content {
-    display: flex;
-    flex-direction: column;
-    gap: $spacing-12;
+    &--sold-out {
+      opacity: 0.5;
+    }
   }
 
   &__title {
@@ -122,6 +122,7 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
+    margin-top: $spacing-19;
   }
 
   &__price {
@@ -136,6 +137,10 @@
     display: flex;
     gap: $spacing-8;
     align-items: center;
+
+    &--sold-out {
+      display: none;
+    }
   }
 
   &__action {

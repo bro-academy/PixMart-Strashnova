@@ -211,9 +211,15 @@
 
       <div class="catalog__grid">
         {% for product in catalog.products %}
-          <article class="catalog-card {% if product.sold_out %}catalog-card--sold-out{% endif %}">
+          <article class="catalog-card">
             <div class="catalog-card__image-wrapper">
-              {{ picture('catalog-card__picture', 'catalog-card__image', 'products/' ~ product.image ~ '.png', product.title, 650, 520) }}
+              {{ picture(
+                'catalog-card__picture',
+                'catalog-card__image'  ~ (product.sold_out ? ' catalog-card__image--sold-out'),
+                'products/' ~ product.image ~ '.png',
+                product.title,
+                650,
+                520) }}
               {% if product.badge %}
                 <div class="catalog-card__badge catalog-card__badge--{{ product.badge_type }}">
                   {{ product.badge }}
@@ -230,12 +236,12 @@
                 }) }}
               </div>
             </div>
-            <div class="catalog-card__content">
+            <div class="catalog-card__content{{ product.sold_out ? ' catalog-card__content--sold-out' }}">
               <h3 class="catalog-card__title">{{ product.title }}</h3>
               <p class="catalog-card__category">{{ product.category }}</p>
               <div class="catalog-card__footer">
                 <span class="catalog-card__price">{{ product.price }}</span>
-                <div class="catalog-card__actions">
+                <div class="catalog-card__actions{{ product.sold_out ? ' catalog-card__actions--sold-out' }}">
                   <button class="catalog-card__action" aria-label="Add to wishlist">
                     {{ icon("heart", "icon--heart") }}
                   </button>
@@ -250,6 +256,7 @@
             </div>
           </article>
         {% endfor %}
+        <div class="catalog__gradient"></div>
       </div>
 
       <div class="catalog__load">

@@ -6,10 +6,12 @@
   display: flex;
   gap: $spacing-8;
   flex-wrap: wrap;
+  margin-bottom: $spacing-24;
 
   &__item {
     height: 32px;
     justify-content: center;
+    border-width: 1px;
 
     .icon {
       width: 16px;
