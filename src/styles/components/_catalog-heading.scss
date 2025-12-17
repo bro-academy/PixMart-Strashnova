@@ -19,11 +19,6 @@
     background-position: left bottom;
   }
 
-  @include desktop {
-    padding-top: $spacing-120;
-    padding-bottom: $spacing-120;
-  }
-
   &__container {
     position: relative;
     width: 100%;

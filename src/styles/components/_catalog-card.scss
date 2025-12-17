@@ -20,6 +20,7 @@
       .catalog-card__overlay {
         opacity: 1;
         visibility: visible;
+        pointer-events: auto;
       }
 
       .catalog-card__image {
@@ -53,12 +54,28 @@
     justify-content: center;
     opacity: 0;
     visibility: hidden;
+    pointer-events: none;
     transition: opacity $transition-base, visibility $transition-base;
     z-index: 10;
   }
 
+  &__image-wrapper {
+    &:hover {
+      .catalog-card__overlay {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+      }
+
+      .catalog-card__image {
+        transform: scale(1.05);
+      }
+    }
+  }
+
   &__go-to-btn {
     z-index: 11;
+    pointer-events: auto;
   }
 
   &__badge {
