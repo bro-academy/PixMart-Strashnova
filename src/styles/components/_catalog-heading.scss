@@ -14,22 +14,23 @@
   background-repeat: no-repeat;
 
   @include tablet {
-    padding-top: $spacing-80;
-    padding-bottom: $spacing-80;
-    height: auto;
-    min-height: 288px;
-    background-position: center bottom;
+    padding-top: $spacing-64;
+    padding-bottom: $spacing-100;
+    background-position: left bottom;
   }
 
   @include desktop {
     padding-top: $spacing-120;
     padding-bottom: $spacing-120;
-    height: 288px;
   }
 
   &__container {
     position: relative;
     width: 100%;
+
+    @include tablet {
+      padding-inline: $spacing-80;
+    }
   }
 
   &__title {
