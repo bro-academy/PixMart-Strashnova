@@ -12,10 +12,6 @@
     gap: $spacing-120;
   }
 
-  @include desktop {
-    gap: $spacing-120;
-  }
-
   &::before {
     content: "";
     position: absolute;

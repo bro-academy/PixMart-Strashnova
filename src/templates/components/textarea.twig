@@ -62,9 +62,7 @@
       {% for key, value in attributes %}
         {% if key != 'class' %}{{ key }}="{{ value }}"{% endif %}
       {% endfor %}
-      >
-      {{ value }}
-      </textarea>
+      >{{ value }}</textarea>
     </label>
 
     {% if state == 'invalid' and errorMessage %}

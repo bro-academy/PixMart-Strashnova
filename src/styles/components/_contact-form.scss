@@ -8,7 +8,7 @@
   padding: $spacing-32;
   display: flex;
   flex-direction: column;
-  gap: $spacing-24;
+  gap: $spacing-20;
 
   &__field {
     display: flex;
@@ -34,8 +34,7 @@
     .dropdown__button {
       height: auto;
       min-height: auto;
-      padding: $spacing-20;
-      padding-right: 48px;
+      padding: $spacing-19;
       font-size: $font-size-p2;
       line-height: $line-height-p2;
     }
