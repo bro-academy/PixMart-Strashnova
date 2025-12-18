@@ -4,21 +4,8 @@
 .blog-heading {
   position: relative;
   z-index: 1;
-  padding-top: $spacing-24;
-  padding-bottom: $spacing-24;
-  margin-bottom: $spacing-48;
-
-  @include tablet {
-    padding-top: $spacing-80;
-    padding-bottom: $spacing-32;
-    margin-bottom: $spacing-64;
-  }
-
-  @include desktop {
-    padding-top: 92px;
-    padding-bottom: $spacing-24;
-    margin-bottom: $spacing-64;
-  }
+  padding-top: $spacing-64;
+  padding-bottom: $spacing-64;
 
   &__container {
     display: flex;
@@ -57,11 +44,6 @@
     gap: $spacing-0;
 
     @include tablet {
-      font-size: $font-size-h1;
-      line-height: $line-height-h1;
-    }
-
-    @include desktop {
       font-size: $font-size-h1;
       line-height: $line-height-h1;
     }

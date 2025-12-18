@@ -4,13 +4,9 @@
 .blog-content {
   position: relative;
   z-index: 1;
-  padding-bottom: $spacing-64;
+  padding-bottom: $spacing-96;
 
   @include tablet {
-    padding-bottom: $spacing-80;
-  }
-
-  @include desktop {
     padding-bottom: $spacing-120;
   }
 
@@ -27,11 +23,6 @@
     position: relative;
 
     @include tablet {
-      aspect-ratio: 1280 / 398;
-      height: auto;
-    }
-
-    @include desktop {
       aspect-ratio: 1280 / 398;
       height: auto;
     }
@@ -52,22 +43,10 @@
       gap: $spacing-40;
       align-items: flex-start;
     }
-
-    @include desktop {
-      gap: $spacing-40;
-    }
   }
 
   &__sidebar {
-
-
     @include tablet {
-      flex: 0 0 260px;
-      min-width: 260px;
-      width: 260px;
-    }
-
-    @include desktop {
       flex: 0 0 260px;
       min-width: 260px;
       width: 260px;
@@ -159,7 +138,6 @@
     display: flex;
     gap: $spacing-16;
     align-items: flex-start;
-    margin-top: $spacing-16;
   }
 
   &__quote-icon {
@@ -195,7 +173,7 @@
     overflow: hidden;
     text-overflow: ellipsis;
     display: -webkit-box;
-    -webkit-line-clamp: 3;
+    -webkit-line-clamp: 2;
     -webkit-box-orient: vertical;
   }
 }
