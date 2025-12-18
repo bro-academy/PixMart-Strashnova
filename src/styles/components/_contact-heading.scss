@@ -4,7 +4,7 @@
 .contact-heading {
   display: flex;
   flex-direction: column;
-  gap: $spacing-32;
+  gap: $spacing-16;
 
   &__tag {
     display: inline-flex;
@@ -23,25 +23,15 @@
 
   &__title {
     font-family: $font-family-primary;
-    font-size: $font-size-h2;
+    font-size: $font-size-h1;
     font-weight: $font-weight-bold;
-    line-height: $line-height-h2;
+    line-height: $line-height-h1;
     letter-spacing: $letter-spacing-tight;
     color: $color-text-primary;
     margin: 0;
     display: flex;
     flex-direction: column;
     gap: $spacing-0;
-
-    @include tablet {
-      font-size: $font-size-h1;
-      line-height: $line-height-h1;
-    }
-
-    @include desktop {
-      font-size: $font-size-h1;
-      line-height: $line-height-h1;
-    }
   }
 
   &__description {
@@ -50,8 +40,7 @@
     font-weight: $font-weight-regular;
     line-height: $line-height-p1;
     color: $color-text-secondary;
-    margin: 0;
-    max-width: 100%;
+    padding-bottom: $spacing-16;
 
     @include tablet {
       max-width: 600px;

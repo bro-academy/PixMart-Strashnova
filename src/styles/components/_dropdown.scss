@@ -57,9 +57,13 @@
     text-overflow: ellipsis;
     white-space: nowrap;
     font-family: $font-family-secondary;
-    font-weight: $font-weight-semibold;
+    font-weight: $font-weight-regular;
     font-size: $font-size-p2;
     line-height: $line-height-p2;
+
+    &--bold  {
+        font-weight: $font-weight-semibold;
+    }
   }
 
   &__button-icon {

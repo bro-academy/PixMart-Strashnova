@@ -9,6 +9,7 @@
   {% set disabled = params.disabled|default(false) %}
   {% set loading = params.loading|default(false) %}
   {% set attributes = params.attributes|default({}) %}
+  {% set bold = params.bold|default(false) %}
   
   {% set baseClass = 'dropdown' %}
   {% set disabledClass = disabled ? 'dropdown--disabled' : '' %}
@@ -41,7 +42,7 @@
       aria-expanded="false"
       aria-labelledby="{{ id }}-button"
     >
-      <span class="dropdown__button-text">{{ selectedLabel }}</span>
+      <span class="dropdown__button-text{{ bold ? ' dropdown__button-text--bold' }}">{{ selectedLabel }}</span>
       <span class="dropdown__button-icon">
         {{ icon("chevron-down", "dropdown__icon") }}
       </span>

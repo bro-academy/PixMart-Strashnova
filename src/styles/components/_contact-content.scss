@@ -5,22 +5,12 @@
   position: relative;
   z-index: 1;
   padding-top: $spacing-64;
-  padding-bottom: $spacing-64;
-
-  @include tablet {
-    padding-top: $spacing-64;
-    padding-bottom: $spacing-120;
-  }
-
-  @include desktop {
-    padding-top: $spacing-64;
-    padding-bottom: $spacing-120;
-  }
+  padding-bottom: $spacing-96;
 
   &__container {
     display: flex;
     flex-direction: column;
-    gap: $spacing-40;
+    gap: $spacing-24;
 
     @include tablet {
       flex-direction: row;
@@ -37,7 +27,7 @@
   &__left {
     display: flex;
     flex-direction: column;
-    gap: $spacing-48;
+    gap: $spacing-32;
     flex: 1;
     min-width: 0;
     width: 100%;
