@@ -1,7 +1,8 @@
 {
   "blog": {
     "tag": "TYPOGRAPHY",
-    "title": "Mastering the Art of Typography:<br>Tips for Eye-Catching Designs for 2024",
+    "title_part1": "Mastering the Art of Typography:",
+    "title_part2": "Tips for Eye-Catching Designs for 2024",
     "featured_image": "blog/featured-image.png",
     "author": {
       "name": "Emma Clarke",
