@@ -3,10 +3,16 @@
     "tag": "TYPOGRAPHY",
     "title_part1": "Mastering the Art of Typography:",
     "title_part2": "Tips for Eye-Catching Designs for 2024",
-    "featured_image": "blog/featured-image.png",
+    "featured_image": {
+      "src": "blog/featured-image.png",
+      "background_color": "#e8eef5"
+    },
     "author": {
       "name": "Emma Clarke",
-      "avatar": "blog/author-avatar.png"
+      "avatar": {
+        "src": "blog/author-avatar.png",
+        "background_color": "#e8eef5"
+      }
     },
     "date": "April 10, 2024",
     "intro": "In the vast expanse of graphic design, typography stands as a pivotal element that can make or break the visual appeal of any project. Understanding the art of typography is essential for creating designs that not only attract attention but also communicate effectively. Here, we delve into practical tips that will help you master typography, transforming your creations into eye-catching masterpieces.",
@@ -24,7 +30,8 @@
           "src": "blog/typography-example.png",
           "alt": "Example of font usage in typography",
           "caption": "Example of font usage in typography.",
-          "link": "#"
+          "link": "#",
+          "background_color": "#f0f2f5"
         }
       },
       {

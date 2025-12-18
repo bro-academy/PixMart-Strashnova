@@ -3,7 +3,7 @@
 
 <div class="blog-sidebar">
   <div class="blog-sidebar__profile">
-    {{ picture('', 'blog-sidebar__avatar', blog.author.avatar, blog.author.name, 120, 120) }}
+    {{ picture('', 'blog-sidebar__avatar', blog.author.avatar.src, blog.author.name, 120, 120, 'lazy', 'async', blog.author.avatar.background_color) }}
     <div class="blog-sidebar__author-info">
       <p class="blog-sidebar__author-name">
         {{ blog.author.name }}

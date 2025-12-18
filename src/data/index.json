@@ -11,30 +11,46 @@
       "button_secondary": "Watch About Us",
       "alt_laptop": "Digital assets showcase on laptop",
       "alt_phone": "Mobile app showcase on phone",
-      "alt_card": "Product card preview"
+      "alt_card": "Product card preview",
+      "images": {
+        "laptop": {
+          "background_color": "#f0f6fd"
+        },
+        "phone": {
+          "background_color": "#e8f1f9"
+        },
+        "card": {
+          "background_color": "#f4f7fa"
+        }
+      }
     },
     "products": {
       "title": "Products Section",
       "categories": [
         {
           "name": "UI Kits",
-          "icon": "ui-kits"
+          "icon": "ui-kits",
+          "background_color": "#f4f7fa"
         },
         {
           "name": "Social Media",
-          "icon": "social-media"
+          "icon": "social-media",
+          "background_color": "#f4f7fa"
         },
         {
           "name": "Presentation",
-          "icon": "presentation"
+          "icon": "presentation",
+          "background_color": "#f4f7fa"
         },
         {
           "name": "Fonts",
-          "icon": "fonts"
+          "icon": "fonts",
+          "background_color": "#f4f7fa"
         },
         {
           "name": "Illustrations",
-          "icon": "illustrations"
+          "icon": "illustrations",
+          "background_color": "#f4f7fa"
         }
       ]
     },
@@ -48,23 +64,27 @@
         {
           "title": "Templates",
           "description": "For all needs • Modern",
-          "icon": "templates"
+          "icon": "templates",
+          "background_color": "#f4f7fa"
         },
         {
           "title": "Slides",
           "description": "Pitch-ready • Creative",
-          "icon": "slides"
+          "icon": "slides",
+          "background_color": "#f0f5f8"
         },
         {
           "title": "App Icons",
           "description": "High-quality • Elegant",
           "icon": "app-icons",
-          "highlighted": true
+          "highlighted": true,
+          "background_color": "#0265dc"
         },
         {
           "title": "Design Tools",
           "description": "Easy to use • Unique",
-          "icon": "design-tools"
+          "icon": "design-tools",
+          "background_color": "#f5f7fa"
         }
       ]
     },
@@ -77,26 +97,30 @@
           "price": "€29.99",
           "category": "Adventure • Journey",
           "image": "travel-hero",
-          "badge": true
+          "badge": true,
+          "background_color": "#e8f4f8"
         },
         {
           "title": "Healthcare Pro",
           "price": "€15.99",
           "category": "Medical • Wellness",
           "image": "healthcare-pro",
-          "badge": true
+          "badge": true,
+          "background_color": "#f0f8f5"
         },
         {
           "title": "Foodish Delight",
           "price": "€31.99",
           "category": "Catering • Food",
-          "image": "foodish-delight"
+          "image": "foodish-delight",
+          "background_color": "#fff8f0"
         },
         {
           "title": "Real Estate",
           "price": "€40.99",
           "category": "Modern • Homes",
-          "image": "real-estate"
+          "image": "real-estate",
+          "background_color": "#f5f7fa"
         }
       ]
     },

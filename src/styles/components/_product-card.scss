@@ -24,6 +24,7 @@
     border-radius: $border-radius-large;
     overflow: hidden;
     flex: 0 0 auto;
+    background-color: $color-bg-alternative-2;
 
     @include tablet {
       width: 305px;

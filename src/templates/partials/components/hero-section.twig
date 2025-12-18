@@ -31,9 +31,9 @@
       </div>
     </div>
     <div class="hero__media">
-      {{ picture('hero__picture hero__picture--laptop', 'hero__image hero__image--laptop', 'homepage/hero-laptop.png', index.hero.alt_laptop, 1028, 598) }}
-      {{ picture('hero__picture hero__picture--phone', 'hero__image hero__image--phone', 'homepage/hero-phone.png', index.hero.alt_phone, 562, 844) }}
-      {{ picture('hero__picture hero__picture--card', 'hero__image hero__image--card', 'homepage/hero-card.png', index.hero.alt_card, 582, 328) }}
+      {{ picture('hero__picture hero__picture--laptop', 'hero__image hero__image--laptop', 'homepage/hero-laptop.png', index.hero.alt_laptop, 1028, 598, 'lazy', 'async', index.hero.images.laptop.background_color) }}
+      {{ picture('hero__picture hero__picture--phone', 'hero__image hero__image--phone', 'homepage/hero-phone.png', index.hero.alt_phone, 562, 844, 'lazy', 'async', index.hero.images.phone.background_color) }}
+      {{ picture('hero__picture hero__picture--card', 'hero__image hero__image--card', 'homepage/hero-card.png', index.hero.alt_card, 582, 328, 'lazy', 'async', index.hero.images.card.background_color) }}
       <div class="hero__badge hero__badge--down">
         {{ icon("play-circle", "hero__badge-icon") }}
       </div>

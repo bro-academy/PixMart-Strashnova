@@ -227,7 +227,10 @@
                 'products/' ~ product.image ~ '.png',
                 product.title,
                 650,
-                520) }}
+                520,
+                'lazy',
+                'async',
+                product.background_color) }}
               {% if product.badge %}
                 <div class="catalog-card__badge catalog-card__badge--{{ product.badge_type }}">
                   {{ product.badge }}

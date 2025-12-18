@@ -21,6 +21,7 @@
     border-radius: $border-radius-large;
     overflow: hidden;
     position: relative;
+    background-color: #e8eef5;
 
     @include tablet {
       aspect-ratio: 1280 / 398;
@@ -102,6 +103,7 @@
     height: 462px;
     object-fit: cover;
     border-radius: $border-radius-large;
+    background-color: #f0f2f5;
   }
 
   &__image-caption {
