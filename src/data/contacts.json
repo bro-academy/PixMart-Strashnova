@@ -32,6 +32,7 @@
         },
         "subject": {
           "label": "Subject",
+          "placeholder": "General Inquiry",
           "options": [
             {
               "value": "general",

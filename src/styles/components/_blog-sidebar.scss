@@ -21,7 +21,6 @@
     object-fit: cover;
     flex-shrink: 0;
     display: block;
-    background-color: #e8eef5;
   }
 
   &__author-info {
@@ -55,7 +54,7 @@
   &__categories,
   &__latest {
     border-top: 2px solid $color-text-primary;
-    padding-top: $spacing-40;
+    padding-top: $spacing-39;
     display: flex;
     flex-direction: column;
     gap: $spacing-24;
@@ -130,7 +129,7 @@
     padding: 0;
     display: flex;
     flex-direction: column;
-    gap: $spacing-24;
+    gap: $spacing-26;
     width: 100%;
   }
 

@@ -4,10 +4,10 @@
 .blog-content {
   position: relative;
   z-index: 1;
-  padding-bottom: $spacing-96;
+  padding-bottom: $spacing-111;
 
   @include tablet {
-    padding-bottom: $spacing-120;
+    padding-bottom: $spacing-133;
   }
 
   &__container {
@@ -96,7 +96,7 @@
     display: flex;
     flex-direction: column;
     gap: $spacing-10;
-    margin-top: 10px;
+    margin-top: $spacing-15;
   }
 
   &__section-image {

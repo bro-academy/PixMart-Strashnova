@@ -5,7 +5,11 @@
   margin-bottom: $spacing-64;
 
   @include tablet {
-    margin-bottom: $spacing-120;
+    margin-bottom: $spacing-68;
+  }
+
+  @include desktop {
+    margin-bottom: $spacing-90;
   }
 
   &__container {

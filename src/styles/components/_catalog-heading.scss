@@ -4,8 +4,8 @@
 .catalog-heading {
   position: relative;
   padding-top: $spacing-64;
-  padding-bottom: $spacing-64;
-  min-height: 288px;
+  padding-bottom: $spacing-96;
+  //min-height: 288px;
   display: flex;
   align-items: center;
   background-image: url("/src/assets/images/catalog/catalog-heading-bg.png");

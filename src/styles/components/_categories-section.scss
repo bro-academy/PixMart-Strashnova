@@ -17,7 +17,6 @@
     @include tablet {
       flex-direction: row;
       flex-wrap: nowrap;
-      align-items: flex-start;
     }
 
     @include desktop {
@@ -60,7 +59,7 @@
 
   &__gradient {
     display: block;
-    height: 40px;
+    height: 60px;
     background: linear-gradient(to top, $color-gradient-start 0%, rgba($color-white, 0) 100%);
     border-bottom-left-radius: $border-radius-large;
     border-bottom-right-radius: $border-radius-large;
@@ -72,9 +71,9 @@
 
     &--top {
       background: linear-gradient(
-        to top,
-      $color-gradient-start 0%,
-        rgba($color-white, 0) 100%
+                      to top,
+                      $color-gradient-start 0%,
+                      rgba($color-white, 0) 100%
       );
       border-radius: 0 0 $border-radius-large $border-radius-large;
       transform: none;
@@ -149,5 +148,9 @@
     margin-top: $spacing-16;
     align-self: flex-start;
     flex-shrink: 0;
+
+    &:not(.btn--icon-only) {
+      padding: $spacing-18 $spacing-32;
+    }
   }
 }

@@ -32,6 +32,10 @@
       flex: 0 0 auto;
     }
 
+    @include desktop {
+      width: 304px;
+    }
+
     &:hover {
       .product-card__overlay {
         opacity: 1;
@@ -135,6 +139,7 @@
     font-weight: 500;
     line-height: $line-height-body-medium;
     color: $color-primary;
+    padding-top: $spacing-5;
   }
 
   &__category {

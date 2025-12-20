@@ -12,6 +12,10 @@
   margin-top: $spacing-16;
   padding: $spacing-16;
 
+  @include desktop {
+    margin-right: $spacing-4;
+  }
+
   &__image-wrapper {
     position: absolute;
     inset: 0;
@@ -27,7 +31,7 @@
     height: 149.65%;
     left: -15.8%;
     top: -35.35%;
-    object-fit: cover;
+    object-fit: fill;
     max-width: none;
   }
 

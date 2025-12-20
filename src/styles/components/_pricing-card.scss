@@ -24,18 +24,32 @@
     display: flex;
     flex-direction: column;
     align-items: stretch;
+    margin-bottom: $spacing-32;
 
     @include tablet {
       position: relative;
-      bottom: $spacing-32;
+      bottom: $spacing-56;
+      margin-bottom: 0;
       left: 0;
+    }
+
+    @include desktop {
+      bottom: $spacing-32;
     }
   }
 
   &--highlighted {
     border: 2px solid $color-primary;
     box-shadow: none;
-    padding-top: $spacing-56;
+    padding: $spacing-30;
+
+    @include tablet {
+      padding-top: $spacing-56;
+    }
+
+    @include desktop {
+      padding-top: $spacing-30;
+    }
   }
 
   &__tag {
@@ -61,7 +75,7 @@
   }
 
   &__tag-text {
-    padding: 7px $spacing-24;
+    padding: $spacing-7 $spacing-24;
     width: auto;
     height: 100%;
     display: flex;
@@ -125,7 +139,7 @@
     font-weight: 400;
     line-height: $line-height-body-medium;
     color: rgba($color-text-primary, 0.5);
-    padding-bottom: 4px;
+    padding-bottom: $spacing-4;
   }
 
   &__content {
@@ -139,14 +153,6 @@
     @include desktop {
       gap: $spacing-40;
       padding-top: $spacing-40;
-    }
-
-    .pricing-card--highlighted & {
-      padding-top: $spacing-24;
-
-      @include desktop {
-        padding-top: $spacing-40;
-      }
     }
   }
 
@@ -184,5 +190,11 @@
 
   &__button {
     width: 100%;
+
+    &--highlighted {
+      &:not(.btn--icon-only) {
+        padding: $spacing-17 $spacing-30;
+      }
+    }
   }
 }

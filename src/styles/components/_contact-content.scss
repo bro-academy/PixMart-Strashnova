@@ -7,6 +7,10 @@
   padding-top: $spacing-64;
   padding-bottom: $spacing-96;
 
+  @include tablet {
+    padding-bottom: $spacing-120;
+  }
+
   &__container {
     display: flex;
     flex-direction: column;
@@ -20,7 +24,7 @@
     }
 
     @include desktop {
-      gap: $spacing-40;
+      gap: $spacing-37;
     }
   }
 

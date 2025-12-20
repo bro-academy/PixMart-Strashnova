@@ -2,16 +2,14 @@
 @use "../base/mixins" as *;
 
 .trending-section {
-  margin-bottom: $spacing-64;
+  margin-bottom: $spacing-48;
 
   @include tablet {
-    margin-bottom: $spacing-120;
+    margin-bottom: $spacing-104;
   }
 
-  &__container {
-    display: flex;
-    flex-direction: column;
-    gap: $spacing-48;
+  &__header-wrapper {
+    margin-bottom: $spacing-48;
   }
 
   &__header {
@@ -99,20 +97,45 @@
     stroke-width: 2;
   }
 
+  &__slider-wrapper {
+    width: 100%;
+    overflow: hidden;
+
+    @include tablet {
+      padding: 0 $spacing-16;
+    }
+
+    @include desktop {
+      padding: 0;
+    }
+  }
+
   &__slider {
     display: flex;
     gap: $spacing-16;
     align-items: flex-start;
     height: auto;
     flex-wrap: nowrap;
-    justify-content: center;
+    justify-content: flex-start;
     overflow-x: auto;
     scrollbar-width: none;
-    margin-left: -$spacing-16;
-    margin-right: -$spacing-16;
     padding-left: $spacing-16;
     padding-right: $spacing-16;
     padding-bottom: $spacing-16;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+
+    @include tablet {
+      padding-left: $spacing-24;
+      padding-right: $spacing-24;
+    }
+
+    @include desktop {
+      padding-left: $spacing-80;
+      padding-right: $spacing-90;
+      gap: $spacing-18;
+      justify-content: space-between;
+    }
 
     &::-webkit-scrollbar {
       display: none;

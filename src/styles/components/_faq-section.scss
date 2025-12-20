@@ -13,6 +13,7 @@
     right: -77px;
     top: 164px;
     opacity: 0.1;
+    border-radius: 689px;
     background: $color-primary-dark no-repeat center;
     background-size: cover;
     filter: blur(100px);
@@ -26,7 +27,6 @@
     @include desktop {
       right: 339px;
       top: 110px;
-      filter: blur(200px);
     }
   }
 
@@ -55,6 +55,7 @@
     gap: $spacing-16;
 
     @include tablet {
+      padding-top: $spacing-27;
       flex: 0 1 50%;
     }
 
@@ -94,10 +95,11 @@
     flex-direction: column;
     gap: $spacing-16;
     min-width: 0;
-    padding-top: 32px;
+    padding-top: $spacing-32;
 
     @include tablet {
       flex: 0 1 50%;
+      padding-top: $spacing-28;
     }
   }
 }

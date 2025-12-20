@@ -3,16 +3,13 @@
 
 .faq-item {
   background-color: $color-bg-base;
+  border: 2px solid $color-bg-base;
   border-radius: $border-radius-medium;
-  padding: $spacing-27 $spacing-24;
+  padding: $spacing-22;
   box-shadow: 0 4px 40px $color-shadow-medium;
   transition: all $transition-base;
   display: flex;
   flex-direction: column;
-
-  @include tablet {
-    padding: $spacing-24;
-  }
 
   &__summary {
     display: flex;

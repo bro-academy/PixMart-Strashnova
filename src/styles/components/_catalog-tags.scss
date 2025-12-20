@@ -20,5 +20,9 @@
       stroke: $color-text-primary;
       stroke-width: 1;
     }
+
+    &:not(.btn--icon-only) {
+      padding: $spacing-6 $spacing-11;
+    }
   }
 }

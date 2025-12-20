@@ -81,7 +81,7 @@
     line-height: $line-height-p3;
     color: $color-text-primary;
     flex: 1;
-    padding: 2px 0;
+    padding: $spacing-2 0;
     transition: color $transition-base;
     user-select: none;
   }

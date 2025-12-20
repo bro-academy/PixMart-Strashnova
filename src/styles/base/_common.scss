@@ -13,4 +13,17 @@
     max-width: $container-max-width;
     padding-inline: $container-padding;
   }
+
+  &--left {
+    @include tablet {
+      padding-left: $spacing-40;
+      padding-right: $spacing-30;
+    }
+
+    @include desktop {
+      padding-left: unset;
+      padding-right: unset;
+      padding-inline: $container-padding;
+    }
+  }
 }

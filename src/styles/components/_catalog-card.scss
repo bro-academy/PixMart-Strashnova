@@ -148,6 +148,7 @@
     font-weight: 700;
     line-height: $line-height-h5;
     color: $color-text-primary;
+    padding: $spacing-7 0;
   }
 
   &__actions {
@@ -163,7 +164,7 @@
   &__action {
     width: 40px;
     height: 40px;
-    padding: $spacing-8;
+    padding: $spacing-6;
     border: 2px solid $color-text-base-icon;
     border-radius: $border-radius-small;
     background-color: $color-bg-base;

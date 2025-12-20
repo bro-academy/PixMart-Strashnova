@@ -41,9 +41,5 @@
     line-height: $line-height-p1;
     color: $color-text-secondary;
     padding-bottom: $spacing-16;
-
-    @include tablet {
-      max-width: 600px;
-    }
   }
 }

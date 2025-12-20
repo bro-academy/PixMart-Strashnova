@@ -7,16 +7,10 @@
   gap: $spacing-4;
   width: 100%;
 
-  &__label-container {
-    display: flex;
-    align-items: center;
-    padding: 2px 0;
-  }
-
   &__label {
     display: flex;
     align-items: center;
-    gap: $spacing-4;
+    padding-top: $spacing-2;
     font-family: $font-family-secondary;
     font-weight: $font-weight-regular;
     color: $color-text-primary;
@@ -49,27 +43,27 @@
     }
   }
 
-  &__label-text {
-    white-space: nowrap;
-  }
-
   &__label-required {
     color: $color-status-negative;
     margin-left: 2px;
   }
 
   &__textarea-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-6;
     position: relative;
     width: 100%;
   }
 
   &__textarea {
     width: 100%;
+    max-height: 180px;
     min-height: 140px;
     background-color: $color-bg-base;
     border: 1px solid $color-separator-bold;
     border-radius: $border-radius-small;
-    padding: $spacing-17;
+    padding: $spacing-19;
     font-family: $font-family-secondary;
     font-size: $font-size-p2;
     font-weight: $font-weight-regular;
@@ -80,7 +74,7 @@
     resize: vertical;
 
     &::placeholder {
-      color: $color-text-secondary-2;
+      color: $color-text-primary;
     }
 
     &:hover:not(:focus):not(:disabled) {
@@ -90,7 +84,7 @@
     &:focus {
       border-width: 3px;
       border-color: $color-focus;
-      padding: calc(#{$spacing-20} - 2px);
+      padding: $spacing-18;
     }
 
     &:disabled {

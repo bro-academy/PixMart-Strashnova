@@ -41,7 +41,7 @@
       id: 'contact-subject',
       name: 'subject',
       options: contacts.form.fields.subject.options,
-      placeholder: 'General injury',
+      placeholder: contacts.form.fields.subject.placeholder,
       attributes: {
         class: 'contact-form__dropdown'
       }
@@ -92,7 +92,7 @@
     {{ button({
       text: contacts.form.button,
       type: 'accent',
-      size: 'extra-large-wide',
+      size: 'extra-large',
       buttonType: 'submit',
       attributes: {
         class: 'contact-form__submit'

@@ -10,7 +10,7 @@
   &__label-container {
     display: flex;
     align-items: center;
-    padding: 2px 0;
+    padding: $spacing-2 0;
   }
 
   &__label {
@@ -68,7 +68,7 @@
     background-color: $color-bg-base;
     border: 1px solid $color-separator-bold;
     border-radius: $border-radius-small;
-    padding: 10px $spacing-12;
+    padding: $spacing-10 $spacing-12;
     font-family: $font-family-secondary;
     font-size: $font-size-p3;
     font-weight: $font-weight-regular;
@@ -88,7 +88,7 @@
     &:focus {
       border-width: 3px;
       border-color: $color-focus;
-      padding: calc(10px - 2px) calc(#{$spacing-12} - 2px);
+      padding: $spacing-8 $spacing-10;
     }
 
     &:disabled {
@@ -109,12 +109,12 @@
 
   &--large &__input {
     height: 64px;
-    padding: 20px $spacing-12;
+    padding: $spacing-20 $spacing-19;
     font-size: $font-size-p2;
     line-height: $line-height-p2;
 
     &:focus {
-      padding: calc(20px - 2px) calc(#{$spacing-12} - 2px);
+      padding: $spacing-18 $spacing-10;
     }
   }
 

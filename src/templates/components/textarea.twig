@@ -35,18 +35,14 @@
   {% set labelClasses = labelClassesArray|join(' ') %}
 
   <div class="{{ classes }}">
-    <div class="textarea__label-container">
-      <label class="{{ labelClasses }}" for="{{ id }}">
-        {% if labelIcon %}
-          <span class="textarea__label-icon">
-            {{ icon(labelIcon, 'textarea__label-icon-svg') }}
-          </span>
-        {% endif %}
-        <span class="textarea__label-text">{{ label }}</span>
-      </label>
-    </div>
-
     <label class="textarea__textarea-wrapper">
+      {% if labelIcon %}
+        <span class="textarea__label-icon">
+          {{ icon(labelIcon, 'textarea__label-icon-svg') }}
+        </span>
+      {% endif %}
+      <span class="{{ labelClasses }}">{{ label }}</span>
+
       <textarea
               id="{{ id }}"
               name="{{ name }}"

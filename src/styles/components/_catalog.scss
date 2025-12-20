@@ -3,7 +3,7 @@
 @use "../base/mixins" as *;
 
 .catalog {
-  padding-bottom: $spacing-64;
+  padding-bottom: $spacing-32;
 
   @include tablet {
     padding-bottom: $spacing-56;
@@ -42,18 +42,14 @@
     display: grid;
     position: relative;
     grid-template-columns: 1fr;
-    gap: $spacing-39;
+    gap: $spacing-32;
 
     @include tablet {
-      grid-template-columns: repeat(
-      3, 1fr
-    );
-      gap: $spacing-32;
+      grid-template-columns: repeat(3, 1fr);
     }
 
     @include desktop {
       grid-template-columns: repeat(3, 1fr);
-      gap: $spacing-32;
     }
   }
 

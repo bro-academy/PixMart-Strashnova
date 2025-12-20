@@ -11,7 +11,7 @@
       "name": "Emma Clarke",
       "avatar": {
         "src": "blog/author-avatar.png",
-        "background_color": "#e8eef5"
+        "background_color": "transparent"
       }
     },
     "date": "April 10, 2024",

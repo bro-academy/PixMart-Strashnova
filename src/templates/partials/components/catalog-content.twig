@@ -119,7 +119,7 @@
               {% for format in catalog.filters.format_types %}
                 {{ radiobutton({
                   id: 'mobile-format-' ~ loop.index,
-                  name: 'format-type',
+                  name: 'format-type-mobile',
                   value: format.value|default(format.name),
                   label: format.name,
                   checked: format.checked|default(false),

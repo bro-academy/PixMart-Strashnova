@@ -9,10 +9,9 @@
   top: 0;
   z-index: 300;
 
-
   &__container {
-    padding-top: $spacing-16;
-    padding-bottom: $spacing-16;
+    padding-top: $spacing-24;
+    padding-bottom: $spacing-24;
     display: flex;
     align-items: center;
     gap: $spacing-16;
@@ -20,8 +19,6 @@
     z-index: 1;
 
     @include tablet {
-      padding-top: $spacing-24;
-      padding-bottom: $spacing-24;
       gap: $spacing-24;
     }
   }
@@ -65,29 +62,20 @@
   }
 
   &__logo {
-    height: 24px;
+    height: 20px;
     width: auto;
     flex-shrink: 0;
     display: block;
     transition: opacity $transition-base;
 
-    @include tablet {
-      height: 28px;
-    }
-
     &:hover {
       opacity: 0.8;
-    }
-
-    img {
-      height: 100%;
-      width: auto;
     }
   }
 
   &__nav {
     display: none;
-    gap: $spacing-8;
+    gap: $spacing-9;
     align-items: center;
 
     @include tablet {
@@ -100,7 +88,7 @@
     align-items: center;
     justify-content: center;
     height: 32px;
-    padding: 6px $spacing-12;
+    padding: $spacing-6 $spacing-12;
     font-family: $font-family-secondary;
     font-size: $font-size-link-small;
     font-weight: 600;
@@ -157,7 +145,7 @@
     display: none;
     width: 240px;
     height: 40px;
-    padding: 10px $spacing-12;
+    padding: $spacing-10 $spacing-12;
     border: 1px solid $color-separator-bold;
     border-radius: $border-radius-small;
     background-color: $color-bg-base;
