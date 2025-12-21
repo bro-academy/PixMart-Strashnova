@@ -12,6 +12,24 @@
     margin-bottom: $spacing-90;
   }
 
+  &__card-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    margin-bottom: $spacing-32;
+
+    @include tablet {
+      position: relative;
+      bottom: $spacing-56;
+      margin-bottom: 0;
+      left: 0;
+    }
+
+    @include desktop {
+      bottom: $spacing-32;
+    }
+  }
+
   &__container {
     display: flex;
     flex-direction: column;

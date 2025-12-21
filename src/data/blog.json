@@ -4,14 +4,12 @@
     "title_part1": "Mastering the Art of Typography:",
     "title_part2": "Tips for Eye-Catching Designs for 2024",
     "featured_image": {
-      "src": "blog/featured-image.png",
-      "background_color": "#e8eef5"
+      "src": "blog/featured-image.png"
     },
     "author": {
       "name": "Emma Clarke",
       "avatar": {
-        "src": "blog/author-avatar.png",
-        "background_color": "transparent"
+        "src": "blog/author-avatar.png"
       }
     },
     "date": "April 10, 2024",
@@ -30,8 +28,7 @@
           "src": "blog/typography-example.png",
           "alt": "Example of font usage in typography",
           "caption": "Example of font usage in typography.",
-          "link": "#",
-          "background_color": "#f0f2f5"
+          "link": "#"
         }
       },
       {

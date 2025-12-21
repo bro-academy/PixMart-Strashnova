@@ -12,6 +12,10 @@
     margin-bottom: $spacing-120;
   }
 
+  @include desktop {
+    margin-bottom: $spacing-119;
+  }
+
   &__container {
     display: flex;
     gap: $spacing-16;

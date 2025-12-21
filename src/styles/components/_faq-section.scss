@@ -55,7 +55,7 @@
     gap: $spacing-16;
 
     @include tablet {
-      padding-top: $spacing-27;
+      padding-top: $spacing-31;
       flex: 0 1 50%;
     }
 
@@ -99,7 +99,7 @@
 
     @include tablet {
       flex: 0 1 50%;
-      padding-top: $spacing-28;
+      padding-top: $spacing-29;
     }
   }
 }

@@ -21,7 +21,7 @@
         <div class="footer__menus">
           {% for menu in footer.menus %}
             <div class="footer__menu">
-              <h4 class="footer__menu-title">{{ menu.title }}</h4>
+              <h3 class="footer__menu-title">{{ menu.title }}</h3>
               <ul class="footer__menu-list">
                 {% for linkItem in menu.links %}
                   <li class="footer__menu-item">
@@ -55,11 +55,11 @@
           </a>
         </div>
         <div class="footer__newsletter-form">
-          <h3 class="footer__newsletter-title">
+          <h2 class="footer__newsletter-title">
             {{ footer.newsletter.title -}}
             <br>
             {{ footer.newsletter.title_second }}
-          </h3>
+          </h2>
           <form class="footer__form">
             <label class="footer__form-label">
               <input

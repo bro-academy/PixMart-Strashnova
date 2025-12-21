@@ -20,31 +20,13 @@
     min-width: 416px;
   }
 
-  &__wrapper {
-    display: flex;
-    flex-direction: column;
-    align-items: stretch;
-    margin-bottom: $spacing-32;
-
-    @include tablet {
-      position: relative;
-      bottom: $spacing-56;
-      margin-bottom: 0;
-      left: 0;
-    }
-
-    @include desktop {
-      bottom: $spacing-32;
-    }
-  }
-
   &--highlighted {
     border: 2px solid $color-primary;
     box-shadow: none;
     padding: $spacing-30;
 
     @include tablet {
-      padding-top: $spacing-56;
+      padding-top: $spacing-54;
     }
 
     @include desktop {
@@ -122,6 +104,10 @@
     gap: $spacing-4;
     align-items: flex-end;
     width: 100%;
+
+    @include tablet {
+      gap: $spacing-5;
+    }
   }
 
   &__price {

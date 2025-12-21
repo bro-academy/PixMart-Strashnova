@@ -8,6 +8,10 @@
     margin-bottom: $spacing-120;
   }
 
+  @include desktop {
+    margin-bottom: $spacing-121;
+  }
+
   &__container {
     display: flex;
     flex-direction: column-reverse;
@@ -35,13 +39,11 @@
 
     @include tablet {
       flex: 0 1 50%;
-      gap: $spacing-16;
       min-width: 0;
     }
 
     @include desktop {
       flex: 1;
-      gap: $spacing-20;
     }
   }
 
@@ -151,6 +153,26 @@
 
     &:not(.btn--icon-only) {
       padding: $spacing-18 $spacing-32;
+    }
+  }
+
+  &__column--left {
+    .category-card:nth-child(1) .category-card__image {
+      background-color: $color-bg-alternative-2;
+    }
+
+    .category-card:nth-child(2) .category-card__image {
+      background-color: $color-bg-slides;
+    }
+  }
+
+  &__column--right {
+    .category-card--highlighted .category-card__image {
+      background-color: $color-primary;
+    }
+
+    .category-card:not(.category-card--highlighted):nth-child(3) .category-card__image {
+      background-color: $color-bg-design;
     }
   }
 }

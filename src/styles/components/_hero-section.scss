@@ -158,7 +158,7 @@
 
   &__picture {
     position: absolute;
-    background-color: #f0f6fd;
+    background-color: $color-gradient-start;
 
     &--laptop {
       width: 242px;
@@ -177,7 +177,6 @@
       border-radius: $border-radius-small;
       overflow: hidden;
       z-index: 2;
-      background-color: #e8f1f9;
 
       top: 29px;
       right: 255px;
@@ -192,7 +191,6 @@
       border-radius: $border-radius-small;
       overflow: hidden;
       z-index: 3;
-      background-color: #f4f7fa;
 
       top: 13px;
       right: 38px;
@@ -272,6 +270,7 @@
     object-fit: cover;
     border-radius: inherit;
     pointer-events: none;
+    background-color: $color-bg-hero;
 
     &--laptop {
       object-position: center center;

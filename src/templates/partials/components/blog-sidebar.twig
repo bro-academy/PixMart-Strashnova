@@ -3,7 +3,7 @@
 
 <div class="blog-sidebar">
   <div class="blog-sidebar__profile">
-    {{ picture('', 'blog-sidebar__avatar', blog.author.avatar.src, blog.author.name, 120, 120, 'lazy', 'async', blog.author.avatar.background_color) }}
+    {{ picture('', 'blog-sidebar__avatar', blog.author.avatar.src, blog.author.name, 120, 120, 'lazy', 'async') }}
     <div class="blog-sidebar__author-info">
       <p class="blog-sidebar__author-name">
         {{ blog.author.name }}
@@ -14,7 +14,7 @@
     </div>
   </div>
   <div class="blog-sidebar__categories">
-    <h3 class="blog-sidebar__title">Categories</h3>
+    <h2 class="blog-sidebar__title">Categories</h2>
     <ul class="blog-sidebar__list">
       {% for category in blog.categories %}
         <li class="blog-sidebar__item">
@@ -37,7 +37,7 @@
     </ul>
   </div>
   <div class="blog-sidebar__latest">
-    <h3 class="blog-sidebar__title">Latest Articles</h3>
+    <h2 class="blog-sidebar__title">Latest Articles</h2>
     <ul class="blog-sidebar__articles">
       {% for article in blog.latest_articles %}
         <li class="blog-sidebar__article-item">

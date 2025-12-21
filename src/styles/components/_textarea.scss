@@ -74,7 +74,7 @@
     resize: vertical;
 
     &::placeholder {
-      color: $color-text-primary;
+      color: $color-text-secondary-2;
     }
 
     &:hover:not(:focus):not(:disabled) {

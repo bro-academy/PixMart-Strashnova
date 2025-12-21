@@ -17,6 +17,10 @@
     flex-shrink: 0;
   }
 
+  @include desktop {
+    gap: $spacing-15;
+  }
+
   &__image-wrapper {
     position: relative;
     width: 305px;
@@ -24,7 +28,7 @@
     border-radius: $border-radius-large;
     overflow: hidden;
     flex: 0 0 auto;
-    background-color: $color-bg-alternative-2;
+    background-color: $color-bg-product-card;
 
     @include tablet {
       width: 305px;
@@ -33,7 +37,7 @@
     }
 
     @include desktop {
-      width: 304px;
+      width: 305px;
     }
 
     &:hover {
@@ -115,6 +119,10 @@
     flex-direction: column;
     gap: $spacing-4;
     width: 100%;
+
+    @include desktop {
+      gap: $spacing-5;
+    }
   }
 
   &__header {
@@ -140,6 +148,10 @@
     line-height: $line-height-body-medium;
     color: $color-primary;
     padding-top: $spacing-5;
+
+    @include desktop {
+      padding-top: $spacing-6;
+    }
   }
 
   &__category {

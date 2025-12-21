@@ -22,7 +22,7 @@
     overflow: hidden;
     pointer-events: none;
     border-radius: $border-radius-large;
-    background-color: #f0f2f5;
+    background-color: $color-bg-section;
   }
 
   &__image {

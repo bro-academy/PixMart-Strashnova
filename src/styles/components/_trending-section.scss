@@ -10,6 +10,10 @@
 
   &__header-wrapper {
     margin-bottom: $spacing-48;
+
+    @include desktop {
+      margin-bottom: $spacing-47;
+    }
   }
 
   &__header {
@@ -132,8 +136,8 @@
 
     @include desktop {
       padding-left: $spacing-80;
-      padding-right: $spacing-90;
-      gap: $spacing-18;
+      padding-right: $spacing-92;
+      gap: $spacing-14;
       justify-content: space-between;
     }
 

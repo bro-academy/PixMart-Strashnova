@@ -13,15 +13,9 @@
       "alt_phone": "Mobile app showcase on phone",
       "alt_card": "Product card preview",
       "images": {
-        "laptop": {
-          "background_color": "#f0f6fd"
-        },
-        "phone": {
-          "background_color": "#e8f1f9"
-        },
-        "card": {
-          "background_color": "#f4f7fa"
-        }
+        "laptop": {},
+        "phone": {},
+        "card": {}
       }
     },
     "products": {
@@ -29,28 +23,23 @@
       "categories": [
         {
           "name": "UI Kits",
-          "icon": "ui-kits",
-          "background_color": "#f4f7fa"
+          "icon": "ui-kits"
         },
         {
           "name": "Social Media",
-          "icon": "social-media",
-          "background_color": "#f4f7fa"
+          "icon": "social-media"
         },
         {
           "name": "Presentation",
-          "icon": "presentation",
-          "background_color": "#f4f7fa"
+          "icon": "presentation"
         },
         {
           "name": "Fonts",
-          "icon": "fonts",
-          "background_color": "#f4f7fa"
+          "icon": "fonts"
         },
         {
           "name": "Illustrations",
-          "icon": "illustrations",
-          "background_color": "#f4f7fa"
+          "icon": "illustrations"
         }
       ]
     },
@@ -64,27 +53,23 @@
         {
           "title": "Templates",
           "description": "For all needs • Modern",
-          "icon": "templates",
-          "background_color": "#f4f7fa"
+          "icon": "templates"
         },
         {
           "title": "Slides",
           "description": "Pitch-ready • Creative",
-          "icon": "slides",
-          "background_color": "#f0f5f8"
+          "icon": "slides"
         },
         {
           "title": "App Icons",
           "description": "High-quality • Elegant",
           "icon": "app-icons",
-          "highlighted": true,
-          "background_color": "#0265dc"
+          "highlighted": true
         },
         {
           "title": "Design Tools",
           "description": "Easy to use • Unique",
-          "icon": "design-tools",
-          "background_color": "#f5f7fa"
+          "icon": "design-tools"
         }
       ]
     },

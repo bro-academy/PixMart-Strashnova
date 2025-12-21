@@ -24,7 +24,7 @@
       {% for product in index.trending.products %}
         <div class="product-card">
           <div class="product-card__image-wrapper">
-            {{ picture('product-card__picture', 'product-card__image', 'products/' ~ product.image ~ '.png', product.title, 610, 544, 'lazy', 'async', product.background_color) }}
+            {{ picture('product-card__picture', 'product-card__image', 'products/' ~ product.image ~ '.png', product.title, 610, 544, 'lazy', 'async') }}
             {% if product.badge %}
               <div class="product-card__badge">
                 {{ icon("trophy", "icon--trophy") }}

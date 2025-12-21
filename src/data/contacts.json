@@ -17,8 +17,7 @@
       "image": "contact/location.png",
       "alt": "PixMart HQ location map",
       "title": "PixMart HQ",
-      "address": "123 Creative Ave, Design City, 45678",
-      "background_color": "#f0f2f5"
+      "address": "123 Creative Ave, Design City, 45678"
     },
     "form": {
       "fields": {
