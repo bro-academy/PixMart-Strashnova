@@ -1,0 +1,15 @@
+{% from "../../components/picture.twig" import picture %}
+<div class="contact-map">
+  <div class="contact-map__image-wrapper">
+    {{ picture('', 'contact-map__image', contacts.map.image, contacts.map.alt, 618, 314, 'lazy', 'async') }}
+  </div>
+  <div class="contact-map__card">
+    <svg class="icon contact-map__icon" width="24" height="24" aria-hidden="true">
+      <use href="/src/assets/sprite.svg#icon-marker-pin"></use>
+    </svg>
+    <div class="contact-map__text">
+      <h2 class="contact-map__title">{{ contacts.map.title }}</h2>
+      <p class="contact-map__address">{{ contacts.map.address }}</p>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,28 @@
+@use "sass:color";
+@use "../base/variables" as *;
+@use "../base/mixins" as *;
+
+.catalog-tags {
+  display: flex;
+  gap: $spacing-8;
+  flex-wrap: wrap;
+  margin-bottom: $spacing-24;
+
+  &__item {
+    height: 32px;
+    justify-content: center;
+    border-width: 1px;
+
+    .icon {
+      width: 16px;
+      height: 16px;
+      fill: $color-text-primary;
+      stroke: $color-text-primary;
+      stroke-width: 1;
+    }
+
+    &:not(.btn--icon-only) {
+      padding: $spacing-6 $spacing-11;
+    }
+  }
+}

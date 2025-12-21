@@ -1,0 +1,104 @@
+@use "../base/variables" as *;
+@use "../base/mixins" as *;
+
+.products-section {
+  margin-bottom: $spacing-64;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  box-sizing: border-box;
+
+  @include tablet {
+    margin-bottom: $spacing-120;
+  }
+
+  @include desktop {
+    margin-bottom: $spacing-119;
+  }
+
+  &__container {
+    display: flex;
+    gap: $spacing-16;
+    align-items: flex-start;
+    height: auto;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    scrollbar-width: none;
+
+    @include tablet {
+      justify-content: center;
+    }
+
+    @include desktop {
+      gap: $spacing-39;
+    }
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+
+  &__item {
+    flex: 0 0 auto;
+    width: auto;
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-20;
+    align-items: center;
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  &__icon {
+    width: 224px;
+    height: 224px;
+    aspect-ratio: auto;
+    background-color: $color-bg-alternative-2;
+    border-radius: $border-radius-large;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: $spacing-32;
+    gap: $spacing-10;
+    flex-shrink: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+
+    @include tablet {
+      width: 176px;
+      height: 224px;
+      padding: $spacing-37 $spacing-13;
+    }
+
+    @include desktop {
+      width: 224px;
+      height: 224px;
+      padding: $spacing-37;
+    }
+  }
+
+  &__image {
+    width: 150px;
+    height: 150px;
+    display: block;
+    object-fit: contain;
+    object-position: center;
+    flex-shrink: 0;
+  }
+
+  &__title {
+    font-family: $font-family-primary;
+    font-size: $font-size-s5;
+    font-weight: 500;
+    line-height: $line-height-body;
+    color: $color-text-primary;
+    text-align: center;
+    margin: 0;
+    min-width: 0;
+    max-width: 100%;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+  }
+}

@@ -1,0 +1,81 @@
+{% from "../partials/ui/icon.twig" import icon %}
+
+{% macro dropdown(params) %}
+  {% set id = params.id %}
+  {% set name = params.name|default(null) %}
+  {% set options = params.options|default([]) %}
+  {% set selected = params.selected|default(null) %}
+  {% set placeholder = params.placeholder|default('Select option') %}
+  {% set disabled = params.disabled|default(false) %}
+  {% set loading = params.loading|default(false) %}
+  {% set attributes = params.attributes|default({}) %}
+  {% set bold = params.bold|default(false) %}
+  
+  {% set baseClass = 'dropdown' %}
+  {% set disabledClass = disabled ? 'dropdown--disabled' : '' %}
+  {% set openClass = 'dropdown--open' %}
+  {% set loadingClass = loading ? 'dropdown--loading' : '' %}
+  {% set customClass = attributes.class|default('') %}
+  {% set classesArray = [] %}
+  {% if baseClass %}{% set classesArray = classesArray|merge([baseClass]) %}{% endif %}
+  {% if disabledClass %}{% set classesArray = classesArray|merge([disabledClass]) %}{% endif %}
+  {% if loadingClass %}{% set classesArray = classesArray|merge([loadingClass]) %}{% endif %}
+  {% if customClass %}{% set classesArray = classesArray|merge([customClass]) %}{% endif %}
+  {% set classes = classesArray|join(' ') %}
+  
+  {% set selectedLabel = placeholder %}
+  {% if selected %}
+    {% for option in options %}
+      {% if option.value == selected %}
+        {% set selectedLabel = option.label %}
+      {% endif %}
+    {% endfor %}
+  {% endif %}
+
+  <div class="{{ classes }}" data-dropdown>
+    <button
+      type="button"
+      class="dropdown__button"
+      id="{{ id }}-button"
+      {% if disabled %}disabled{% endif %}
+      aria-haspopup="listbox"
+      aria-expanded="false"
+      aria-labelledby="{{ id }}-button"
+    >
+      <span class="dropdown__button-text{{ bold ? ' dropdown__button-text--bold' }}">{{ selectedLabel }}</span>
+      <span class="dropdown__button-icon">
+        {{ icon("chevron-down", "dropdown__icon") }}
+      </span>
+    </button>
+    
+    <div class="dropdown__menu" role="listbox" id="{{ id }}-menu" aria-labelledby="{{ id }}-button">
+      {% if loading %}
+        <div class="dropdown__item dropdown__item--loading">
+          <span>Loading...</span>
+        </div>
+      {% else %}
+        {% for option in options %}
+          <button
+            type="button"
+            class="dropdown__item{% if option.value == selected %} dropdown__item--selected{% endif %}"
+            role="option"
+            data-value="{{ option.value }}"
+            {% if option.value == selected %}aria-selected="true"{% endif %}
+          >
+            {{ option.label }}
+          </button>
+        {% endfor %}
+      {% endif %}
+    </div>
+    
+    {% if name %}
+      <input
+        type="hidden"
+        name="{{ name }}"
+        id="{{ id }}-input"
+        value="{{ selected|default('') }}"
+      >
+    {% endif %}
+  </div>
+{% endmacro %}
+

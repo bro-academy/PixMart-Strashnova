@@ -1,0 +1,245 @@
+@use "sass:color";
+@use "../base/variables" as *;
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: $spacing-8;
+  font-family: $font-family-secondary;
+  font-weight: $font-weight-semibold;
+  border-radius: $border-radius-small;
+  transition: all $transition-base;
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+
+  &--medium {
+    height: 32px;
+    font-size: $font-size-l3;
+    line-height: $line-height-l3;
+
+    &.btn--icon-only {
+      width: 32px;
+      padding: $spacing-8;
+    }
+
+    &:not(.btn--icon-only) {
+      padding: $spacing-6 $spacing-10;
+    }
+
+    .btn__icon {
+      width: 22px;
+      height: 22px;
+    }
+  }
+
+  &--large {
+    font-size: $font-size-l1;
+    line-height: $line-height-l1;
+
+    &.btn--icon-only {
+      width: 40px;
+      padding: $spacing-16 $spacing-30;
+    }
+
+    &:not(.btn--icon-only) {
+      padding: $spacing-16 $spacing-30;
+    }
+
+    .btn__icon {
+      width: 24px;
+      height: 24px;
+    }
+  }
+
+  &--extra-large {
+    font-size: $font-size-l2;
+    line-height: $line-height-l2;
+
+    &.btn--icon-only {
+      padding: $spacing-20;
+    }
+
+    &:not(.btn--icon-only) {
+      padding: $spacing-20;
+    }
+
+    .btn__icon {
+      width: 24px;
+      height: 24px;
+    }
+  }
+
+  &--extra-large-wide {
+    font-size: $font-size-l1;
+    line-height: $line-height-l1;
+
+    &.btn--icon-only {
+      padding: $spacing-18 $spacing-32;
+    }
+
+    &:not(.btn--icon-only) {
+      padding: $spacing-18 $spacing-32;
+    }
+
+    .btn__icon {
+      width: 24px;
+      height: 24px;
+    }
+  }
+
+  &--accent {
+    background-color: $color-marina-800;
+    color: $color-white;
+
+    &:hover:not(:disabled):not(.btn--disabled) {
+      background-color: $color-marina-600;
+    }
+
+    &:active:not(:disabled):not(.btn--disabled),
+    &:focus-visible:not(:disabled):not(.btn--disabled) {
+      background-color: $color-marina-900;
+    }
+
+    &:focus-visible:not(:disabled):not(.btn--disabled) {
+      border: 4px solid $color-focus;
+      outline: none;
+    }
+
+    &.btn--disabled,
+    &:disabled {
+      background-color: $color-separator-bold;
+      color: $color-text-disabled;
+      cursor: not-allowed;
+    }
+  }
+
+  &--secondary-neutral {
+    background-color: $color-white;
+    color: $color-text-primary;
+    border-color: $color-white;
+
+    &:hover:not(:disabled):not(.btn--disabled) {
+      background-color: $color-separator;
+      border-color: $color-separator;
+    }
+
+    &:active:not(:disabled):not(.btn--disabled),
+    &:focus-visible:not(:disabled):not(.btn--disabled) {
+      background-color: $color-separator;
+      border-color: $color-separator;
+    }
+
+    &:focus-visible:not(:disabled):not(.btn--disabled) {
+      border-width: 4px;
+      border-color: $color-focus;
+      outline: none;
+    }
+
+    &.btn--disabled,
+    &:disabled {
+      background-color: $color-separator-bold;
+      border-color: $color-text-disabled;
+      color: $color-text-disabled;
+      cursor: not-allowed;
+    }
+
+    .btn__icon {
+      fill: $color-primary;
+      color: $color-primary;
+    }
+
+    &.btn--disabled .btn__icon,
+    &:disabled .btn__icon {
+      fill: $color-text-disabled;
+      color: $color-text-disabled;
+    }
+  }
+
+  &--outline {
+    @extend .btn--secondary-neutral;
+    background-color: transparent;
+    border: 2px solid $color-separator-bold;
+  }
+
+  &--primary {
+    @extend .btn--accent;
+  }
+
+  &--secondary {
+    @extend .btn--secondary-neutral;
+  }
+
+  &--tertiary-neutral {
+    background-color: transparent;
+    color: $color-text-primary;
+    border: none;
+
+    &:hover:not(:disabled):not(.btn--disabled) {
+      background-color: $color-separator;
+    }
+
+    &:active:not(:disabled):not(.btn--disabled),
+    &:focus-visible:not(:disabled):not(.btn--disabled) {
+      background-color: $color-separator;
+    }
+
+    &:focus-visible:not(:disabled):not(.btn--disabled) {
+      border: 4px solid $color-focus;
+      outline: none;
+    }
+
+    &.btn--disabled,
+    &:disabled {
+      color: $color-text-disabled;
+      cursor: not-allowed;
+    }
+
+    .btn__icon {
+      fill: $color-text-primary;
+      color: $color-text-primary;
+    }
+
+    &.btn--disabled .btn__icon,
+    &:disabled .btn__icon {
+      fill: $color-text-disabled;
+      color: $color-text-disabled;
+    }
+  }
+
+  &__text {
+    display: inline-block;
+  }
+
+  &__icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    &--left {
+      order: -1;
+    }
+
+    &--right {
+      order: 1;
+    }
+
+    &-svg {
+      width: 20px;
+      height: 20px;
+    }
+  }
+
+  &--accent .btn__icon {
+    fill: $color-white;
+    color: $color-white;
+  }
+
+  &--accent.btn--disabled .btn__icon,
+  &--accent:disabled .btn__icon {
+    fill: $color-text-disabled;
+    color: $color-text-disabled;
+  }
+}

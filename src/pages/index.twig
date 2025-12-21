@@ -1,9 +1,10 @@
 {% extends 'src/templates/layouts/base.twig' %}
 
-{% from 'src/templates/partials/ui/icon.twig' import icon %}
-
 {% block content %}
-  <h1>{{ index.title }}</h1>
-
-  {% include 'src/templates/partials/welcome-section.twig' %}
+  {% include 'src/templates/partials/components/hero-section.twig' %}
+  {% include 'src/templates/partials/components/products-section.twig' %}
+  {% include 'src/templates/partials/components/categories-section.twig' %}
+  {% include 'src/templates/partials/components/trending-section.twig' %}
+  {% include 'src/templates/partials/components/pricing-section.twig' %}
+  {% include 'src/templates/partials/components/faq-section.twig' %}
 {% endblock %}

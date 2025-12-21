@@ -1,0 +1,96 @@
+@use "../base/variables" as *;
+@use "../base/mixins" as *;
+
+.pricing-section {
+  margin-bottom: $spacing-64;
+
+  @include tablet {
+    margin-bottom: $spacing-68;
+  }
+
+  @include desktop {
+    margin-bottom: $spacing-90;
+  }
+
+  &__card-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    margin-bottom: $spacing-32;
+
+    @include tablet {
+      position: relative;
+      bottom: $spacing-56;
+      margin-bottom: 0;
+      left: 0;
+    }
+
+    @include desktop {
+      bottom: $spacing-32;
+    }
+  }
+
+  &__container {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-48;
+    align-items: center;
+
+    @include tablet {
+      gap: $spacing-104;
+    }
+
+    @include desktop {
+      gap: 80px
+    }
+  }
+
+  &__header {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-16;
+    align-items: center;
+    text-align: center;
+  }
+
+  &__label {
+    font-family: $font-family-secondary;
+    font-size: $font-size-body-medium;
+    font-weight: 400;
+    line-height: $line-height-body-medium;
+    height: 24px;
+    color: $color-primary-dark;
+    margin: 0;
+  }
+
+  &__title {
+    font-family: $font-family-primary;
+    font-size: $font-size-h2;
+    font-weight: 700;
+    line-height: $line-height-h2;
+    color: $color-header;
+    letter-spacing: -0.5px;
+    margin: 0;
+  }
+
+  &__plans {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-16;
+    width: 100%;
+    align-items: stretch;
+
+    @include tablet {
+      flex-direction: row;
+      flex-wrap: nowrap;
+      align-items: stretch;
+      justify-content: center;
+    }
+
+    @include desktop {
+      flex-direction: row;
+      flex-wrap: nowrap;
+      align-items: stretch;
+    }
+  }
+}

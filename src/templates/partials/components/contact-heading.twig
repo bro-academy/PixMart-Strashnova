@@ -1,0 +1,22 @@
+{% from "../../components/button.twig" import button %}
+
+<div class="contact-heading">
+  <div class="contact-heading__tag">
+    {{ contacts.tag }}
+  </div>
+  <h1 class="contact-heading__title">
+    <span>{{ contacts.title.line_1 }}</span>
+    <span>{{ contacts.title.line_2 }}</span>
+  </h1>
+  <p class="contact-heading__description">
+    {{ contacts.description }}
+  </p>
+  <div class="contact-heading__button">
+    {{ button({
+      text: contacts.button.text,
+      type: 'accent',
+      size: 'extra-large',
+      href: contacts.button.link
+    }) }}
+  </div>
+</div>

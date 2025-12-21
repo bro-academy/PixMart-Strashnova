@@ -1,0 +1,172 @@
+@use "../base/variables" as *;
+@use "../base/mixins" as *;
+
+.text-field {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-4;
+  width: 100%;
+
+  &__label-container {
+    display: flex;
+    align-items: center;
+    padding: $spacing-2 0;
+  }
+
+  &__label {
+    display: flex;
+    align-items: center;
+    gap: $spacing-4;
+    font-family: $font-family-secondary;
+    font-weight: $font-weight-regular;
+    color: $color-text-primary;
+    cursor: pointer;
+
+    &--small {
+      font-size: $font-size-p4;
+      line-height: $line-height-p4;
+    }
+
+    &--medium {
+      font-size: $font-size-p3;
+      line-height: $line-height-p3;
+    }
+
+    &--disabled {
+      color: $color-text-disabled;
+      cursor: not-allowed;
+    }
+  }
+
+  &__label-icon {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+
+    &-svg {
+      width: 16px;
+      height: 16px;
+    }
+  }
+
+  &__label-text {
+    white-space: nowrap;
+  }
+
+  &__label-required {
+    color: $color-status-negative;
+    margin-left: 2px;
+  }
+
+  &__input-wrapper {
+    position: relative;
+    width: 100%;
+  }
+
+  &__input {
+    width: 100%;
+    background-color: $color-bg-base;
+    border: 1px solid $color-separator-bold;
+    border-radius: $border-radius-small;
+    padding: $spacing-10 $spacing-12;
+    font-family: $font-family-secondary;
+    font-size: $font-size-p3;
+    font-weight: $font-weight-regular;
+    line-height: $line-height-p3;
+    color: $color-text-primary;
+    transition: border-color $transition-base;
+    outline: none;
+
+    &::placeholder {
+      color: $color-text-secondary-2;
+    }
+
+    &:hover:not(:focus):not(:disabled) {
+      border-color: $color-separator-bold;
+    }
+
+    &:focus {
+      border-width: 3px;
+      border-color: $color-focus;
+      padding: $spacing-8 $spacing-10;
+    }
+
+    &:disabled {
+      background-color: $color-bg-alternative;
+      border-color: $color-separator-bold;
+      color: $color-text-disabled;
+      cursor: not-allowed;
+
+      &::placeholder {
+        color: $color-text-disabled;
+      }
+    }
+  }
+
+  &--small &__input {
+    height: 40px;
+  }
+
+  &--large &__input {
+    height: 64px;
+    padding: $spacing-20 $spacing-19;
+    font-size: $font-size-p2;
+    line-height: $line-height-p2;
+
+    &:focus {
+      padding: $spacing-18 $spacing-10;
+    }
+  }
+
+  &--invalid &__input {
+    border-color: $color-status-negative;
+
+    &:focus {
+      border-color: $color-status-negative;
+    }
+  }
+
+  &--validated &__input {
+    border-color: $color-separator-bold;
+
+    &:focus {
+      border-color: $color-focus;
+    }
+  }
+
+  &--help &__input {
+    border-color: $color-separator-bold;
+
+    &:focus {
+      border-color: $color-focus;
+    }
+  }
+
+  &--disabled &__input {
+    background-color: $color-bg-alternative;
+    border-color: $color-separator-bold;
+    color: $color-text-disabled;
+    cursor: not-allowed;
+  }
+
+  &__message {
+    font-family: $font-family-secondary;
+    font-size: $font-size-p4;
+    font-weight: $font-weight-regular;
+    line-height: $line-height-p4;
+    margin-top: 0;
+
+    &--error {
+      color: $color-status-negative;
+    }
+
+    &--validated {
+      color: $color-status-positive;
+    }
+
+    &--help {
+      color: $color-text-secondary;
+    }
+  }
+}
+

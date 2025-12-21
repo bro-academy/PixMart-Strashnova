@@ -1,35 +1,27 @@
 <!doctype html>
-<html lang='en'>
-  <head>
-    <meta charset='UTF-8'>
-    <meta name='viewport' content='width=device-width, initial-scale=1.0'>
-    <title>
-      {% block title %}{{ common.siteTitle }}{% endblock %}
-    </title>
-    <link rel='stylesheet' href='/src/styles/main.scss'>
-  </head>
-  <body>
-    <header>
-      <div class='container'>
-        <h1>
-          {% block header %}<img src='/src/assets/images/logo.svg' alt=''>{% endblock %}
-        </h1>
-      </div>
-    </header>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="{{ footer.site_description }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bakbak+One&family=Libre+Franklin:ital,wght@0,100..900;1,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="/src/assets/icons/favicon.svg">
+  <script type="module" src="/src/scripts/header.js"></script>
+  <title>
+    {% block title %}{{ site_title }}{% endblock %}
+  </title>
+  <link rel="stylesheet" href="/src/styles/main.scss">
+</head>
+<body>
+{% include '../partials/layout/header.twig' %}
 
-    <main>
-      <div class='container'>
-        {% block content %}{% endblock %}
-      </div>
-    </main>
+<main>
+  {% block content %}{% endblock %}
+</main>
 
-    <footer>
-      <div class='container'>
-        <p>
-          &copy; {% block year %}2024{% endblock %}
-          {{ common.siteTitle }}. All rights reserved.
-        </p>
-      </div>
-    </footer>
-  </body>
+{% include '../partials/layout/footer.twig' %}
+</body>
 </html>

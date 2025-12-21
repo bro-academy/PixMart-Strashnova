@@ -1,0 +1,153 @@
+@use "../base/variables" as *;
+@use "../base/mixins" as *;
+
+.textarea {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-4;
+  width: 100%;
+
+  &__label {
+    display: flex;
+    align-items: center;
+    padding-top: $spacing-2;
+    font-family: $font-family-secondary;
+    font-weight: $font-weight-regular;
+    color: $color-text-primary;
+    cursor: pointer;
+
+    &--small {
+      font-size: $font-size-p4;
+      line-height: $line-height-p4;
+    }
+
+    &--medium {
+      font-size: $font-size-p3;
+      line-height: $line-height-p3;
+    }
+
+    &--disabled {
+      color: $color-text-disabled;
+      cursor: not-allowed;
+    }
+  }
+
+  &__label-icon {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+
+    &-svg {
+      width: 16px;
+      height: 16px;
+    }
+  }
+
+  &__label-required {
+    color: $color-status-negative;
+    margin-left: 2px;
+  }
+
+  &__textarea-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-6;
+    position: relative;
+    width: 100%;
+  }
+
+  &__textarea {
+    width: 100%;
+    max-height: 180px;
+    min-height: 140px;
+    background-color: $color-bg-base;
+    border: 1px solid $color-separator-bold;
+    border-radius: $border-radius-small;
+    padding: $spacing-19;
+    font-family: $font-family-secondary;
+    font-size: $font-size-p2;
+    font-weight: $font-weight-regular;
+    line-height: $line-height-p2;
+    color: $color-text-primary;
+    transition: border-color $transition-base;
+    outline: none;
+    resize: vertical;
+
+    &::placeholder {
+      color: $color-text-secondary-2;
+    }
+
+    &:hover:not(:focus):not(:disabled) {
+      border-color: $color-separator-bold;
+    }
+
+    &:focus {
+      border-width: 3px;
+      border-color: $color-focus;
+      padding: $spacing-18;
+    }
+
+    &:disabled {
+      background-color: $color-bg-alternative;
+      border-color: $color-separator-bold;
+      color: $color-text-disabled;
+      cursor: not-allowed;
+
+      &::placeholder {
+        color: $color-text-disabled;
+      }
+    }
+  }
+
+  &--invalid &__textarea {
+    border-color: $color-status-negative;
+
+    &:focus {
+      border-color: $color-status-negative;
+    }
+  }
+
+  &--validated &__textarea {
+    border-color: $color-separator-bold;
+
+    &:focus {
+      border-color: $color-focus;
+    }
+  }
+
+  &--help &__textarea {
+    border-color: $color-separator-bold;
+
+    &:focus {
+      border-color: $color-focus;
+    }
+  }
+
+  &--disabled &__textarea {
+    background-color: $color-bg-alternative;
+    border-color: $color-separator-bold;
+    color: $color-text-disabled;
+    cursor: not-allowed;
+  }
+
+  &__message {
+    font-family: $font-family-secondary;
+    font-size: $font-size-p4;
+    font-weight: $font-weight-regular;
+    line-height: $line-height-p4;
+    margin-top: 0;
+
+    &--error {
+      color: $color-status-negative;
+    }
+
+    &--validated {
+      color: $color-status-positive;
+    }
+
+    &--help {
+      color: $color-text-secondary;
+    }
+  }
+}
+

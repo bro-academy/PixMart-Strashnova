@@ -1,0 +1,66 @@
+@use "sass:color";
+@use "../base/variables" as *;
+@use "../base/mixins" as *;
+
+.catalog-filters {
+  display: none;
+
+  @include desktop {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-40;
+    width: 217px;
+    flex-shrink: 0;
+  }
+
+  &__section {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-24;
+  }
+
+  &__title {
+    font-family: $font-family-primary;
+    font-size: $font-size-h4;
+    font-weight: 700;
+    line-height: $line-height-h4;
+    color: $color-text-primary;
+    margin: 0;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-12;
+  }
+
+  &__checkbox {
+    width: 100%;
+  }
+
+  &__radio {
+    width: 100%;
+  }
+
+  &__switcher {
+    width: 100%;
+  }
+
+  &__clear {
+    width: 100%;
+    justify-content: center;
+    padding: $spacing-8 $spacing-20;
+    height: 40px;
+
+    font-size: $font-size-p2;
+    line-height: $line-height-p2;
+
+    .icon {
+      width: 24px;
+      height: 24px;
+      fill: $color-text-primary;
+      stroke: $color-text-primary;
+      stroke-width: 1;
+    }
+  }
+}

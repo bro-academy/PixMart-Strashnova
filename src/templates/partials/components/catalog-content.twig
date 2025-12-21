@@ -1,0 +1,285 @@
+{% from "../ui/icon.twig" import icon %}
+{% from "../../components/button.twig" import button %}
+{% from "../../components/checkbox.twig" import checkbox %}
+{% from "../../components/radiobutton.twig" import radiobutton %}
+{% from "../../components/switcher.twig" import switcher %}
+{% from "../../components/dropdown.twig" import dropdown %}
+{% from "../../components/picture.twig" import picture %}
+
+<section class="catalog">
+  <div class="catalog__container content-wrapper">
+    <aside class="catalog-filters">
+      <div class="catalog-filters__section">
+        <h2 class="catalog-filters__title">Categories</h2>
+        <div class="catalog-filters__list">
+          {% for category in catalog.filters.categories %}
+            {{ checkbox({
+              id: 'category-' ~ loop.index,
+              name: 'category',
+              label: category.name,
+              checked: category.checked|default(false),
+              attributes: {
+                class: 'catalog-filters__checkbox'
+              }
+            }) }}
+          {% endfor %}
+        </div>
+      </div>
+
+      <div class="catalog-filters__section">
+        <h2 class="catalog-filters__title">Format Type</h2>
+        <div class="catalog-filters__list">
+          {% for format in catalog.filters.format_types %}
+            {{ radiobutton({
+              id: 'format-' ~ loop.index,
+              name: 'format-type',
+              value: format.value|default(format.name),
+              label: format.name,
+              checked: format.checked|default(false),
+              attributes: {
+                class: 'catalog-filters__radio'
+              }
+            }) }}
+          {% endfor %}
+        </div>
+      </div>
+
+      <div class="catalog-filters__section">
+        <h2 class="catalog-filters__title">Style</h2>
+        <div class="catalog-filters__list">
+          {% for style in catalog.filters.styles %}
+            {{ switcher({
+              id: 'style-' ~ loop.index,
+              name: 'style',
+              label: style.name,
+              checked: style.active|default(false),
+              attributes: {
+                class: 'catalog-filters__switcher'
+              }
+            }) }}
+          {% endfor %}
+        </div>
+      </div>
+      {{ button({
+        text: 'Clear all filters',
+        type: 'secondary-neutral',
+        size: 'medium',
+        iconLeft: 'x-close',
+        attributes: {
+          class: 'catalog-filters__clear btn--outline'
+        }
+      }) }}
+    </aside>
+
+    <div class="catalog-filters-mobile" aria-hidden="true">
+      <div class="catalog-filters-mobile__overlay"></div>
+      <div class="catalog-filters-mobile__panel">
+        <div class="catalog-filters-mobile__header">
+          <h2 class="catalog-filters-mobile__title">Filters</h2>
+          {{ button({
+            text: '',
+            type: 'secondary-neutral',
+            size: 'medium',
+            iconLeft: 'x-close',
+            attributes: {
+              class: 'catalog-filters-mobile__close btn--outline',
+              'aria-label': 'Close filters'
+            }
+          }) }}
+        </div>
+        <div class="catalog-filters-mobile__content">
+          {{ button({
+            text: 'Clear all filters',
+            type: 'secondary-neutral',
+            size: 'medium',
+            iconLeft: 'x-close',
+            attributes: {
+              class: 'catalog-filters-mobile__clear btn--outline'
+            }
+          }) }}
+          <div class="catalog-filters-mobile__section">
+            <h3 class="catalog-filters-mobile__section-title">Categories</h3>
+            <div class="catalog-filters-mobile__list">
+              {% for category in catalog.filters.categories %}
+                {{ checkbox({
+                  id: 'mobile-category-' ~ loop.index,
+                  name: 'category',
+                  label: category.name,
+                  checked: category.checked|default(false),
+                  attributes: {
+                    class: 'catalog-filters-mobile__checkbox'
+                  }
+                }) }}
+              {% endfor %}
+            </div>
+          </div>
+          <div class="catalog-filters-mobile__section">
+            <h3 class="catalog-filters-mobile__section-title">Format Type</h3>
+            <div class="catalog-filters-mobile__list">
+              {% for format in catalog.filters.format_types %}
+                {{ radiobutton({
+                  id: 'mobile-format-' ~ loop.index,
+                  name: 'format-type-mobile',
+                  value: format.value|default(format.name),
+                  label: format.name,
+                  checked: format.checked|default(false),
+                  attributes: {
+                    class: 'catalog-filters-mobile__radio'
+                  }
+                }) }}
+              {% endfor %}
+            </div>
+          </div>
+          <div class="catalog-filters-mobile__section">
+            <h3 class="catalog-filters-mobile__section-title">Style</h3>
+            <div class="catalog-filters-mobile__list">
+              {% for style in catalog.filters.styles %}
+                {{ switcher({
+                  id: 'mobile-style-' ~ loop.index,
+                  name: 'style',
+                  label: style.name,
+                  checked: style.active|default(false),
+                  attributes: {
+                    class: 'catalog-filters-mobile__switcher'
+                  }
+                }) }}
+              {% endfor %}
+            </div>
+          </div>
+        </div>
+        <div class="catalog-filters-mobile__footer">
+          {{ button({
+            text: 'Save',
+            type: 'accent',
+            size: 'large',
+            attributes: {
+              class: 'catalog-filters-mobile__save'
+            }
+          }) }}
+        </div>
+      </div>
+    </div>
+
+    <div class="catalog__main">
+      <div class="catalog-sorting">
+        <div class="catalog-sorting__left">
+          {% set sortingOptions = [] %}
+          {% for option in catalog.sorting.options %}
+            {% set optionValue = option|lower|replace(' ', '-')|replace(':', '')|replace('price-', 'price') %}
+            {% set sortingOptions = sortingOptions|merge([{
+              value: optionValue,
+              label: option
+            }]) %}
+          {% endfor %}
+          {% set selectedValue = catalog.sorting.selected|lower|replace(' ', '-')|replace(':', '')|replace('price-', 'price') %}
+          {{ dropdown({
+            id: 'catalog-sorting',
+            name: 'sorting',
+            options: sortingOptions,
+            selected: selectedValue,
+            bold: true,
+            attributes: {
+              class: 'catalog-sorting__dropdown'
+            }
+          }) }}
+          <button class="catalog-sorting__filter-btn" aria-label="Filter" aria-expanded="false">
+            {{ icon("filter-lines", "icon--filter") }}
+          </button>
+        </div>
+        <div class="catalog-sorting__right">
+          <p class="catalog-sorting__results">
+            Showing {{ catalog.results.showing }} out of {{ catalog.results.total }} results.
+          </p>
+          <div class="catalog-sorting__view">
+            <button class="catalog-sorting__view-btn catalog-sorting__view-btn--active" aria-label="Grid view">
+              {{ icon("grid", "icon--grid") }}
+            </button>
+            <button class="catalog-sorting__view-btn" aria-label="List view">
+              {{ icon("list", "icon--list") }}
+            </button>
+          </div>
+        </div>
+      </div>
+
+      {% if catalog.active_filters|length > 0 %}
+        <div class="catalog-tags">
+          {% for filter in catalog.active_filters %}
+            {{ button({
+              text: filter,
+              type: 'secondary-white',
+              size: 'medium',
+              iconRight: 'x-close',
+              attributes: {
+                class: 'catalog-tags__item btn--outline'
+              }
+            }) }}
+          {% endfor %}
+        </div>
+      {% endif %}
+
+      <div class="catalog__grid">
+        {% for product in catalog.products %}
+          <article class="catalog-card">
+            <div class="catalog-card__image-wrapper">
+              {{ picture(
+                'catalog-card__picture',
+                'catalog-card__image'  ~ (product.sold_out ? ' catalog-card__image--sold-out'),
+                'products/' ~ product.image ~ '.png',
+                product.title,
+                650,
+                520,
+                'lazy',
+                'async') }}
+              {% if product.badge %}
+                <div class="catalog-card__badge catalog-card__badge--{{ product.badge_type }}">
+                  {{ product.badge }}
+                </div>
+              {% endif %}
+              <div class="catalog-card__overlay">
+                {{ button({
+                  text: buttons.go_to_product,
+                  type: 'accent',
+                  size: 'large',
+                  attributes: {
+                    class: 'catalog-card__go-to-btn'
+                  }
+                }) }}
+              </div>
+            </div>
+            <div class="catalog-card__content{{ product.sold_out ? ' catalog-card__content--sold-out' }}">
+              <h3 class="catalog-card__title">{{ product.title }}</h3>
+              <p class="catalog-card__category">{{ product.category }}</p>
+              <div class="catalog-card__footer">
+                <span class="catalog-card__price">{{ product.price }}</span>
+                <div class="catalog-card__actions{{ product.sold_out ? ' catalog-card__actions--sold-out' }}">
+                  <button class="catalog-card__action" aria-label="Add to wishlist">
+                    {{ icon("heart", "icon--heart") }}
+                  </button>
+                  <button
+                          class="catalog-card__action catalog-card__action--primary"
+                          aria-label="Add to cart"
+                  >
+                    {{ icon("shopping-bag", "icon--cart") }}
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+        {% endfor %}
+        <div class="catalog__gradient"></div>
+      </div>
+
+      <div class="catalog__load">
+        {{ button({
+          text: 'Load more',
+          type: 'secondary-white',
+          size: 'large',
+          attributes: {
+            class: 'btn--outline'
+          }
+        }) }}
+      </div>
+    </div>
+  </div>
+</section>
+

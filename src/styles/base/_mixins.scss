@@ -1,0 +1,12 @@
+
+@mixin tablet {
+  @media screen and (width >= 1024px) {
+    @content;
+  }
+}
+
+@mixin desktop {
+  @media screen and (width >= 1440px) {
+    @content;
+  }
+}

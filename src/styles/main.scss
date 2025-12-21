@@ -1,58 +1,52 @@
-/* Main styles */
-:root {
-  --primary-color: #3498db;
-  --secondary-color: #2ecc71;
-  --text-color: #333333;
-  --background-color: #f8f9fa;
-  --white-color: #ffffff;
-}
+// Base
+@use "normalize.css/normalize.css";
+@use "base/variables";
+@use "base/mixins";
+@use "base/common";
+@use "base/reset";
 
-body {
-  font-family: "Arial", sans-serif;
-  color: var(--text-color);
-  background-color: var(--background-color);
-  margin: 0;
-  padding: 0;
-  line-height: 1.6;
-}
+@use "components/link";
+@use "components/icon";
+@use "components/checkbox";
+@use "components/button";
+@use "components/radiobutton";
+@use "components/switcher";
+@use "components/dropdown";
+@use "components/textarea";
+@use "components/text-field";
 
-.container {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 20px;
-}
+// Layouts
+@use "layouts/header";
+@use "layouts/footer";
 
-header {
-  background-color: var(--primary-color);
-  color: var(--white-color);
-  padding: 1rem 0;
+// Components
+@use "components/hero-section";
+@use "components/products-section";
+@use "components/categories-section";
+@use "components/category-card";
+@use "components/trending-section";
+@use "components/product-card";
+@use "components/pricing-section";
+@use "components/pricing-card";
+@use "components/faq-section";
+@use "components/faq-item";
 
-  h1 {
-    margin: 0;
-  }
-}
+@use "components/catalog-heading";
+@use "components/catalog-filters";
+@use "components/catalog-filters-mobile";
+@use "components/catalog-sorting";
+@use "components/catalog-card";
+@use "components/catalog";
+@use "components/catalog-tags";
 
-main {
-  padding: 2rem 0;
-}
+@use "components/blog-heading";
+@use "components/blog-content";
+@use "components/blog-section";
+@use "components/blog-sidebar";
 
-footer {
-  background-color: #333333;
-  color: var(--white-color);
-  padding: 1rem 0;
-  text-align: center;
-}
-
-.btn {
-  display: inline-block;
-  padding: 0.5rem 1rem;
-  background-color: var(--primary-color);
-  color: var(--white-color);
-  text-decoration: none;
-  border-radius: 4px;
-  transition: background-color 0.3s;
-
-  &--secondary {
-    background-color: var(--secondary-color);
-  }
-}
+@use "components/contacts-section";
+@use "components/contact-content";
+@use "components/contact-heading";
+@use "components/contact-info";
+@use "components/contact-form";
+@use "components/contact-map";

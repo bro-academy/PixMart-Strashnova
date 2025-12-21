@@ -1,5 +1,211 @@
 {
   "index": {
-    "title": "Hello World!"
+    "hero": {
+      "title_line_1": "Craft Your",
+      "title_line_2": "Success with",
+      "title_line_3_pre": "Our",
+      "title_highlight": "Digital",
+      "title_line_3_post": "Assets",
+      "description": "From our inspiring illustrations to dynamic UI/UX kits, elevate your projects with our premium digital design resources.",
+      "button_primary": "Shop Now",
+      "button_secondary": "Watch About Us",
+      "alt_laptop": "Digital assets showcase on laptop",
+      "alt_phone": "Mobile app showcase on phone",
+      "alt_card": "Product card preview",
+      "images": {
+        "laptop": {},
+        "phone": {},
+        "card": {}
+      }
+    },
+    "products": {
+      "title": "Products Section",
+      "categories": [
+        {
+          "name": "UI Kits",
+          "icon": "ui-kits"
+        },
+        {
+          "name": "Social Media",
+          "icon": "social-media"
+        },
+        {
+          "name": "Presentation",
+          "icon": "presentation"
+        },
+        {
+          "name": "Fonts",
+          "icon": "fonts"
+        },
+        {
+          "name": "Illustrations",
+          "icon": "illustrations"
+        }
+      ]
+    },
+    "categories": {
+      "label": "CATEGORIES",
+      "title": "Discover Assets for",
+      "title_second": "Every Projects",
+      "description": "From fonts and icons to mockups and templates, our comprehensive categories ensure that you find exactly what you need to your projects.",
+      "button": "Shop Now",
+      "items": [
+        {
+          "title": "Templates",
+          "description": "For all needs • Modern",
+          "icon": "templates"
+        },
+        {
+          "title": "Slides",
+          "description": "Pitch-ready • Creative",
+          "icon": "slides"
+        },
+        {
+          "title": "App Icons",
+          "description": "High-quality • Elegant",
+          "icon": "app-icons",
+          "highlighted": true
+        },
+        {
+          "title": "Design Tools",
+          "description": "Easy to use • Unique",
+          "icon": "design-tools"
+        }
+      ]
+    },
+    "trending": {
+      "label": "TRENDING",
+      "title": "Popular Products",
+      "products": [
+        {
+          "title": "Travel Hero",
+          "price": "€29.99",
+          "category": "Adventure • Journey",
+          "image": "travel-hero",
+          "badge": true,
+          "background_color": "#e8f4f8"
+        },
+        {
+          "title": "Healthcare Pro",
+          "price": "€15.99",
+          "category": "Medical • Wellness",
+          "image": "healthcare-pro",
+          "badge": true,
+          "background_color": "#f0f8f5"
+        },
+        {
+          "title": "Foodish Delight",
+          "price": "€31.99",
+          "category": "Catering • Food",
+          "image": "foodish-delight",
+          "background_color": "#fff8f0"
+        },
+        {
+          "title": "Real Estate",
+          "price": "€40.99",
+          "category": "Modern • Homes",
+          "image": "real-estate",
+          "background_color": "#f5f7fa"
+        }
+      ]
+    },
+    "pricing": {
+      "label": "PRICING PLAN",
+      "title": "Choose The Perfect Plan for Creative Potential",
+      "plans": [
+        {
+          "name": "Standard Membership",
+          "price": "€14.99",
+          "period": "/ Month",
+          "features": [
+            "Enhanced Resource Access",
+            "Monthly Credits",
+            "Priority Customer Support",
+            "Community Features Access"
+          ],
+          "button": "Subscribe"
+        },
+        {
+          "name": "Plus Membership",
+          "price": "€29.99",
+          "period": "/ Month",
+          "tag": "BEST SELLER",
+          "features": [
+            "All Standard Benefits",
+            "Increased Monthly Credits",
+            "Early Access to New Releases",
+            "Member-Only Offers"
+          ],
+          "button": "Subscribe",
+          "highlighted": true
+        },
+        {
+          "name": "Pro Membership",
+          "price": "€49.99",
+          "period": "/ Month",
+          "features": [
+            "All Plus Benefits",
+            "Unlimited Downloads",
+            "Custom Licensing",
+            "Direct Creator Collaboration"
+          ],
+          "button": "Subscribe"
+        }
+      ]
+    },
+    "faq": {
+      "label": "F.A.Q",
+      "title": "Answers to Your Questions",
+      "button": "Ask Us A Question",
+      "items": [
+        {
+          "question": "Can I request a refund?",
+          "answer": ""
+        },
+        {
+          "question": "How do I access my purchased products?",
+          "answer": "Accessing your purchased products is seamless and hassle-free on our digital design assets marketplace. Simply log in to your account, navigate to the 'My Purchases' section, and you'll find all your purchased products ready for download.",
+          "expanded": true
+        },
+        {
+          "question": "Are there any discounts for bulk purchases?",
+          "answer": ""
+        },
+        {
+          "question": "What payment methods do you accept here?",
+          "answer": ""
+        },
+        {
+          "question": "Can I sell my digital products on this marketplace?",
+          "answer": ""
+        }
+      ]
+    },
+    "header": {
+      "logo": "Pixmart",
+      "menu": [
+        {
+          "name": "About",
+          "url": "#"
+        },
+        {
+          "name": "Products",
+          "url": "/catalog.html"
+        },
+        {
+          "name": "Creators",
+          "url": "#"
+        },
+        {
+          "name": "Blog",
+          "url": "/blog.html"
+        },
+        {
+          "name": "Contact",
+          "url": "/contacts.html"
+        }
+      ],
+      "search_placeholder": "Search for Digital Assets"
+    }
   }
 }

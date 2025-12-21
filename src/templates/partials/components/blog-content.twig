@@ -1,0 +1,73 @@
+{% from "../../components/link.twig" import link %}
+{% from "../../components/picture.twig" import picture %}
+
+<div class="blog-content">
+  <div class="blog-content__container content-wrapper">
+    <div class="blog-content__image-wrapper">
+      {{ picture('', 'blog-content__image', blog.featured_image.src, blog.title_part1, 2560, 796, 'lazy', 'async') }}
+    </div>
+    <div class="blog-content__layout">
+      <aside class="blog-content__sidebar">
+        {% include 'blog-sidebar.twig' %}
+      </aside>
+      <article class="blog-content__article">
+        <p class="blog-content__intro">
+          {{ blog.intro }}
+        </p>
+        {% for section in blog.sections %}
+          <div class="blog-content__section">
+            <h2 class="blog-content__section-title">{{ section.number }}. {{ section.title }}</h2>
+            <p class="blog-content__section-text">
+              {{ section.text }}
+            </p>
+            {% if section.image %}
+              <div class="blog-content__image-block">
+                {{ picture('', 'blog-content__section-image', section.image.src, section.image.alt, 1960, 924, 'lazy', 'async') }}
+                <div class="blog-content__image-caption">
+                  <p class="blog-content__caption-text">
+                    {{ section.image.caption }}
+                  </p>
+                  {{ link({
+                    text: 'Get this asset',
+                    href: section.image.link,
+                    size: 'small',
+                    color: 'primary',
+                    underline: 'off',
+                    attributes: {
+                      class: 'blog-content__caption-link'
+                    }
+                  }) }}
+                </div>
+              </div>
+            {% endif %}
+          </div>
+        {% endfor %}
+        {% if blog.quote %}
+          <div class="blog-content__quote">
+            <div class="blog-content__quote-icon">
+              <svg
+                class="blog-content__quote-icon-svg"
+                width="128"
+                height="128"
+                viewBox="0 0 128 128"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M25.0646 33.6001C19.7312 39.4667 16.5312 45.8667 16.5312 56.5334C16.5312 75.2001 29.8646 91.7334 48.5313 100.267L53.3313 93.3334C35.7313 83.7334 31.9979 71.4667 30.9313 63.4667C33.5979 65.0667 37.3312 65.6001 41.0646 65.0667C50.6646 64.0001 58.1312 56.5334 58.1312 46.4001C58.1312 41.6001 55.9979 36.8001 52.7979 33.0667C49.0646 29.3334 44.7979 27.7334 39.4646 27.7334C33.5979 27.7334 28.2646 30.4001 25.0646 33.6001ZM78.3979 33.6001C73.0646 39.4667 69.8646 45.8667 69.8646 56.5334C69.8646 75.2001 83.1979 91.7334 101.865 100.267L106.665 93.3334C89.0646 83.7334 85.3313 71.4667 84.2646 63.4667C86.9313 65.0667 90.6646 65.6001 94.3979 65.0667C103.998 64.0001 111.465 56.5334 111.465 46.4001C111.465 41.6001 109.331 36.8001 106.131 33.0667C102.931 29.3334 98.1312 27.7334 92.7979 27.7334C86.9312 27.7334 81.5979 30.4001 78.3979 33.6001Z"
+                  fill="#0F73F6"
+                />
+              </svg>
+            </div>
+            <p class="blog-content__quote-text">
+              {{ blog.quote }}
+            </p>
+          </div>
+        {% endif %}
+        <p class="blog-content__conclusion">
+          {{ blog.conclusion }}
+        </p>
+      </article>
+    </div>
+  </div>
+</div>

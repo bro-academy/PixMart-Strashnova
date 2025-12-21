@@ -1,0 +1,43 @@
+{% from "../ui/icon.twig" import icon %}
+{% from "../../components/button.twig" import button %}
+
+<section class="faq-section">
+  <div class="faq-section__gradient"></div>
+  <div class="faq-section__container content-wrapper">
+    <div class="faq-section__content">
+      <p class="faq-section__label">{{ index.faq.label }}</p>
+      <h2 class="faq-section__title">{{ index.faq.title }}</h2>
+      {{ button({
+        text: index.faq.button,
+        type: 'secondary-white',
+        size: 'large',
+        href: '#',
+        attributes: {
+          class: 'btn--outline'
+        }
+      }) }}
+    </div>
+    <div class="faq-section__items">
+      {% for item in index.faq.items %}
+        <details
+                class="faq-item"
+                {% if item.expanded %}
+                  open
+                {% endif %}
+        >
+          <summary class="faq-item__summary">
+            <h3 class="faq-item__question">{{ item.question }}</h3>
+            <span class="faq-item__toggle">
+              {{ icon("chevron-down", "icon--chevron-down") }}
+            </span>
+          </summary>
+          {% if item.answer %}
+            <div class="faq-item__answer">
+              {{ item.answer }}
+            </div>
+          {% endif %}
+        </details>
+      {% endfor %}
+    </div>
+  </div>
+</section>

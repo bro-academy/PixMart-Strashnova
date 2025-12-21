@@ -1,0 +1,148 @@
+@use "../base/variables" as *;
+@use "../base/mixins" as *;
+
+.trending-section {
+  margin-bottom: $spacing-48;
+
+  @include tablet {
+    margin-bottom: $spacing-104;
+  }
+
+  &__header-wrapper {
+    margin-bottom: $spacing-48;
+
+    @include desktop {
+      margin-bottom: $spacing-47;
+    }
+  }
+
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: $spacing-24 $spacing-16;
+    flex-wrap: wrap;
+  }
+
+  &__content {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-16;
+
+    @include desktop {
+      min-width: 408px;
+    }
+  }
+
+  &__label {
+    font-family: $font-family-secondary;
+    font-size: $font-size-body-medium;
+    font-weight: 400;
+    line-height: $line-height-body-medium;
+    height: 24px;
+    color: $color-primary-dark;
+    margin: 0;
+  }
+
+  &__title {
+    font-family: $font-family-primary;
+    font-size: $font-size-h2;
+    font-weight: 700;
+    line-height: $line-height-h2;
+    color: $color-header;
+    letter-spacing: -0.5px;
+    margin: 0;
+
+    @include tablet {
+      font-size: $font-size-h2;
+      line-height: $line-height-h2;
+    }
+
+    @include desktop {
+      font-size: $font-size-h2;
+      line-height: $line-height-h2;
+    }
+  }
+
+  &__controls {
+    display: none;
+    gap: $spacing-12;
+
+    @include tablet {
+      display: flex;
+    }
+  }
+
+  &__arrow {
+    width: 64px;
+    height: 64px;
+    padding: $spacing-20;
+    border: 2px solid $color-separator-bold;
+    border-radius: $border-radius-small;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all $transition-base;
+    background-color: transparent;
+    cursor: pointer;
+
+    &:hover {
+      background-color: $color-bg-alternative-2;
+    }
+  }
+
+  &__icon {
+    width: 12px;
+    height: 12px;
+    fill: none;
+    stroke: $color-text-primary;
+    stroke-width: 2;
+  }
+
+  &__slider-wrapper {
+    width: 100%;
+    overflow: hidden;
+
+    @include tablet {
+      padding: 0 $spacing-16;
+    }
+
+    @include desktop {
+      padding: 0;
+    }
+  }
+
+  &__slider {
+    display: flex;
+    gap: $spacing-16;
+    align-items: flex-start;
+    height: auto;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding-left: $spacing-16;
+    padding-right: $spacing-16;
+    padding-bottom: $spacing-16;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+
+    @include tablet {
+      padding-left: $spacing-24;
+      padding-right: $spacing-24;
+    }
+
+    @include desktop {
+      padding-left: $spacing-80;
+      padding-right: $spacing-92;
+      gap: $spacing-16;
+      justify-content: center;
+    }
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+}

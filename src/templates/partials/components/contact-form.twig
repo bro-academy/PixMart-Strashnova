@@ -1,0 +1,102 @@
+{% from "../../components/text-field.twig" import textField %}
+{% from "../../components/textarea.twig" import textarea %}
+{% from "../../components/dropdown.twig" import dropdown %}
+
+<form class="contact-form" action="#" method="post">
+  <div class="contact-form__field">
+    {{ textField({
+      id: 'contact-name',
+      name: 'name',
+      label: contacts.form.fields.name.label,
+      placeholder: contacts.form.fields.name.placeholder,
+      type: 'text',
+      size: 'large',
+      required: true,
+      attributes: {
+        class: 'contact-form__text-field'
+      }
+    }) }}
+  </div>
+
+  <div class="contact-form__field">
+    {{ textField({
+      id: 'contact-email',
+      name: 'email',
+      label: contacts.form.fields.email.label,
+      placeholder: contacts.form.fields.email.placeholder,
+      type: 'email',
+      size: 'large',
+      required: true,
+      attributes: {
+        class: 'contact-form__text-field'
+      }
+    }) }}
+  </div>
+
+  <div class="contact-form__field">
+    <label class="contact-form__label" id="contact-subject-label" for="contact-subject-button">
+      {{ contacts.form.fields.subject.label }}
+    </label>
+    {{ dropdown({
+      id: 'contact-subject',
+      name: 'subject',
+      options: contacts.form.fields.subject.options,
+      placeholder: contacts.form.fields.subject.placeholder,
+      attributes: {
+        class: 'contact-form__dropdown'
+      }
+    }) }}
+  </div>
+
+  <div class="contact-form__field">
+    {{ textarea({
+      id: 'contact-message',
+      name: 'message',
+      label: contacts.form.fields.message.label,
+      placeholder: contacts.form.fields.message.placeholder,
+      rows: 6,
+      required: true,
+      attributes: {
+        class: 'contact-form__textarea-field'
+      }
+    }) }}
+  </div>
+
+  <div class="contact-form__footer">
+    <div class="contact-form__checkboxes">
+      {% from "../../components/checkbox.twig" import checkbox %}
+      <div class="contact-form__checkbox-item">
+        {{ checkbox({
+          id: 'contact-newsletter',
+          name: 'newsletter',
+          label: contacts.form.checkboxes.newsletter,
+          attributes: {
+            class: 'contact-form__checkbox'
+          }
+        }) }}
+      </div>
+      <div class="contact-form__checkbox-item">
+        {{ checkbox({
+          id: 'contact-policy',
+          name: 'policy',
+          label: contacts.form.checkboxes.policy,
+          required: true,
+          checked: true,
+          attributes: {
+            class: 'contact-form__checkbox'
+          }
+        }) }}
+      </div>
+    </div>
+    {% from "../../components/button.twig" import button %}
+    {{ button({
+      text: contacts.form.button,
+      type: 'accent',
+      size: 'extra-large',
+      buttonType: 'submit',
+      attributes: {
+        class: 'contact-form__submit'
+      }
+    }) }}
+  </div>
+</form>

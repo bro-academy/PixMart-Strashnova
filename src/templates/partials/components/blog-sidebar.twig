@@ -1,0 +1,61 @@
+{% from "../../components/link.twig" import link %}
+{% from "../../components/picture.twig" import picture %}
+
+<div class="blog-sidebar">
+  <div class="blog-sidebar__profile">
+    {{ picture('', 'blog-sidebar__avatar', blog.author.avatar.src, blog.author.name, 120, 120, 'lazy', 'async') }}
+    <div class="blog-sidebar__author-info">
+      <p class="blog-sidebar__author-name">
+        {{ blog.author.name }}
+      </p>
+      <p class="blog-sidebar__author-date">
+        {{ blog.date }}
+      </p>
+    </div>
+  </div>
+  <div class="blog-sidebar__categories">
+    <h2 class="blog-sidebar__title">Categories</h2>
+    <ul class="blog-sidebar__list">
+      {% for category in blog.categories %}
+        <li class="blog-sidebar__item">
+          {% set linkClass = 'blog-sidebar__link' %}
+          {% if category.active %}
+            {% set linkClass = linkClass ~ ' blog-sidebar__link--active' %}
+          {% endif %}
+          {{ link({
+            text: category.name,
+            href: category.url,
+            size: 'small',
+            color: 'secondary',
+            underline: 'off',
+            attributes: {
+              class: linkClass
+            }
+          }) }}
+        </li>
+      {% endfor %}
+    </ul>
+  </div>
+  <div class="blog-sidebar__latest">
+    <h2 class="blog-sidebar__title">Latest Articles</h2>
+    <ul class="blog-sidebar__articles">
+      {% for article in blog.latest_articles %}
+        <li class="blog-sidebar__article-item">
+          {{ link({
+            text: article.title,
+            href: article.url,
+            size: 'small',
+            color: 'secondary',
+            underline: 'off',
+            attributes: {
+              class: 'blog-sidebar__article-link'
+            }
+          }) }}
+          <p class="blog-sidebar__article-date">
+            {{ article.date }}
+          </p>
+        </li>
+      {% endfor %}
+    </ul>
+  </div>
+</div>

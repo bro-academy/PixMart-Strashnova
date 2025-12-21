@@ -1,0 +1,186 @@
+@use "../base/variables" as *;
+@use "../base/mixins" as *;
+
+.pricing-card {
+  display: flex;
+  padding: $spacing-32;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: $spacing-32;
+  background-color: $color-bg-base;
+  border-radius: $border-radius-large;
+  box-shadow: 0 4px 40px $color-shadow-medium;
+  position: relative;
+
+  @include tablet {
+    min-width: 304px;
+  }
+
+  @include desktop {
+    min-width: 416px;
+  }
+
+  &--highlighted {
+    border: 2px solid $color-primary;
+    box-shadow: none;
+    padding: $spacing-30;
+
+    @include tablet {
+      padding-top: $spacing-54;
+    }
+
+    @include desktop {
+      padding-top: $spacing-30;
+    }
+  }
+
+  &__tag {
+    position: absolute;
+    top: -2px;
+    right: -2px;
+    background-color: $color-primary;
+    color: $color-white;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom-left-radius: $border-radius-large;
+    border-top-right-radius: $border-radius-large;
+    z-index: 1;
+
+    @include desktop {
+      width: 173px;
+      height: 40px;
+      font-size: $font-size-body-medium;
+      line-height: $line-height-body-medium;
+    }
+  }
+
+  &__tag-text {
+    padding: $spacing-7 $spacing-24;
+    width: auto;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: $font-family-primary;
+    font-size: $font-size-s5;
+    font-weight: 700;
+    line-height: $line-height-h5;
+
+    @include desktop {
+      width: 100%;
+    }
+  }
+
+
+  &__header {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-16;
+    width: 100%;
+
+    @include desktop {
+      gap: $spacing-16;
+    }
+  }
+
+  &__title {
+    font-family: $font-family-primary;
+    font-size: $font-size-h5;
+    font-weight: 700;
+    line-height: $line-height-h5;
+    color: $color-text-primary;
+    margin: 0;
+
+    @include desktop {
+      font-size: $font-size-h5;
+      line-height: $line-height-h5;
+    }
+  }
+
+  &__price-wrapper {
+    display: flex;
+    gap: $spacing-4;
+    align-items: flex-end;
+    width: 100%;
+
+    @include tablet {
+      gap: $spacing-5;
+    }
+  }
+
+  &__price {
+    font-family: $font-family-primary;
+    font-size: $font-size-h2;
+    font-weight: 700;
+    line-height: $line-height-h2;
+    color: $color-text-primary;
+    letter-spacing: -0.5px;
+  }
+
+  &__period {
+    font-family: $font-family-secondary;
+    font-size: $font-size-body-medium;
+    font-weight: 400;
+    line-height: $line-height-body-medium;
+    color: rgba($color-text-primary, 0.5);
+    padding-bottom: $spacing-4;
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-40;
+    padding-top: $spacing-40;
+    border-top: 1px solid $color-line;
+    width: 100%;
+
+    @include desktop {
+      gap: $spacing-40;
+      padding-top: $spacing-40;
+    }
+  }
+
+  &__features {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-16;
+    width: 100%;
+  }
+
+  &__feature {
+    display: flex;
+    gap: $spacing-16;
+    align-items: center;
+    font-family: $font-family-secondary;
+    font-size: $font-size-body-medium;
+    font-weight: 400;
+    line-height: $line-height-body-medium;
+    color: $color-text-primary;
+    width: 100%;
+
+    @include desktop {
+      font-size: $font-size-body-medium;
+      line-height: $line-height-body-medium;
+      gap: $spacing-16;
+    }
+
+    .icon {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+      fill: $color-primary;
+    }
+  }
+
+  &__button {
+    width: 100%;
+
+    &--highlighted {
+      &:not(.btn--icon-only) {
+        padding: $spacing-17 $spacing-30;
+      }
+    }
+  }
+}

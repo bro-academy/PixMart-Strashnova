@@ -1,0 +1,42 @@
+
+{% macro checkbox(params) %}
+  {% set id = params.id %}
+  {% set name = params.name|default('') %}
+  {% set label = params.label|default('') %}
+  {% set checked = params.checked|default(false) %}
+  {% set indeterminate = params.indeterminate|default(false) %}
+  {% set invalid = params.invalid|default(false) %}
+  {% set disabled = params.disabled|default(false) %}
+  {% set required = params.required|default(false) %}
+  {% set attributes = params.attributes|default({}) %}
+  
+  {% set baseClass = 'checkbox' %}
+  {% set invalidClass = invalid ? 'checkbox--invalid' : '' %}
+  {% set disabledClass = disabled ? 'checkbox--disabled' : '' %}
+  {% set customClass = attributes.class|default('') %}
+  {% set classesArray = [] %}
+  {% if baseClass %}{% set classesArray = classesArray|merge([baseClass]) %}{% endif %}
+  {% if invalidClass %}{% set classesArray = classesArray|merge([invalidClass]) %}{% endif %}
+  {% if disabledClass %}{% set classesArray = classesArray|merge([disabledClass]) %}{% endif %}
+  {% if customClass %}{% set classesArray = classesArray|merge([customClass]) %}{% endif %}
+  {% set classes = classesArray|join(' ') %}
+
+  <label class="{{ classes }}">
+    <input
+      type="checkbox"
+      id="{{ id }}"
+      {% if name %}name="{{ name }}"{% endif %}
+      class="checkbox__input"
+      {% if checked %}checked{% endif %}
+      {% if indeterminate %}data-indeterminate="true"{% endif %}
+      {% if disabled %}disabled{% endif %}
+      {% if required %}required{% endif %}
+      {% for key, value in attributes %}
+        {% if key != "class" %}{{ key }}="{{ value }}"{% endif %}
+      {% endfor %}
+    >
+    <span class="checkbox__label">
+      {{ label }}
+    </span>
+  </label>
+{% endmacro %}

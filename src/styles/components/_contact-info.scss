@@ -1,0 +1,55 @@
+@use "../base/variables" as *;
+@use "../base/mixins" as *;
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-8;
+
+  &__item {
+    display: flex;
+    gap: $spacing-8;
+    align-items: center;
+  }
+
+  &__icon {
+    flex-shrink: 0;
+    width: 24px;
+    height: 24px;
+    fill: $color-primary;
+    stroke: $color-primary;
+  }
+
+  &__text {
+    font-family: $font-family-secondary;
+    font-size: $font-size-l1;
+    font-weight: $font-weight-semibold;
+    line-height: $line-height-l1;
+    color: $color-text-primary;
+    word-break: break-all;
+    overflow-wrap: break-word;
+
+    @include tablet {
+      white-space: nowrap;
+    }
+  }
+
+  &__link {
+    font-family: $font-family-secondary;
+    font-size: $font-size-l1;
+    font-weight: $font-weight-semibold;
+    line-height: $line-height-l1;
+    color: $color-text-primary;
+    word-break: break-all;
+    overflow-wrap: break-word;
+    transition: color $transition-base;
+
+    @include tablet {
+      white-space: nowrap;
+    }
+
+    &:hover {
+      color: $color-primary;
+    }
+  }
+}

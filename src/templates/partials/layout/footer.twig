@@ -1,0 +1,108 @@
+{% from "../ui/icon.twig" import icon %}
+{% from "../../components/button.twig" import button %}
+{% from "../../components/link.twig" import link %}
+
+<footer class="footer">
+  <div class="footer__container content-wrapper">
+    <div class="footer__main">
+      <div class="footer__footer-content">
+        <div class="footer__logo-section">
+          <div class="footer__logo">
+            <img
+                    src="/src/assets/icons/logo_footer.svg"
+                    alt="{{ site_title }}"
+                    width="215"
+                    height="42"
+                    loading="lazy"
+            >
+          </div>
+          <p class="footer__description">{{ footer.site_description }}</p>
+        </div>
+        <div class="footer__menus">
+          {% for menu in footer.menus %}
+            <div class="footer__menu">
+              <h3 class="footer__menu-title">{{ menu.title }}</h3>
+              <ul class="footer__menu-list">
+                {% for linkItem in menu.links %}
+                  <li class="footer__menu-item">
+                    {{ link({
+                      text: linkItem,
+                      href: '#',
+                      size: 'small',
+                      color: 'pimary',
+                      underline: 'off',
+                      attributes: {
+                        class: 'footer__menu-link'
+                      }
+                    }) }}
+                  </li>
+                {% endfor %}
+              </ul>
+            </div>
+          {% endfor %}
+        </div>
+      </div>
+      <div class="footer__newsletter">
+        <div class="footer__social">
+          <a href="#" class="footer__social-link" aria-label="Twitter" target="_blank" rel="noopener noreferrer">
+            {{ icon("twitter", "icon--twitter") }}
+          </a>
+          <a href="#" class="footer__social-link" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+            {{ icon("facebook", "icon--facebook") }}
+          </a>
+          <a href="#" class="footer__social-link" aria-label="Telegram" target="_blank" rel="noopener noreferrer">
+            {{ icon("telegram", "icon--telegram") }}
+          </a>
+        </div>
+        <div class="footer__newsletter-form">
+          <h2 class="footer__newsletter-title">
+            {{ footer.newsletter.title -}}
+            <br>
+            {{ footer.newsletter.title_second }}
+          </h2>
+          <form class="footer__form">
+            <label class="footer__form-label">
+              <input
+                      type="email"
+                      name="email"
+                      class="footer__form-input"
+                      placeholder="{{ footer.newsletter.placeholder }}"
+              >
+            </label>
+            {{ button({
+              text: footer.newsletter.button,
+              type: 'accent',
+              size: 'extra-large-wide',
+              buttonType: 'submit',
+              attributes: {
+                class: 'footer__form-button'
+              }
+            }) }}
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer__copyright">
+    <div class="footer__copyright-container content-wrapper">
+      <div class="footer__copyright-links">
+        {% for linkItem in footer.links %}
+          {{ link({
+            text: linkItem,
+            href: '#',
+            size: 'small',
+            color: 'secondary',
+            underline: 'off',
+            attributes: {
+              class: 'footer__copyright-link'
+            }
+          }) }}
+          {% if not loop.last %}
+            <span class="footer__copyright-separator">|</span>
+          {% endif %}
+        {% endfor %}
+      </div>
+      <p class="footer__copyright-text">{{ footer.copyright }}</p>
+    </div>
+  </div>
+</footer>

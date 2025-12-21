@@ -1,0 +1,29 @@
+@use "variables" as *;
+@use "mixins" as *;
+
+.content-wrapper {
+  margin-inline: auto;
+  padding-inline: $spacing-16;
+
+  @include tablet {
+    padding-inline: $spacing-40;
+  }
+
+  @include desktop {
+    max-width: $container-max-width;
+    padding-inline: $container-padding;
+  }
+
+  &--left {
+    @include tablet {
+      padding-left: $spacing-40;
+      padding-right: $spacing-30;
+    }
+
+    @include desktop {
+      padding-left: unset;
+      padding-right: unset;
+      padding-inline: $container-padding;
+    }
+  }
+}

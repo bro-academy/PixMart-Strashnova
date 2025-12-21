@@ -1,0 +1,93 @@
+@use "sass:color";
+@use "../base/variables" as *;
+@use "../base/mixins" as *;
+
+.switcher {
+  display: flex;
+  gap: $spacing-8;
+  align-items: center;
+  cursor: pointer;
+  width: 100%;
+
+  &--disabled {
+    cursor: not-allowed;
+  }
+
+  &__input {
+    width: 40px;
+    height: 20px;
+    flex-shrink: 0;
+    margin: 0;
+    padding: 0;
+    cursor: pointer;
+    appearance: none;
+    background-color: $color-grey-medium;
+    border: none;
+    border-radius: 12px;
+    position: relative;
+    transition: background-color $transition-base, box-shadow $transition-base;
+
+    &::after {
+      content: "";
+      position: absolute;
+      top: 2px;
+      left: 2px;
+      width: 16px;
+      height: 16px;
+      background-color: $color-white;
+      border-radius: 50%;
+      transition: transform $transition-base;
+    }
+
+    &:disabled {
+      cursor: not-allowed;
+      opacity: 0.4;
+    }
+
+    &:focus-visible {
+      outline: none;
+      box-shadow: 0 0 0 2px $color-focus;
+    }
+
+    &:active:not(:checked):not(:disabled) {
+      background-color: $color-grey-dark;
+    }
+
+    &:active:checked:not(:disabled) {
+      background-color: color.adjust($color-primary, $lightness: -10%);
+    }
+
+    &:hover:not(:checked):not(:disabled):not(:active):not(:focus-visible) {
+      background-color: $color-grey-light;
+    }
+
+    &:hover:checked:not(:disabled):not(:active):not(:focus-visible) {
+      background-color: color.adjust($color-primary, $lightness: 5%);
+    }
+
+    &:checked {
+      background-color: $color-primary;
+
+      &::after {
+        transform: translateX(19px);
+      }
+    }
+  }
+
+  &__label {
+    font-family: $font-family-secondary;
+    font-size: $font-size-p3;
+    font-weight: 400;
+    line-height: $line-height-p3;
+    color: $color-text-primary;
+    flex: 1;
+    padding: $spacing-2 0;
+    transition: color $transition-base;
+    user-select: none;
+  }
+
+  &--disabled &__label {
+    color: $color-text-disabled;
+  }
+}
+
