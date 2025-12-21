@@ -137,8 +137,8 @@
     @include desktop {
       padding-left: $spacing-80;
       padding-right: $spacing-92;
-      gap: $spacing-14;
-      justify-content: space-between;
+      gap: $spacing-16;
+      justify-content: center;
     }
 
     &::-webkit-scrollbar {
